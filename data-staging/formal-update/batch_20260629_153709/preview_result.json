@@ -1,0 +1,1151 @@
+{
+  "batch_id": "batch_20260629_153709",
+  "computed_at": "2026-06-29T15:49:15",
+  "preview_metrics": {
+    "sku_count": 1735,
+    "sku_region_count": 5775,
+    "central_procurement_sku_count": 574,
+    "local_procurement_sku_count": 1161,
+    "weighted_stock_rate": 1.0,
+    "zero_stock_rate_sku_count": 0,
+    "positive_low_stock_rate_sku_count": 0,
+    "low_stock_rate_total_sku_count": 0,
+    "valid_stock_rate_sku_count": 4029,
+    "inventory_coverage_rate": 0.7613852813852814,
+    "central_procurement_success_rate": 0.8658536585365854,
+    "central_procurement_success_count": 497,
+    "local_procurement_success_rate": 0.8372093023255814,
+    "local_procurement_success_count": 972,
+    "gmv": 573086588.14,
+    "gross_profit_amount": 96188769.92999999,
+    "gross_margin_rate": 0.167843345003394,
+    "jan_qty": 3699126.0,
+    "feb_qty": 3005098.0,
+    "mar_qty": 4540049.0,
+    "apr_qty": 4957792.0,
+    "may_qty": 5032945.0,
+    "jun_until_17_qty": 2904502.0,
+    "total_qty_excluding_yipan": 24139512.0,
+    "weekly_unmatched_sku_count": 488,
+    "unresolved_scope_sku_count": 0,
+    "valid_sell_through_rate_sku_count": 0,
+    "zero_sell_through_rate_sku_count": 0,
+    "positive_low_sell_through_rate_sku_count": 0,
+    "low_sell_through_rate_total_sku_count": 0,
+    "has_stock_no_recent_sales_sku_count": 0
+  },
+  "formal_metrics": {
+    "sku_count": 1735,
+    "sku_region_count": 5666,
+    "gmv": 14887822.22,
+    "gross_margin_rate": 0.18019706713021186,
+    "weighted_stock_rate": 0.9569934712412498,
+    "valid_stock_rate_sku_count": 1330,
+    "valid_sell_through_rate_sku_count": 1281,
+    "zero_sell_through_rate_sku_count": 11,
+    "positive_low_sell_through_rate_sku_count": 736,
+    "low_sell_through_rate_total_sku_count": 747,
+    "has_stock_no_recent_sales_sku_count": 356,
+    "gz_sz_inventory_pending_sku_count": 0,
+    "inventory_coverage_rate": 1.0,
+    "central_procurement_success_rate": 0.8821428571428571,
+    "central_procurement_success_count": 494,
+    "local_procurement_success_rate": 0.8382978723404255,
+    "local_procurement_success_count": 985
+  },
+  "diff_items": [
+    {
+      "field_key": "sku_count",
+      "field_name": "唯一SKU数",
+      "field_type": "num",
+      "old_value": 1735,
+      "new_value": 1735,
+      "old_display": "1,735",
+      "new_display": "1,735",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "sku_region_count",
+      "field_name": "SKU×区域数",
+      "field_type": "num",
+      "old_value": 5666,
+      "new_value": 5775,
+      "old_display": "5,666",
+      "new_display": "5,775",
+      "absolute_change": 109.0,
+      "percent_change": 0.019237557359689374,
+      "status": "up"
+    },
+    {
+      "field_key": "central_procurement_sku_count",
+      "field_name": "集采SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 574,
+      "old_display": "-",
+      "new_display": "574",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "local_procurement_sku_count",
+      "field_name": "地采SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 1161,
+      "old_display": "-",
+      "new_display": "1,161",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "valid_stock_rate_sku_count",
+      "field_name": "有效计算现货率SKU数",
+      "field_type": "num",
+      "old_value": 1330,
+      "new_value": 4029,
+      "old_display": "1,330",
+      "new_display": "4,029",
+      "absolute_change": 2699.0,
+      "percent_change": 2.0293233082706768,
+      "status": "up"
+    },
+    {
+      "field_key": "valid_sell_through_rate_sku_count",
+      "field_name": "有效计算近90天动销率SKU数",
+      "field_type": "num",
+      "old_value": 1281,
+      "new_value": 0,
+      "old_display": "1,281",
+      "new_display": "0",
+      "absolute_change": -1281.0,
+      "percent_change": -1.0,
+      "status": "down"
+    },
+    {
+      "field_key": "weighted_stock_rate",
+      "field_name": "加权现货率",
+      "field_type": "rate",
+      "old_value": 0.9569934712412498,
+      "new_value": 1.0,
+      "old_display": "95.70%",
+      "new_display": "100.00%",
+      "absolute_change": 0.04300652875875022,
+      "percent_change": 0.04493920810449149,
+      "status": "up"
+    },
+    {
+      "field_key": "zero_stock_rate_sku_count",
+      "field_name": "现货率为0的SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 0,
+      "old_display": "-",
+      "new_display": "0",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "positive_low_stock_rate_sku_count",
+      "field_name": "0<现货率<50%的SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 0,
+      "old_display": "-",
+      "new_display": "0",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "low_stock_rate_total_sku_count",
+      "field_name": "现货率低于50%总数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 0,
+      "old_display": "-",
+      "new_display": "0",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "zero_sell_through_rate_sku_count",
+      "field_name": "动销率为0的SKU数",
+      "field_type": "num",
+      "old_value": 11,
+      "new_value": 0,
+      "old_display": "11",
+      "new_display": "0",
+      "absolute_change": -11.0,
+      "percent_change": -1.0,
+      "status": "down"
+    },
+    {
+      "field_key": "positive_low_sell_through_rate_sku_count",
+      "field_name": "0<动销率<50%的SKU数",
+      "field_type": "num",
+      "old_value": 736,
+      "new_value": 0,
+      "old_display": "736",
+      "new_display": "0",
+      "absolute_change": -736.0,
+      "percent_change": -1.0,
+      "status": "down"
+    },
+    {
+      "field_key": "low_sell_through_rate_total_sku_count",
+      "field_name": "动销率低于50%总数",
+      "field_type": "num",
+      "old_value": 747,
+      "new_value": 0,
+      "old_display": "747",
+      "new_display": "0",
+      "absolute_change": -747.0,
+      "percent_change": -1.0,
+      "status": "down"
+    },
+    {
+      "field_key": "central_procurement_success_rate",
+      "field_name": "集采提报新品成功率",
+      "field_type": "rate",
+      "old_value": 0.8821428571428571,
+      "new_value": 0.8658536585365854,
+      "old_display": "88.21%",
+      "new_display": "86.59%",
+      "absolute_change": -0.01628919860627176,
+      "percent_change": -0.018465488298607665,
+      "status": "down"
+    },
+    {
+      "field_key": "local_procurement_success_rate",
+      "field_name": "地采提报新品成功率",
+      "field_type": "rate",
+      "old_value": 0.8382978723404255,
+      "new_value": 0.8372093023255814,
+      "old_display": "83.83%",
+      "new_display": "83.72%",
+      "absolute_change": -0.0010885700148440813,
+      "percent_change": -0.0012985479872505538,
+      "status": "down"
+    },
+    {
+      "field_key": "central_procurement_success_count",
+      "field_name": "集采提报新品成功数",
+      "field_type": "num",
+      "old_value": 494,
+      "new_value": 497,
+      "old_display": "494",
+      "new_display": "497",
+      "absolute_change": 3.0,
+      "percent_change": 0.006072874493927126,
+      "status": "up"
+    },
+    {
+      "field_key": "local_procurement_success_count",
+      "field_name": "地采提报新品成功数",
+      "field_type": "num",
+      "old_value": 985,
+      "new_value": 972,
+      "old_display": "985",
+      "new_display": "972",
+      "absolute_change": -13.0,
+      "percent_change": -0.013197969543147208,
+      "status": "down"
+    },
+    {
+      "field_key": "inventory_coverage_rate",
+      "field_name": "库存覆盖率",
+      "field_type": "rate",
+      "old_value": 1.0,
+      "new_value": 0.7613852813852814,
+      "old_display": "100.00%",
+      "new_display": "76.14%",
+      "absolute_change": -0.2386147186147186,
+      "percent_change": -0.2386147186147186,
+      "status": "down"
+    },
+    {
+      "field_key": "gmv",
+      "field_name": "GMV",
+      "field_type": "money",
+      "old_value": 14887822.22,
+      "new_value": 573086588.14,
+      "old_display": "14,887,822.22",
+      "new_display": "573,086,588.14",
+      "absolute_change": 558198765.92,
+      "percent_change": 37.4936480078414,
+      "status": "up"
+    },
+    {
+      "field_key": "gross_profit_amount",
+      "field_name": "毛利额",
+      "field_type": "money",
+      "old_value": null,
+      "new_value": 96188769.92999999,
+      "old_display": "-",
+      "new_display": "96,188,769.93",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "gross_margin_rate",
+      "field_name": "毛利率",
+      "field_type": "rate",
+      "old_value": 0.18019706713021186,
+      "new_value": 0.167843345003394,
+      "old_display": "18.02%",
+      "new_display": "16.78%",
+      "absolute_change": -0.012353722126817845,
+      "percent_change": -0.06855673249049579,
+      "status": "down"
+    },
+    {
+      "field_key": "total_qty_excluding_yipan",
+      "field_name": "总销量(剔除一盘货)",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 24139512.0,
+      "old_display": "-",
+      "new_display": "24,139,512",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "jan_qty",
+      "field_name": "1月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 3699126.0,
+      "old_display": "-",
+      "new_display": "3,699,126",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "feb_qty",
+      "field_name": "2月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 3005098.0,
+      "old_display": "-",
+      "new_display": "3,005,098",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "mar_qty",
+      "field_name": "3月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 4540049.0,
+      "old_display": "-",
+      "new_display": "4,540,049",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "apr_qty",
+      "field_name": "4月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 4957792.0,
+      "old_display": "-",
+      "new_display": "4,957,792",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "may_qty",
+      "field_name": "5月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 5032945.0,
+      "old_display": "-",
+      "new_display": "5,032,945",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "jun_until_17_qty",
+      "field_name": "6月截至销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 2904502.0,
+      "old_display": "-",
+      "new_display": "2,904,502",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "has_stock_no_recent_sales_sku_count",
+      "field_name": "有库存无销售SKU数",
+      "field_type": "num",
+      "old_value": 356,
+      "new_value": 0,
+      "old_display": "356",
+      "new_display": "0",
+      "absolute_change": -356.0,
+      "percent_change": -1.0,
+      "status": "down"
+    },
+    {
+      "field_key": "gz_sz_inventory_pending_sku_count",
+      "field_name": "广深库存待补充SKU数",
+      "field_type": "num",
+      "old_value": 0,
+      "new_value": null,
+      "old_display": "0",
+      "new_display": "-",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "removed"
+    },
+    {
+      "field_key": "weekly_unmatched_sku_count",
+      "field_name": "周五完全未匹配SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 488,
+      "old_display": "-",
+      "new_display": "488",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "unresolved_scope_sku_count",
+      "field_name": "铺货范围未识别SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 0,
+      "old_display": "-",
+      "new_display": "0",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    }
+  ],
+  "diff_detail": {
+    "new_skus": [
+      "'100241065983",
+      "'100261190445",
+      "'100344132924",
+      "'100348521444",
+      "'100350080064",
+      "'100352460744"
+    ],
+    "removed_skus": [
+      "100241065983",
+      "100261190445",
+      "100344132924",
+      "100348521444",
+      "100350080064",
+      "100352460744"
+    ],
+    "new_sku_count": 6,
+    "removed_sku_count": 6,
+    "procurement_type_changes": [
+      {
+        "sku_code": "100212733413",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100279508203",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100105784182",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100282391536",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100212075693",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100283390144",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100212044709",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "4825094",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100283376066",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100000060865",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "暂未建码",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100312810254",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100212048585",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "剔除",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100282342138",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100269459479",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100282343574",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100267231912",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100303936548",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100163735710",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100212731127",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100282396390",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100212047771",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100220809563",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100288667120",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100212073857",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100076919427",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100282841492",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100212731203",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "3702768",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100292104426",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100282394264",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100282405262",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "3027176",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100282344362",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100007993093",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100312818382",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100022954029",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "100283385604",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100254854211",
+        "old_type": "集采",
+        "new_type": "地采"
+      }
+    ],
+    "purchaser_changes": [
+      {
+        "sku_code": "100017384510",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100212733413",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100331640698",
+        "old_purchaser": "王大豪",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100216073941",
+        "old_purchaser": "熊芬",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100011770020",
+        "old_purchaser": "",
+        "new_purchaser": "王东芳"
+      },
+      {
+        "sku_code": "100228475255",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100004055986",
+        "old_purchaser": "冯媛媛/杨阳",
+        "new_purchaser": "冯媛媛"
+      },
+      {
+        "sku_code": "100219236991",
+        "old_purchaser": "熊芬",
+        "new_purchaser": "李勤"
+      },
+      {
+        "sku_code": "100279508203",
+        "old_purchaser": "龚建森",
+        "new_purchaser": "李申奥"
+      },
+      {
+        "sku_code": "100105784182",
+        "old_purchaser": "",
+        "new_purchaser": "王东芳"
+      },
+      {
+        "sku_code": "100275444524",
+        "old_purchaser": "熊芬",
+        "new_purchaser": "李勤"
+      },
+      {
+        "sku_code": "100311849976",
+        "old_purchaser": "李申奥",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "7765771",
+        "old_purchaser": "沈碧涛",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100282391536",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100212075693",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100283390144",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100212044709",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "4825094",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "100283376066",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "6901586105445",
+        "old_purchaser": "",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "100115048714",
+        "old_purchaser": "",
+        "new_purchaser": "王大豪"
+      },
+      {
+        "sku_code": "100054608062",
+        "old_purchaser": "",
+        "new_purchaser": "李华"
+      },
+      {
+        "sku_code": "100011335310",
+        "old_purchaser": "冯媛媛/杨阳",
+        "new_purchaser": "冯媛媛"
+      },
+      {
+        "sku_code": "100246160273",
+        "old_purchaser": "王大豪",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100045218380",
+        "old_purchaser": "熊芬",
+        "new_purchaser": "李勤"
+      },
+      {
+        "sku_code": "100000059746",
+        "old_purchaser": "刘耀玲",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "6901586102444",
+        "old_purchaser": "",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "100250272569",
+        "old_purchaser": "",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100051194750",
+        "old_purchaser": "",
+        "new_purchaser": "李华"
+      },
+      {
+        "sku_code": "100000060865",
+        "old_purchaser": "张骏",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "暂未建码",
+        "old_purchaser": "王大豪",
+        "new_purchaser": "卢荧"
+      },
+      {
+        "sku_code": "100114925320",
+        "old_purchaser": "方加友",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "100214229853",
+        "old_purchaser": "方加友",
+        "new_purchaser": "卢荧"
+      },
+      {
+        "sku_code": "100006912749",
+        "old_purchaser": "李申奥",
+        "new_purchaser": "李勤"
+      },
+      {
+        "sku_code": "100009900361",
+        "old_purchaser": "方加友",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100082386082",
+        "old_purchaser": "龚建森",
+        "new_purchaser": "李申奥"
+      },
+      {
+        "sku_code": "100225056077",
+        "old_purchaser": "熊芬",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100312810254",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "王东芳"
+      },
+      {
+        "sku_code": "100120111586",
+        "old_purchaser": "",
+        "new_purchaser": "李华"
+      },
+      {
+        "sku_code": "6901586105056",
+        "old_purchaser": "",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "100212048585",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "6901586105452",
+        "old_purchaser": "",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "剔除",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100282342138",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100198388082",
+        "old_purchaser": "熊芬",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100251657307",
+        "old_purchaser": "何济宏",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100030606558",
+        "old_purchaser": "方加友",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100269459479",
+        "old_purchaser": "张骏",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "100282343574",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100008392226",
+        "old_purchaser": "",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "100050649892",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100252138871",
+        "old_purchaser": "王大豪",
+        "new_purchaser": "刘耀玲"
+      },
+      {
+        "sku_code": "100267231912",
+        "old_purchaser": "王东芳",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100303936548",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "卢荧"
+      },
+      {
+        "sku_code": "6901586103212",
+        "old_purchaser": "",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "100163735710",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "李勤"
+      },
+      {
+        "sku_code": "100212731127",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100282396390",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100007917181",
+        "old_purchaser": "张骏",
+        "new_purchaser": "张俊"
+      },
+      {
+        "sku_code": "100212047771",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100068427583",
+        "old_purchaser": "何济宏",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100220809563",
+        "old_purchaser": "王东芳",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100288667120",
+        "old_purchaser": "李勤",
+        "new_purchaser": "卢荧"
+      },
+      {
+        "sku_code": "100019453500",
+        "old_purchaser": "何济宏",
+        "new_purchaser": "卢荧"
+      },
+      {
+        "sku_code": "100212073857",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100306706204",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "刘珂歆"
+      },
+      {
+        "sku_code": "100321709838",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100076919427",
+        "old_purchaser": "杨阳",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "100282841492",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100212731203",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "3702768",
+        "old_purchaser": "张春雷",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "3728479",
+        "old_purchaser": "张骏",
+        "new_purchaser": "张俊"
+      },
+      {
+        "sku_code": "100292104426",
+        "old_purchaser": "刘耀玲",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100212047243",
+        "old_purchaser": "李勤",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100346564818",
+        "old_purchaser": "刘耀玲",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "100282394264",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100036226030",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "100306704758",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "刘珂歆"
+      },
+      {
+        "sku_code": "100282405262",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "3027176",
+        "old_purchaser": "冯媛媛",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "100282344362",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100033529666",
+        "old_purchaser": "方加友",
+        "new_purchaser": "李勤"
+      },
+      {
+        "sku_code": "100007993093",
+        "old_purchaser": "何济宏",
+        "new_purchaser": "张骏"
+      },
+      {
+        "sku_code": "100312818382",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "王东芳"
+      },
+      {
+        "sku_code": "100321974952",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100022954029",
+        "old_purchaser": "张骏",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100145550412",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "刘珂歆"
+      },
+      {
+        "sku_code": "100283385604",
+        "old_purchaser": "方加友",
+        "new_purchaser": "张春雷"
+      },
+      {
+        "sku_code": "100300200782",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "吴丽"
+      },
+      {
+        "sku_code": "100099449926",
+        "old_purchaser": "刘耀玲",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100236688375",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100328310666",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "100284956190",
+        "old_purchaser": "何济宏",
+        "new_purchaser": "卢荧"
+      },
+      {
+        "sku_code": "100254854211",
+        "old_purchaser": "王大豪",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "100248873845",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "6901586102468",
+        "old_purchaser": "",
+        "new_purchaser": "沈碧涛"
+      }
+    ],
+    "scope_changes": [],
+    "weekly_match_changes": [],
+    "enabled_store_changes": [],
+    "instock_store_changes": []
+  },
+  "status": "completed"
+}

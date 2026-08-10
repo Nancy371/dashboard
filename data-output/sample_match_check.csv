@@ -1,0 +1,21 @@
+﻿sku_code,product_name,procurement_type,target_regions,detail_region_rows,sales_month_region_matches,inventory_region_matches,inventory_statuses,sales_statuses
+100040493874,[优世安] 熊去氧胆酸胶囊,集采,杭州、成都、湖北、重庆、广州、深圳、北京、上海、天津、南京、长丰,11,18,4,matched_nonzero、matched_zero、record_not_found、source_region_unavailable,matched_nonzero、record_not_found
+3172849,龟龄集,地采,成都,1,10,3,matched_nonzero,matched_zero
+100127264319,奥美拉唑肠溶胶囊,地采,上海,1,6,3,matched_nonzero,matched_nonzero
+100317148614,银黄口服液,地采,湖北,1,6,2,matched_nonzero,matched_nonzero
+100210191212,万通筋骨贴,地采,北京,1,15,2,matched_nonzero,matched_zero
+100276293512,三诺捷准尿酸试纸,地采,成都,1,3,2,matched_nonzero,matched_zero
+100269319288,黄芪破壁饮片,集采,杭州、成都、湖北、重庆、广州、深圳、北京、上海、天津、南京、长丰,11,14,6,matched_nonzero、matched_zero、record_not_found、source_region_unavailable,matched_nonzero、record_not_found
+100315262250,杜蕾斯战甲延时装,集采,杭州、成都、湖北、重庆、广州、深圳、北京、上海、天津、南京、长丰,11,50,8,matched_nonzero、record_not_found、source_region_unavailable,matched_nonzero、record_not_found
+100300342006,可孚通慈海水鼻腔喷雾等渗I型,地采,上海,1,6,3,matched_nonzero,matched_nonzero
+100223259423,可孚蒸汽眼罩,地采,湖北,1,16,2,matched_nonzero,matched_zero
+100146855647,普济丸又名香港保济丸李众胜堂,地采,广州、深圳,2,2,2,source_region_unavailable,record_not_found
+100330066478,蒲地蓝消炎片,集采,杭州、成都、湖北、重庆、广州、深圳、北京、上海、天津、南京、长丰,11,5,4,matched_nonzero、matched_zero、record_not_found、source_region_unavailable,matched_nonzero、matched_zero、record_not_found
+100150476296,茶苯海明片,集采,杭州、成都、湖北、重庆、广州、深圳、北京、上海、天津、南京、长丰,11,44,9,matched_nonzero、matched_zero、source_region_unavailable,matched_nonzero、matched_zero
+100295162874,来益牌叶黄素咀嚼片双瓶装,地采,上海,1,6,3,matched_nonzero,matched_nonzero
+100236571415,人参健脾丸,地采,湖北,1,7,3,matched_nonzero,matched_nonzero
+100282342138,龙眼肉,集采,杭州、成都、湖北、重庆、广州、深圳、北京、上海、天津、南京、长丰、杭州,12,22,5,matched_nonzero、record_not_found、source_region_unavailable,matched_nonzero、matched_zero、record_not_found
+100084965465,杰士邦気动手动飞机杯男士性脱敏训练男用插入吞吐成人自慰发泄情趣用品,集采,杭州、成都、湖北、重庆、广州、深圳、北京、上海、天津、南京、长丰,11,39,8,matched_nonzero、matched_zero、record_not_found、source_region_unavailable,matched_nonzero、matched_zero、record_not_found
+100252468765,天粤健黄芪（小片）,地采,广州、深圳,2,6,3,source_region_unavailable,matched_nonzero
+100017397364,醒脾胶囊,地采,杭州,1,1,2,matched_nonzero,record_not_found
+100016331079,康妇凝胶,地采,杭州,1,0,0,record_not_found,record_not_found

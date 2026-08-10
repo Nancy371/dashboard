@@ -1,0 +1,14 @@
+{
+  "candidate_id": "candidate_20260623_133452",
+  "status": "superseded_for_blank_scope_business_confirmation",
+  "source_batch_id": "batch_20260622_194831",
+  "supersedes": "candidate_20260623_122615",
+  "scope_mapping_rule": "原始铺货范围 -> 标准化解析规则 -> 目标经营区域",
+  "gmv_mapping": {
+    "raw_field": "总销售额",
+    "standard_field": "gmv",
+    "scope": "剔除一盘货口径"
+  },
+  "created_at": "2026-06-23T13:35:06",
+  "superseded_for": "B2A.5空白铺货范围业务确认按全国11城处理"
+}

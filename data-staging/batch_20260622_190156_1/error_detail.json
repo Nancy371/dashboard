@@ -1,0 +1,56 @@
+[
+  {
+    "level": "error",
+    "item": "必填文件缺失",
+    "message": "实时库存数据 not uploaded.",
+    "sample": []
+  },
+  {
+    "level": "error",
+    "item": "必填文件缺失",
+    "message": "1月销售数据 not uploaded.",
+    "sample": []
+  },
+  {
+    "level": "error",
+    "item": "必填文件缺失",
+    "message": "2月销售数据 not uploaded.",
+    "sample": []
+  },
+  {
+    "level": "error",
+    "item": "必填文件缺失",
+    "message": "3月销售数据 not uploaded.",
+    "sample": []
+  },
+  {
+    "level": "error",
+    "item": "必填文件缺失",
+    "message": "4月销售数据 not uploaded.",
+    "sample": []
+  },
+  {
+    "level": "error",
+    "item": "必填文件缺失",
+    "message": "5月销售数据 not uploaded.",
+    "sample": []
+  },
+  {
+    "level": "error",
+    "item": "必填文件缺失",
+    "message": "最新非完整月销售数据 not uploaded.",
+    "sample": []
+  },
+  {
+    "level": "error",
+    "item": "必填字段缺失",
+    "message": "sku_code, product_name, region, procurement_type",
+    "sample": []
+  },
+  {
+    "level": "error",
+    "item": "SKU为空",
+    "message": "1 rows have blank SKU.",
+    "sample": []
+  }
+]

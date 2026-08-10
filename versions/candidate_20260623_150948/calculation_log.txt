@@ -1,0 +1,32 @@
+{
+  "candidate_id": "candidate_20260623_150948",
+  "previous_candidate_id": "candidate_20260623_133452",
+  "override_file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\batch_20260622_194831\\business_scope_overrides.json",
+  "overridden_sku_count": 5,
+  "added_region_detail_count": 55,
+  "candidate_region_detail_rows": 5119,
+  "candidate_metrics": {
+    "candidate_sku_count": 1388,
+    "candidate_region_detail_rows": 5119,
+    "valid_stock_rate_sku_count": 1027,
+    "zero_stock_rate_sku_count": 168,
+    "positive_low_stock_rate_sku_count": 54,
+    "low_stock_rate_total_sku_count": 222,
+    "has_stock_no_recent_sales_sku_count": 301,
+    "gz_sz_inventory_pending_sku_count": 470,
+    "gmv": 12971162.31,
+    "gross_profit_amount": 2273202.2299999995,
+    "gross_margin_rate": 0.17525046527615298
+  },
+  "hashes_before": {
+    "root_new_product": "1473495d64603670f3e94535f128cced369aebf760f36e71a9e6db329e3498b8",
+    "staging_new_product": "a8c2aa5842c3fd015e3c279d993822648b88eb5b8f017b2f34311589f3f4211e"
+  },
+  "hashes_after": {
+    "root_new_product": "1473495d64603670f3e94535f128cced369aebf760f36e71a9e6db329e3498b8",
+    "staging_new_product": "a8c2aa5842c3fd015e3c279d993822648b88eb5b8f017b2f34311589f3f4211e"
+  },
+  "excel_hashes_unchanged": true,
+  "formal_metrics_unchanged": true,
+  "release_readiness": "ready_for_b2b"
+}

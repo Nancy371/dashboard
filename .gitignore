@@ -1,0 +1,21 @@
+# 本地依赖与虚拟环境
+backend/.venv/
+frontend/node_modules/
+.pnpm-store/
+
+# Python / Node 缓存
+**/__pycache__/
+*.py[cod]
+*.tsbuildinfo
+
+# 本地认证与敏感运行数据
+data-staging/auth/
+.env
+.env.*
+!.env.example
+
+# 日志与进程文件
+logs/
+
+# 超过常规 Git 单文件限制的临时数据
+data-staging/phase3b2a8_work/monthly-sales/monthly_sales_extra_skus.csv

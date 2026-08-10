@@ -1,0 +1,12 @@
+{
+  "batch_id": "batch_20260629_103309",
+  "created_at": "2026-06-29T10:33:09",
+  "status": "scanned",
+  "scan_status": "completed",
+  "has_blocking_errors": false,
+  "file_count": 9,
+  "task_status": "success",
+  "task_step": "scan_completed",
+  "task_updated_at": "2026-06-29T10:33:09",
+  "task_result_summary": "files=9"
+}

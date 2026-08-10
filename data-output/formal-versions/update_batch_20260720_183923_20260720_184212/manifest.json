@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-07-20T18:42:13",
+  "source_batch_id": "batch_20260720_183923",
+  "update_history": [
+    {
+      "batch_id": "batch_20260720_183923",
+      "updated_at": "2026-07-20T18:42:13",
+      "snapshot_id": "update_20260720_184212",
+      "action": "update"
+    }
+  ],
+  "updated_at": "2026-07-20T18:42:13",
+  "update_batch_id": "batch_20260720_183923",
+  "snapshot_id": "update_20260720_184212",
+  "active_dir": "data-output/formal-versions/update_batch_20260720_183923_20260720_184212",
+  "file_hashes": {
+    "phase2_sku_region_metrics.csv": "6eb2cb0535a0f8da1c548e158ef9dc215961ae86cc56caf6e04a328a4acf63c6",
+    "phase2_sku_summary_metrics.csv": "56c3f121858b8f561d322075cca0586b163ab5f54d43f754715858b012029971",
+    "phase2_region_stock_summary.csv": "264b61dd198174c64390cd1c52035298c61dee3746afd074840225d39651dde1",
+    "phase2_purchaser_stock_summary.csv": "c1cf9d460cc09422b5a4e218e225e7843890f8655010e7f2f3955be9578a1903",
+    "phase2_metrics.json": "d1b874dd87ec5b960cc5a83066496bd4a95fbb85ea0f8da7ebc2965adf6af20d"
+  }
+}

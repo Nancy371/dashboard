@@ -1,0 +1,207 @@
+{
+  "fixed_at": "2026-06-24 16:54:51",
+  "candidate_id": "candidate_20260624_152752",
+  "root_cause": "重复文本替换：旧标签先由candidate-data生成，随后审计脚本再次将“动销率”替换为“近90天门店动销率”。",
+  "standard_constants_added": true,
+  "zero_sku_count_before": 11,
+  "zero_sku_count_after": 11,
+  "zero_sku_set_unchanged": true,
+  "over_100_sku_count_before": 92,
+  "over_100_sku_count_after": 92,
+  "over_100_sku_set_unchanged": true,
+  "problem_summary_tags": [
+    {
+      "problem_tag": "0＜现货率＜50%",
+      "sku_count": "71"
+    },
+    {
+      "problem_tag": "周五数据未匹配",
+      "sku_count": "456"
+    },
+    {
+      "problem_tag": "当前有库存但5月销量为0",
+      "sku_count": "356"
+    },
+    {
+      "problem_tag": "无销售记录",
+      "sku_count": "476"
+    },
+    {
+      "problem_tag": "近90天门店动销率为0",
+      "sku_count": "11"
+    },
+    {
+      "problem_tag": "近90天门店动销率超过100%",
+      "sku_count": "92"
+    },
+    {
+      "problem_tag": "部分目标区域周五数据未匹配",
+      "sku_count": "280"
+    }
+  ],
+  "filter_problem_tags": [
+    "0＜现货率＜50%",
+    "周五数据未匹配",
+    "当前有库存但5月销量为0",
+    "无销售记录",
+    "近90天门店动销率为0",
+    "近90天门店动销率超过100%",
+    "部分目标区域周五数据未匹配"
+  ],
+  "remaining_duplicate_fragment_hits": 0,
+  "remaining_duplicate_files": [],
+  "metrics_unchanged": true,
+  "candidate_index_unchanged": true,
+  "candidate_dirs_unchanged": true,
+  "frontend_unchanged": true,
+  "changed_files": [
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\candidate-data\\sku_summary.csv",
+      "duplicate_hits_before": 0,
+      "rows": 1735
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\candidate-data\\sku_region_detail.csv",
+      "duplicate_hits_before": 0,
+      "rows": 5666
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\candidate-data\\problem_summary.csv",
+      "duplicate_hits_before": 0,
+      "rows": 7
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\candidate-data\\candidate_metrics.json",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\candidate-data\\candidate_filter_options.json",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\candidate-data\\candidate_data_quality.json",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\candidate-data\\candidate_manifest.json",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\candidate-data\\checkpoint.json",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\tests\\test-results.json",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\tests\\checkpoint.json",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-90d-sell-through-naming-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-data-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-overview-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-preview-data-contract.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-merge-products-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-metric-definition-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-monthly-sales-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-page-field-and-filter-spec.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-precheck-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-problem-tag-naming-fix-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-release-gate-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-reports-stage-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-resumable-execution-design.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-scope-business-mapping-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-scope-expand-correction-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-scope-expand-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-stall-diagnosis.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-stock-zero-audit-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-test-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-user-acceptance-checklist.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-weekly-data-report.md",
+      "text_replacements": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本最终人工验收包.xlsx",
+      "cell_replacements": 0,
+      "problem_tag_cells_checked": 6819
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8新候选与正式看板指标差异.xlsx",
+      "cell_replacements": 0,
+      "problem_tag_cells_checked": 0
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本自动化测试结果.xlsx",
+      "cell_replacements": 0,
+      "problem_tag_cells_checked": 29
+    },
+    {
+      "file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本自动化测试抽样.xlsx",
+      "cell_replacements": 0,
+      "problem_tag_cells_checked": 29
+    }
+  ],
+  "duration_seconds": 11.337116479873657
+}

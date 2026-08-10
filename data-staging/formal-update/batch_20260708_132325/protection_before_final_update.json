@@ -1,0 +1,78 @@
+{
+  "versions\\formal-version.json": {
+    "sha256": "9db27b82729f36ebc8e80b383f038a1ec4363674fff87f98c5b2251e73ab05d4",
+    "mtime": 1782362312.799588,
+    "size": 279
+  },
+  "candidate_dirs": [
+    "candidate_20260623_113812",
+    "candidate_20260623_113947",
+    "candidate_20260623_122459",
+    "candidate_20260623_122525",
+    "candidate_20260623_122615",
+    "candidate_20260623_133414",
+    "candidate_20260623_133452",
+    "candidate_20260623_150935",
+    "candidate_20260623_150948",
+    "candidate_20260623_154357",
+    "candidate_20260623_165544",
+    "candidate_20260623_193713",
+    "candidate_20260624_152752"
+  ],
+  "candidate_dir_meta": {
+    "candidate_20260623_113812": {
+      "mtime": 1782292952.3579023
+    },
+    "candidate_20260623_113947": {
+      "mtime": 1782292952.4088218
+    },
+    "candidate_20260623_122459": {
+      "mtime": 1782188699.7200954
+    },
+    "candidate_20260623_122525": {
+      "mtime": 1782292952.4621272
+    },
+    "candidate_20260623_122615": {
+      "mtime": 1782292952.515968
+    },
+    "candidate_20260623_133414": {
+      "mtime": 1782292952.5539727
+    },
+    "candidate_20260623_133452": {
+      "mtime": 1782292952.6162024
+    },
+    "candidate_20260623_150935": {
+      "mtime": 1782198575.6450963
+    },
+    "candidate_20260623_150948": {
+      "mtime": 1782292952.6673996
+    },
+    "candidate_20260623_154357": {
+      "mtime": 1782292952.7212844
+    },
+    "candidate_20260623_165544": {
+      "mtime": 1782204944.8366096
+    },
+    "candidate_20260623_193713": {
+      "mtime": 1782214633.169407
+    },
+    "candidate_20260624_152752": {
+      "mtime": 1782362471.9329429
+    }
+  },
+  "snapshots": [
+    "update_20260707_181133",
+    "update_20260707_182245",
+    "update_20260707_183407",
+    "update_20260707_184103",
+    "update_20260708_094550"
+  ],
+  "formal_current_files": [
+    "manifest.json",
+    "phase2_metrics.json",
+    "phase2_purchaser_stock_summary.csv",
+    "phase2_region_stock_summary.csv",
+    "phase2_sku_region_metrics.csv",
+    "phase2_sku_summary_metrics.csv"
+  ]
+}

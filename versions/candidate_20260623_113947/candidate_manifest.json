@@ -1,0 +1,36 @@
+{
+  "candidate_id": "candidate_20260623_113947",
+  "status": "superseded_for_scope_review",
+  "source_batch_id": "batch_20260622_194831",
+  "created_at": "2026-06-23T11:39:47",
+  "gmv_mapping": {
+    "raw_field": "总销售额",
+    "standard_field": "gmv",
+    "scope": "剔除一盘货口径"
+  },
+  "qty_fields": {
+    "sales_qty_including_yipan": "总销量_含一盘货",
+    "sales_qty_excluding_yipan": "总销量_剔除一盘货"
+  },
+  "formal_metrics_before": {
+    "sku_count": 1388,
+    "valid_stock_rate_sku_count": 1074,
+    "zero_stock_rate_sku_count": 171,
+    "positive_low_stock_rate_sku_count": 57,
+    "low_stock_rate_total_sku_count": 228,
+    "has_stock_no_recent_sales_sku_count": 328,
+    "gz_sz_inventory_pending_sku_count": 583
+  },
+  "outputs": [
+    "candidate_approval_month_summary.csv",
+    "candidate_gmv_profit_summary.csv",
+    "candidate_problem_products.csv",
+    "candidate_procurement_summary.csv",
+    "candidate_purchaser_summary.csv",
+    "candidate_region_summary.csv",
+    "candidate_sku_region_detail.csv",
+    "candidate_sku_summary.csv",
+    "removed_invalid_central_regions.csv"
+  ],
+  "superseded_by": "candidate_20260623_122615"
+}

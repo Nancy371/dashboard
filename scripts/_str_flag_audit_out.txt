@@ -1,0 +1,48 @@
+============================================================
+sell_through_rate_valid_flag 差异分析
+============================================================
+
+sell_through_rate_valid_flag分布:
+{'True': 1281, 'False': 454}
+
+差异SKU数 (instock>0 但 flag=False): 120
+  store_sell_through_rate_90d空值数: 120
+  store_sell_through_rate_90d非空数: 0
+  weekly_match_status分布:
+{'已匹配周五数据': 105, '部分目标区域周五数据未匹配': 15}
+  sku_store_sell_through_rate_90d空值数: 120
+  sku_store_sell_through_rate_90d非空数: 0
+
+--- sell_through_rate_valid_flag vs weekly_match_status ---
+weekly_match_status           周五数据未匹配  已匹配周五数据  部分目标区域周五数据未匹配
+sell_through_rate_valid_flag                                 
+False                             176      229             49
+True                                0     1050            231
+
+Found column: sku_sales_store_count_excluding_yipan
+  差异SKU中空值数: 120
+  差异SKU中非空数: 0
+
+Found column: sku_sales_store_count_including_yipan
+  差异SKU中空值数: 120
+  差异SKU中非空数: 0
+
+candidate_metrics.json:
+  stock_rate_valid_sku_count: 1330
+  stock_rate_zero_sku_count: 0
+  stock_rate_between_0_and_50_sku_count: 71
+  low_stock_rate_sku_count: 71
+  sell_through_rate_valid_sku_count: 1281
+  sell_through_rate_zero_sku_count: 11
+  sell_through_rate_over_100_sku_count: 92
+  in_stock_but_may_sales_zero_sku_count: 356
+  weighted_stock_rate: 0.9569934712412498
+  weighted_sell_through_rate: 0.49405242346418815
+  sell_through_rate_display_name: 近90天门店动销率
+  store_sell_through_rate_90d_valid_sku_count: 1281
+  store_sell_through_rate_90d_zero_sku_count: 11
+  store_sell_through_rate_90d_over_100_sku_count: 92
+  weighted_store_sell_through_rate_90d: 0.49405242346418815
+  sell_through_rate_formula_source: I列sales_store_count_excluding_yipan ÷ G列in_stock_store_count
+
+============================================================

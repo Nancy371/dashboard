@@ -1,0 +1,54 @@
+{
+  "stage": "candidate-finalize",
+  "status": "passed",
+  "candidate_id": "candidate_20260624_152752",
+  "candidate_status": "unpublished",
+  "target_directory": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\versions\\candidate_20260624_152752",
+  "files_copied": 35,
+  "files_verified": 35,
+  "hash_checks_passed": true,
+  "candidate_index_registered": true,
+  "candidate_index_new_record_added": false,
+  "candidate_preview_available": true,
+  "candidate_preview_url": "http://localhost:8000/candidate.html?candidate_id=candidate_20260624_152752",
+  "formal_version_unchanged": true,
+  "formal_dashboard_unchanged": true,
+  "original_files_unchanged": true,
+  "duration_seconds": 22.061007499694824,
+  "idempotent": true,
+  "output_files": {
+    "finalize_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-finalize-report.md",
+    "smoke_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-preview-smoke-test.md",
+    "finalize_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本固化清单.xlsx",
+    "smoke_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选预览冒烟测试结果.xlsx",
+    "checkpoint": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\versions\\candidate_20260624_152752\\finalize-checkpoint.json"
+  },
+  "smoke": {
+    "candidate_html_status": 200,
+    "candidate_html_nonblank": true,
+    "latest_candidate_id": "candidate_20260624_152752",
+    "info_status": "unpublished",
+    "health_candidate_id": "candidate_20260624_152752",
+    "health_candidate_status": "unpublished",
+    "health_notice": "当前展示候选版本，尚未发布",
+    "options_procurement_types": [
+      "集采",
+      "地采"
+    ],
+    "summary_sku_count": 1735,
+    "summary_valid_stock_rate_sku_count": 1330,
+    "products_total": 1735,
+    "regions_total": 5666,
+    "formal_values": [
+      1388,
+      1074,
+      171,
+      57,
+      228,
+      328,
+      583
+    ],
+    "formal_unchanged": true,
+    "passed": true
+  }
+}

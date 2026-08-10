@@ -1,0 +1,12 @@
+[
+  {
+    "slot": "new_product",
+    "slot_label": "新品基础数据",
+    "original_filename": "fake.xlsx",
+    "stored_filename": "new_product__fake.xlsx",
+    "size": 5300,
+    "modified_time": "test",
+    "sha256": "928a54fe2a3bec5e16b54e0534271cee0993e652d1b3fb0fe6d117fe6caa4eed",
+    "extension": ".xlsx"
+  }
+]

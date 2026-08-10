@@ -1,0 +1,140 @@
+{
+  "version": "2026-06-26-p1-hotfix",
+  "scope": "正式数据更新中心页面（formal-dashboard）",
+  "data_source": "formal-products.csv / B2A.8 输出",
+  "metrics": {
+    "sku_count": {
+      "label_zh": "新品SKU数",
+      "definition": "去重SKU编码计数",
+      "source_column": "sku_code",
+      "calculation": "COUNT(DISTINCT sku_code)",
+      "card_position": 1
+    },
+    "valid_stock_rate_sku_count": {
+      "label_zh": "有效计算现货率SKU数",
+      "definition": "in_stock_store_count > 0 的SKU数",
+      "source_column": "in_stock_store_count",
+      "calculation": "COUNT(sku WHERE in_stock_store_count > 0)",
+      "card_position": "2-left"
+    },
+    "valid_sell_through_rate_sku_count": {
+      "label_zh": "有效计算剔除一盘货门店动销率SKU数",
+      "definition": "sell_through_rate_valid_flag=True 的SKU数（动销率分母必须有库存门店数，剔除一盘货）",
+      "source_column": "sell_through_rate_valid_flag",
+      "calculation": "COUNT(sku WHERE sell_through_rate_valid_flag=True)",
+      "card_position": "2-right"
+    },
+    "low_stock_rate_total_sku_count": {
+      "label_zh": "现货率低于50%总数",
+      "definition": "SKU加权现货率 < 50% 的SKU数",
+      "source_column": "stock_rate_bucket",
+      "calculation": "COUNT(sku WHERE stock_rate_bucket IN ('现货率为0', '0<现货率<50%'))",
+      "breakdown": {
+        "zero": {"label_zh": "现货率为0", "bucket": "现货率为0"},
+        "positive_low": {"label_zh": "0<现货率<50%", "bucket": "0<现货率<50%"}
+      },
+      "card_position": 3
+    },
+    "low_sell_through_rate_total_sku_count": {
+      "label_zh": "近90天剔除一盘货门店动销率低于50%总数",
+      "definition": "SKU加权近90天剔除一盘货门店动销率 < 50% 的SKU数",
+      "source_column": "sell_through_rate_bucket",
+      "calculation": "COUNT(sku WHERE sell_through_rate_bucket IN ('近90天剔除一盘货门店动销率为0', '0<近90天剔除一盘货门店动销率<50%'))",
+      "note": "动销率允许超过100%，不截断",
+      "breakdown": {
+        "zero": {"label_zh": "近90天剔除一盘货门店动销率为0", "bucket": "近90天剔除一盘货门店动销率为0"},
+        "positive_low": {"label_zh": "0<近90天剔除一盘货门店动销率<50%", "bucket": "0<近90天剔除一盘货门店动销率<50%"}
+      },
+      "card_position": 4
+    },
+    "submission_success_rate_jc": {
+      "label_zh": "集采成功率",
+      "definition": "集采SKU中成功数 ÷ 集采SKU总数",
+      "calculation": "COUNT(jc_sku WHERE submission_success_status='成功') / COUNT(jc_sku)",
+      "success_criteria": "weekly_match_status ≠ '周五数据未匹配' AND enabled_store_count > 0",
+      "failure_criteria": "weekly_match_status = '周五数据未匹配' OR enabled_store_count = 0",
+      "edge_case": "分母为0时显示'--'，不显示0%",
+      "api_field": "central_procurement_success",
+      "card_position": 5
+    },
+    "submission_success_rate_dc": {
+      "label_zh": "地采成功率",
+      "definition": "地采SKU中成功数 ÷ 地采SKU总数",
+      "calculation": "COUNT(dc_sku WHERE submission_success_status='成功') / COUNT(dc_sku)",
+      "success_criteria": "weekly_match_status ≠ '周五数据未匹配' AND enabled_store_count > 0",
+      "failure_criteria": "weekly_match_status = '周五数据未匹配' OR enabled_store_count = 0",
+      "edge_case": "分母为0时显示'--'，不显示0%",
+      "api_field": "local_procurement_success",
+      "card_position": 6
+    },
+    "gmv": {
+      "label_zh": "GMV",
+      "definition": "SUM(总销售额)，剔除一盘货",
+      "source_column": "total_sales_amount",
+      "calculation": "SUM(total_sales_amount)"
+    },
+    "gross_margin_rate": {
+      "label_zh": "毛利率",
+      "definition": "SUM(总毛利额) / SUM(总销售额)，加权计算",
+      "source_column": ["total_gross_profit", "total_sales_amount"],
+      "calculation": "SUM(total_gross_profit) / SUM(total_sales_amount)"
+    },
+    "weighted_stock_rate": {
+      "label_zh": "总体加权现货率",
+      "definition": "SUM(有效区域有库存门店数) / SUM(有效区域启用门店数)",
+      "source_column": ["in_stock_store_count", "enabled_store_count"],
+      "calculation": "SUM(in_stock_store_count) / SUM(enabled_store_count)"
+    },
+    "inventory_coverage_rate": {
+      "label_zh": "库存覆盖率",
+      "definition": "SUM(inventory_matched_region_count) / SUM(target_region_count)",
+      "source_column": ["inventory_matched_region_count", "target_region_count"],
+      "calculation": "SUM(inventory_matched_region_count) / SUM(target_region_count)"
+    }
+  },
+  "region_metrics": {
+    "store_in_stock_rate": {
+      "label_zh": "区域现货率",
+      "definition": "in_stock_store_count / enabled_store_count",
+      "chart_color": "#1677ff",
+      "chart_label": "现货率",
+      "valid_condition": "enabled_store_count > 0",
+      "upper_bound": "100% (raw values above 100% are displayed/exported as 100%)",
+      "null_display": "--"
+    },
+    "store_sell_through_rate_90d": {
+      "label_zh": "区域近90天剔除一盘货门店动销率",
+      "definition": "sales_store_count_excluding_yipan / in_stock_store_count",
+      "chart_color": "#22c55e",
+      "chart_label": "剔除一盘货动销率",
+      "valid_condition": "in_stock_store_count > 0 且 sales_store_count_excluding_yipan 可聚合",
+      "null_display": "--",
+      "note": "允许超过100%，不截断；空值不转换为0"
+    }
+  },
+  "detail_fields": {
+    "submission_success_status": {
+      "label_zh": "提报新品成功状态",
+      "values": ["成功", "失败"],
+      "definition": "成功=weekly_match_status≠'周五数据未匹配'且enabled_store_count>0；失败=weekly_match_status='周五数据未匹配'或enabled_store_count=0"
+    },
+    "submission_failure_reasons": {
+      "label_zh": "提报失败原因",
+      "values": ["周五数据未匹配", "启用门店数为0"],
+      "definition": "仅失败SKU有值，成功SKU为NaN",
+      "export_excluded": true
+    },
+    "approval_month": {
+      "label_zh": "过会月份",
+      "definition": "从approval_date提取YYYY-MM格式，纯运动式补品显示'--'",
+      "filterable": true,
+      "api_endpoint": "/api/approval-months"
+    }
+  },
+  "data_protection_rules": [
+    "不修改正式CSV/JSON/Excel/formal-version.json",
+    "不重跑B2A.8",
+    "不覆盖正式数据",
+    "新增指标计算失败时页面继续可用（优雅降级）"
+  ]
+}

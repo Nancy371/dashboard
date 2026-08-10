@@ -1,0 +1,333 @@
+============================================================
+一、正式数据源路径核查
+============================================================
+formal-version.json: {
+  "formal_version_id": "candidate_20260624_152752",
+  "promoted_at": "2026-06-25T12:38:32",
+  "promoted_from": "candidate",
+  "source_candidate_id": "candidate_20260624_152752",
+  "previous_formal_data_version": "phase2-validation",
+  "previous_formal_sku_count": 1388
+}
+当前正式加载候选ID: candidate_20260624_152752
+候选目录存在: True
+  candidate_approval_month_summary.csv
+  candidate_gmv_profit_summary.csv
+  candidate_problem_products.csv
+  candidate_purchaser_summary.csv
+  candidate_region_summary.csv
+  candidate_sku_region_detail.csv
+  candidate_sku_summary.csv
+  meeting_type_summary.csv
+  problem_summary.csv
+  procurement_type_summary.csv
+  sku_region_detail.csv
+  sku_summary.csv
+
+============================================================
+二、候选CSV广深数据核查
+============================================================
+detail总行数: 5666
+summary总行数: 1735
+detail列: ['sku_code', 'sku_code_norm', 'product_name', 'specification', 'manufacturer', 'brand', 'purchaser_raw', 'purchaser_names', 'purchaser_display', 'raw_procurement_type', 'standard_procurement_type', 'procurement_type_standard', 'raw_scope', 'business_confirmed_scope', 'normalized_scope', 'approval_date', 'approval_month', 'meeting_type', 'source_in_new_product', 'source_in_campaign_product', 'attribute_source', 'source_file', 'source_excel_row_number', 'region_standard', 'scope_parse_status', 'scope_source', 'scope_confirmation_source', 'scope_rule_source', 'target_region_count', 'in_declared_scope', 'enabled_store_count', 'in_stock_store_count', 'inventory_quantity', 'sales_store_count_excluding_yipan', 'sales_store_count_including_yipan', 'stock_rate', 'sell_through_rate', 'enable_inventory_sellthrough_source', 'weekly_match_status', '2026-01_sales_qty_including_yipan', '2026-01_sales_qty_excluding_yipan', '2026-01_gmv', '2026-01_gross_profit_amount', '2026-01_monthly_sales_match_status', '2026-02_sales_qty_including_yipan', '2026-02_sales_qty_excluding_yipan', '2026-02_gmv', '2026-02_gross_profit_amount', '2026-02_monthly_sales_match_status', '2026-03_sales_qty_including_yipan', '2026-03_sales_qty_excluding_yipan', '2026-03_gmv', '2026-03_gross_profit_amount', '2026-03_monthly_sales_match_status', '2026-04_sales_qty_including_yipan', '2026-04_sales_qty_excluding_yipan', '2026-04_gmv', '2026-04_gross_profit_amount', '2026-04_monthly_sales_match_status', '2026-05_sales_qty_including_yipan', '2026-05_sales_qty_excluding_yipan', '2026-05_gmv', '2026-05_gross_profit_amount', '2026-05_monthly_sales_match_status', '2026-06_sales_qty_including_yipan', '2026-06_sales_qty_excluding_yipan', '2026-06_gmv', '2026-06_gross_profit_amount', '2026-06_monthly_sales_match_status', 'total_sales_qty_including_yipan', 'total_sales_qty_excluding_yipan', 'total_gmv', 'total_gross_profit_amount', 'total_gross_margin', 'problem_tags', 'gross_margin', 'monthly_sales_match_status', 'quality_flags', 'store_sell_through_rate_90d', 'procurement_type_raw', 'region_business_status', 'inventory_data_status', 'store_in_stock_rate', 'gmv', 'gross_profit_amount', 'gross_margin_rate', 'scope_quality_tag', 'business_issue_tags', 'coverage_issue_tags', 'data_quality_tags', 'stock_rate_denominator', 'stock_rate_numerator', 'stock_rate_valid_for_formal_metric']
+
+所有区域: ['上海', '北京', '南京', '天津', '广州', '成都', '杭州', '深圳', '湖北', '重庆', '长丰']
+
+广州记录数: 530
+深圳记录数: 520
+
+广州:
+  enabled_store_count非空非0: 404/530
+  enabled_store_count=0或空: 126
+  in_stock_store_count非空非0: 348/530
+  in_stock_store_count=0或空: 182
+  前5行enabled_store_count: ['57.0', '59.0', '59.0', '58.0', '59.0']
+  前5行in_stock_store_count: ['52.0', '56.0', '', '', '']
+
+深圳:
+  enabled_store_count非空非0: 387/520
+  enabled_store_count=0或空: 133
+  in_stock_store_count非空非0: 331/520
+  in_stock_store_count=0或空: 189
+  前5行enabled_store_count: ['68.0', '62.0', '67.0', '67.0', '34.0']
+  前5行in_stock_store_count: ['67.0', '62.0', '66.0', '', '']
+
+============================================================
+三、广深样例SKU逐层追踪
+============================================================
+
+--- 广州 SKU: 100000060865 ---
+  sku_code: 100000060865
+  region_standard: 广州
+  enabled_store_count: 57.0
+  in_stock_store_count: 52.0
+  store_in_stock_rate: 0.9122807017543859
+  sales_store_count_excluding_yipan: 52.0
+  store_sell_through_rate_90d: 1.0
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 广州 SKU: 100000301509 ---
+  sku_code: 100000301509
+  region_standard: 广州
+  enabled_store_count: 59.0
+  in_stock_store_count: 56.0
+  store_in_stock_rate: 0.9491525423728814
+  sales_store_count_excluding_yipan: 53.0
+  store_sell_through_rate_90d: 0.9464285714285714
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 广州 SKU: 100000778545 ---
+  sku_code: 100000778545
+  region_standard: 广州
+  enabled_store_count: 59.0
+  in_stock_store_count: 
+  store_in_stock_rate: 
+  sales_store_count_excluding_yipan: 
+  store_sell_through_rate_90d: 
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 广州 SKU: 100002534159 ---
+  sku_code: 100002534159
+  region_standard: 广州
+  enabled_store_count: 58.0
+  in_stock_store_count: 
+  store_in_stock_rate: 
+  sales_store_count_excluding_yipan: 
+  store_sell_through_rate_90d: 
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 广州 SKU: 100004055986 ---
+  sku_code: 100004055986
+  region_standard: 广州
+  enabled_store_count: 59.0
+  in_stock_store_count: 
+  store_in_stock_rate: 
+  sales_store_count_excluding_yipan: 
+  store_sell_through_rate_90d: 
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 深圳 SKU: 100000059746 ---
+  sku_code: 100000059746
+  region_standard: 深圳
+  enabled_store_count: 68.0
+  in_stock_store_count: 67.0
+  store_in_stock_rate: 0.9852941176470589
+  sales_store_count_excluding_yipan: 62.0
+  store_sell_through_rate_90d: 0.9253731343283582
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 深圳 SKU: 100000060865 ---
+  sku_code: 100000060865
+  region_standard: 深圳
+  enabled_store_count: 62.0
+  in_stock_store_count: 62.0
+  store_in_stock_rate: 1.0
+  sales_store_count_excluding_yipan: 60.0
+  store_sell_through_rate_90d: 0.967741935483871
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 深圳 SKU: 100000301509 ---
+  sku_code: 100000301509
+  region_standard: 深圳
+  enabled_store_count: 67.0
+  in_stock_store_count: 66.0
+  store_in_stock_rate: 0.9850746268656716
+  sales_store_count_excluding_yipan: 60.0
+  store_sell_through_rate_90d: 0.9090909090909091
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 深圳 SKU: 100000778545 ---
+  sku_code: 100000778545
+  region_standard: 深圳
+  enabled_store_count: 67.0
+  in_stock_store_count: 
+  store_in_stock_rate: 
+  sales_store_count_excluding_yipan: 
+  store_sell_through_rate_90d: 
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+--- 深圳 SKU: 100002534159 ---
+  sku_code: 100002534159
+  region_standard: 深圳
+  enabled_store_count: 34.0
+  in_stock_store_count: 
+  store_in_stock_rate: 
+  sales_store_count_excluding_yipan: 
+  store_sell_through_rate_90d: 
+  inventory_data_status: 已匹配周五数据
+  coverage_issue_tags: 已匹配周五数据
+  weekly_match_status: 已匹配周五数据
+
+============================================================
+四、库存数据状态/覆盖问题标签核查
+============================================================
+inventory_data_status唯一值: ['已匹配周五数据' '周五数据未匹配']
+广州inventory_data_status分布:
+{'已匹配周五数据': 433, '周五数据未匹配': 97}
+深圳inventory_data_status分布:
+{'已匹配周五数据': 416, '周五数据未匹配': 104}
+
+coverage_issue_tags唯一值(前20): ['已匹配周五数据' '周五数据未匹配']
+广州coverage_issue_tags分布:
+{'已匹配周五数据': 433, '周五数据未匹配': 97}
+深圳coverage_issue_tags分布:
+{'已匹配周五数据': 416, '周五数据未匹配': 104}
+
+============================================================
+五、原始周五文件核查
+============================================================
+data-input目录不存在
+
+source-checkpoints.json:
+{
+  "candidate_data": {
+    "stage": "candidate-data",
+    "status": "passed",
+    "candidate_id": "candidate_20260624_152752",
+    "candidate_status": "building",
+    "sku_count": 1735,
+    "sku_region_row_count": 5666,
+    "meeting_type_counts": {
+      "新品会": 1318,
+      "运动式补品": 339,
+      "新品会与运动式补品": 78
+    },
+    "procurement_type_counts": {
+      "地采": 1175,
+      "集采": 560
+    },
+    "weekly_matched_region_rows": 4400,
+    "weekly_missing_region_rows": 1266,
+    "sales_matched_sku_count": 1259,
+    "no_sales_sku_count": 476,
+    "stock_rate_valid_sku_count": 1330,
+    "stock_rate_zero_sku_count": 0,
+    "stock_rate_between_0_and_50_sku_count": 71,
+    "low_stock_rate_sku_count": 71,
+    "sell_through_rate_valid_sku_count": 1281,
+    "sell_through_rate_zero_sku_count": 11,
+    "sell_through_rate_over_100_sku_count": 92,
+    "in_stock_but_may_sales_zero_sku_count": 356,
+    "total_sales_qty_including_yipan": 488217.0,
+    "total_sales_qty_excluding_yipan": 400105.0,
+    "total_gmv": 14887822.22,
+    "total_gross_profit": 2682741.9,
+    "weighted_gross_margin": 0.18019706713021186,
+    "weighted_stock_rate": 0.9569934712412498,
+    "weighted_sell_through_rate": 0.49405242346418815,
+    "gmv_contribution": 1.0,
+    "gross_profit_contribution": 1.0,
+    "duration_seconds": 3.9061949253082275,
+    "validations": {
+      "sku_summary_1735": true,
+      "sku_unique": true,
+      "sku_region_detail_5666": true,
+      "sku_region_unique": true,
+      "meeting_type_total_1735": true,
+      "procurement_type_total_1735": true,
+      "sales_qty_including_matches_monthly": true,
+      "sales_qty_excluding_matches_monthly": true,
+      "gmv_matches_monthly": true,
+      "gross_profit_matches_monthly": true,
+      "gross_margin_matches_monthly": true,
+      "in_stock_may_zero_356": true,
+      "weekly_missing_not_filled_zero": true,
+      "no_sales_sku_retained": true,
+      "no_hunan": true,
+      "old_inventory_not_used": true,
+      "formal_dashboard_unchanged": true,
+ 
+
+candidate_manifest.json source_files:
+  merged_products
+  sku_region_weekly_joined
+  sku_region_monthly_sales
+  sku_monthly_sales_summary
+
+============================================================
+六、代码中广深相关逻辑搜索
+============================================================
+
+'广州' in data_service.py (1处):
+  L474: # Candidate data: check inventory_data_status for 广州/深圳
+
+'深圳' in data_service.py (1处):
+  L474: # Candidate data: check inventory_data_status for 广州/深圳
+
+'coverage_issue_tags' in data_service.py (13处):
+  L286: if "coverage_issue_tags" in detail.columns:
+  L287: has_moderate = has_moderate | ((~has_severe) & detail["coverage_issue_tags"].str.strip().ne(""))
+  L340: if "coverage_issue_tags" in summary.columns:
+  L341: has_moderate = has_moderate | ((~has_severe) & summary["coverage_issue_tags"].str.strip().ne(""))
+  L413: cov = int(group.get("coverage_issue_tags", pd.Series(dtype=str)).str.strip().ne("").sum())
+
+'inventory_data_status' in data_service.py (14处):
+  L349: inv_count = detail[detail["inventory_data_status"].ne(DATA_NA)].groupby(sku_col).size()
+  L407: inv_matched = int(group.get("inventory_data_status", pd.Series(dtype=str)).ne(DATA_NA).sum())
+  L408: inv_unavail = int(group.get("inventory_data_status", pd.Series(dtype=str)).eq(DATA_NA).sum())
+  L442: inv_matched = int(group.get("inventory_data_status", pd.Series(dtype=str)).ne(DATA_NA).sum())
+  L443: inv_unavail = int(group.get("inventory_data_status", pd.Series(dtype=str)).eq(DATA_NA).sum())
+
+'gz_sz' in data_service.py (6处):
+  L242: "gz_sz_inventory_pending_distinct_sku_count": self._compute_gz_sz_pending(detail),
+  L467: def _compute_gz_sz_pending(self, detail: pd.DataFrame) -> int:
+  L475: gz_sz = detail[detail["region_standard"].isin([GZ, SZ])] if "region_standard" in detail.columns else
+  L476: if len(gz_sz) > 0 and "inventory_data_status" in gz_sz.columns:
+  L477: pending = gz_sz[gz_sz["inventory_data_status"].eq(DATA_NA)]
+
+'gz' in data_service.py (6处):
+  L242: "gz_sz_inventory_pending_distinct_sku_count": self._compute_gz_sz_pending(detail),
+  L467: def _compute_gz_sz_pending(self, detail: pd.DataFrame) -> int:
+  L475: gz_sz = detail[detail["region_standard"].isin([GZ, SZ])] if "region_standard" in detail.columns else
+  L476: if len(gz_sz) > 0 and "inventory_data_status" in gz_sz.columns:
+  L477: pending = gz_sz[gz_sz["inventory_data_status"].eq(DATA_NA)]
+
+'sz' in data_service.py (6处):
+  L242: "gz_sz_inventory_pending_distinct_sku_count": self._compute_gz_sz_pending(detail),
+  L467: def _compute_gz_sz_pending(self, detail: pd.DataFrame) -> int:
+  L475: gz_sz = detail[detail["region_standard"].isin([GZ, SZ])] if "region_standard" in detail.columns else
+  L476: if len(gz_sz) > 0 and "inventory_data_status" in gz_sz.columns:
+  L477: pending = gz_sz[gz_sz["inventory_data_status"].eq(DATA_NA)]
+
+'inventory_data' in static-dashboard.js (1处):
+  L226: const isNA = r.inventory_data_status === "\u6570\u636e\u6682\u7f3a";
+
+============================================================
+七、指标异常核查 (1401 vs 1281, 476 vs 356)
+============================================================
+detail中in_stock_store_count非0非空行数: 3571
+有效计算动销率SKU数(基于detail): 1401
+summary no_sales_flag分布:
+{'False': 1259, 'True': 476}
+summary中business_issue_tags含'当前有库存但': 356
+
+--- API实际返回值 ---
+valid_sell_through_rate_sku_count: 1401
+has_stock_no_recent_sales_sku_count: 476
+zero_sell_through_rate_sku_count: 11
+positive_low_sell_through_rate_sku_count: 736
+
+summary weekly_match_status分布:
+{'已匹配周五数据': 1279, '部分目标区域周五数据未匹配': 280, '周五数据未匹配': 176}
+
+============================================================
+核查完成
+============================================================

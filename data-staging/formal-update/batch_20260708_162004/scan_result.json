@@ -1,0 +1,142 @@
+{
+  "batch_id": "batch_20260708_162004",
+  "scanned_at": "2026-07-08T16:20:04",
+  "source_directories": {
+    "new_product": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\新品基础数据",
+    "weekly_data": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\启用、库存、动销数据",
+    "sales_data": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\销售数据"
+  },
+  "files": [
+    {
+      "name": "sku底表.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\新品基础数据\\sku底表.xlsx",
+      "size": 147832,
+      "modified_time": "2026-07-08T10:33:09",
+      "sha256": "d9636315a422566237db1d538f8a9bdbd78831a8688514cf1a0b3d9e75cbb0bf",
+      "file_type": "new_product",
+      "filename": "sku底表.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "新品基础数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\新品基础数据\\新品基础数据.xlsx",
+      "size": 77562155,
+      "modified_time": "2026-06-25T13:40:21",
+      "sha256": "678be9ca7c5e1a66f3f4f8a5d23ee830e1ef88863224b66ab402e51a673454c2",
+      "file_type": "ignored_base_file",
+      "status": "ignored",
+      "ignore_reason": "单表模式下仅使用sku底表.xlsx，旧基础表不参与预览和正式更新",
+      "filename": "新品基础数据.xlsx"
+    },
+    {
+      "name": "运动式补品基础数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\新品基础数据\\运动式补品基础数据.xlsx",
+      "size": 63360,
+      "modified_time": "2026-06-23T16:15:28",
+      "sha256": "0d47df68b2adcd4d0eb3fd1fe3c1c8f901e3f20ae688dde669a1ff5b5998303f",
+      "file_type": "ignored_base_file",
+      "status": "ignored",
+      "ignore_reason": "单表模式下仅使用sku底表.xlsx，旧基础表不参与预览和正式更新",
+      "filename": "运动式补品基础数据.xlsx"
+    },
+    {
+      "name": "静姐每周五销售明细数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\启用、库存、动销数据\\静姐每周五销售明细数据.csv",
+      "size": 16864175,
+      "modified_time": "2026-07-08T15:34:06",
+      "sha256": "c2c2a199216845253caf4fcfaaef6508112f272d92dcab12cb5b3993a87c6a5b",
+      "file_type": "weekly_data",
+      "filename": "静姐每周五销售明细数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "1月全品销售数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\销售数据\\1月全品销售数据.xlsx",
+      "size": 10119758,
+      "modified_time": "2026-06-18T17:24:39",
+      "sha256": "2087782a784f4e7a41a84e8e19e0e3102b6743f2db774d940bb6823bf140aa0f",
+      "file_type": "monthly_sales",
+      "month": 1,
+      "filename": "1月全品销售数据.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "2月全品销售数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\销售数据\\2月全品销售数据.xlsx",
+      "size": 9756894,
+      "modified_time": "2026-06-18T17:25:13",
+      "sha256": "d273b22ca9e9ff954cc93db4a8319a6913752f835515a5bdf8bd50d6eb6e36e3",
+      "file_type": "monthly_sales",
+      "month": 2,
+      "filename": "2月全品销售数据.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "3月全品销售数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\销售数据\\3月全品销售数据.xlsx",
+      "size": 10104715,
+      "modified_time": "2026-06-18T17:25:21",
+      "sha256": "6a6017e4e53758037d497cad5663752fd1f677d1ed9fea4cdd4c40f889eee507",
+      "file_type": "monthly_sales",
+      "month": 3,
+      "filename": "3月全品销售数据.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "4月全品销售数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\销售数据\\4月全品销售数据.xlsx",
+      "size": 10179804,
+      "modified_time": "2026-06-18T17:26:04",
+      "sha256": "259b27cdfd900711711a23b4b34c0ccd92d205b483d81b397af97c7cd9f8c57f",
+      "file_type": "monthly_sales",
+      "month": 4,
+      "filename": "4月全品销售数据.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "5月全品销售数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\销售数据\\5月全品销售数据.xlsx",
+      "size": 10219390,
+      "modified_time": "2026-06-18T17:26:12",
+      "sha256": "d3ec28e760fdff96c185e6114ba710d906d46d0f149b480465babeb714011e53",
+      "file_type": "monthly_sales",
+      "month": 5,
+      "filename": "5月全品销售数据.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "6月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\销售数据\\6月全品销售数据.csv",
+      "size": 17545479,
+      "modified_time": "2026-07-01T09:53:23",
+      "sha256": "6f1fc42e9da8436eb1909419856eefee7b4b62d25b84c3f7d79bcc935f748cc8",
+      "file_type": "monthly_sales",
+      "month": 6,
+      "filename": "6月全品销售数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "6月截至617销售数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\销售数据\\6月截至617销售数据.xlsx",
+      "size": 9902857,
+      "modified_time": "2026-06-18T17:27:14",
+      "sha256": "a092db631b86dddb2c99a83b1c7b2d2e1efbc522bb7cba30d13f4299a0033196",
+      "file_type": "monthly_sales",
+      "month": 6,
+      "status": "ignored",
+      "ignore_reason": "6月完整全品销售数据已存在，本文件不参与预览，避免重复累计",
+      "filename": "6月截至617销售数据.xlsx"
+    }
+  ],
+  "file_count": 11,
+  "type_counts": {
+    "new_product": 1,
+    "weekly_data": 1,
+    "monthly_sales": 6
+  },
+  "errors": [],
+  "warnings": [],
+  "has_required_files": true,
+  "missing_types": [],
+  "duplicates": []
+}

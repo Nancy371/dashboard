@@ -1,0 +1,12 @@
+{
+  "weekly_missing_region_rows": 1266,
+  "weekly_missing_sku_all_regions": 176,
+  "weekly_missing_sku_partial_regions": 280,
+  "no_sales_sku_count": 476,
+  "quality_flag_region_rows": 1893,
+  "old_inventory_source_used": false,
+  "stock_zero_audit_completed": true,
+  "sell_through_90d_naming_completed": true,
+  "sell_through_90d_formula": "I列sales_store_count_excluding_yipan ÷ G列in_stock_store_count",
+  "including_yipan_field_role": "J列只作为含一盘货动销门店数保留"
+}

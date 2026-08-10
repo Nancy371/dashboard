@@ -1,0 +1,20 @@
+{
+  "stage": "scope-expand",
+  "status": "passed",
+  "input_sku_count": 1735,
+  "scoped_sku_count": 1735,
+  "pending_scope_sku_count": 0,
+  "sku_region_row_count": 5666,
+  "weekly_matched_region_rows": 4400,
+  "weekly_missing_region_rows": 1266,
+  "matched_sku_count": 1559,
+  "unmatched_sku_count": 456,
+  "special_scope_sku_count": 32,
+  "business_override_rule_count": 12,
+  "all_1735_skus_retained": true,
+  "duplicate_skeleton_count": 0,
+  "weekly_join_key_duplicate_count": 0,
+  "invalid_regions": [],
+  "has_hunan": false,
+  "blocked_reasons": []
+}

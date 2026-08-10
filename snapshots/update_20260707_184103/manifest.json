@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-07-07T18:11:33",
+  "source": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（joycode接管）2\\versions\\candidate_20260624_152752",
+  "update_history": [
+    {
+      "action": "rollback",
+      "snapshot_id": "update_20260707_181133",
+      "rolled_back_at": "2026-07-07T18:34:07"
+    }
+  ],
+  "rolled_back_at": "2026-07-07T18:34:07",
+  "rollback_snapshot_id": "update_20260707_181133",
+  "protection_snapshot_id": "update_20260707_183407"
+}

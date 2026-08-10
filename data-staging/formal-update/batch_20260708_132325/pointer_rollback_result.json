@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "snapshot_id": "update_20260708_140507",
+  "protection_snapshot_id": "update_20260708_140538",
+  "rolled_back_at": "2026-07-08T14:05:38",
+  "verification": {
+    "verified": true,
+    "sku_count": 1735,
+    "sku_region_count": 5647,
+    "message": "API验证通过: SKU=1735, SKU×区域=5647"
+  },
+  "version_dir": "data-output/formal-versions/rollback_update_20260708_140507_20260708_140538",
+  "pointer": {
+    "active_dir": "data-output/formal-versions/rollback_update_20260708_140507_20260708_140538",
+    "updated_at": "2026-07-08T14:05:38",
+    "batch_id": "rollback-update_20260708_140507",
+    "snapshot_id": "update_20260708_140507",
+    "action": "rollback"
+  },
+  "message": "已从快照 update_20260708_140507 回滚成功"
+}

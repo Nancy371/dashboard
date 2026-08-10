@@ -1,0 +1,15 @@
+{
+  "batch_id": "batch_20260716_170351",
+  "created_at": "2026-07-16T17:03:51",
+  "status": "validated",
+  "scan_status": "completed",
+  "has_blocking_errors": true,
+  "file_count": 13,
+  "task_status": "completed_with_errors",
+  "task_step": "validation_completed",
+  "task_updated_at": "2026-07-16T17:04:17",
+  "task_result_summary": "blocking=7 warning=3",
+  "validation_status": "completed",
+  "validated_at": "2026-07-16T17:04:17",
+  "overall_status": "blocking"
+}

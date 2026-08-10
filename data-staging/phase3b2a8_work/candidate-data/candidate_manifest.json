@@ -1,0 +1,48 @@
+{
+  "candidate_id": "candidate_20260624_152752",
+  "status": "building",
+  "created_at": "2026-06-24T15:27:52",
+  "source_batch": "phase3b2a8_staged_work",
+  "source_files": {
+    "merged_products": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\merged_products.csv",
+    "sku_region_weekly_joined": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\scope-expand\\sku_region_weekly_joined.csv",
+    "sku_region_monthly_sales": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\sku_region_monthly_sales.csv",
+    "sku_monthly_sales_summary": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\sku_monthly_sales_summary.csv"
+  },
+  "stage_checkpoints": {
+    "merge-products": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\merge_products_checkpoint.json",
+    "weekly-data": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\weekly-data\\checkpoint.json",
+    "scope-expand": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\scope-expand\\checkpoint.json",
+    "monthly-sales": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\checkpoint.json"
+  },
+  "sku_count": 1735,
+  "sku_region_row_count": 5666,
+  "meeting_type_counts": {
+    "新品会": 1318,
+    "运动式补品": 339,
+    "新品会与运动式补品": 78
+  },
+  "weekly_source": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\启用、库存、动销数据\\静姐每周五销售明细数据.xlsx",
+  "monthly_sales_period": {
+    "start": "2026-01-01",
+    "end": "2026-06-17",
+    "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06"
+    ]
+  },
+  "current_complete_month": "2026-05",
+  "partial_month_end": "2026-06-17",
+  "old_inventory_source_used": false,
+  "publish_status": "not_published",
+  "sell_through_display_name": "近90天门店动销率",
+  "sell_through_formula": "sales_store_count_excluding_yipan ÷ in_stock_store_count",
+  "sell_through_formula_source_columns": {
+    "numerator": "I列",
+    "denominator": "G列"
+  }
+}

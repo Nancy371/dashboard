@@ -1,0 +1,73 @@
+{
+  "/api/health": {
+    "status": 200,
+    "kind": "dict",
+    "size": 6
+  },
+  "/api/summary": {
+    "status": 200,
+    "kind": "dict",
+    "size": 20,
+    "sku_count": 1447,
+    "sku_region_count": 4325,
+    "valid_stock_rate_sku_count": 1183,
+    "valid_sell_through_rate_sku_count": 959,
+    "central_rate": 0.8944723618090452,
+    "local_rate": 0.8190757128810227
+  },
+  "/api/regions": {
+    "status": 200,
+    "kind": "list",
+    "size": 11
+  },
+  "/api/city-summary": {
+    "status": 200,
+    "kind": "list",
+    "size": 12,
+    "rows": 12
+  },
+  "/api/products?page=1&page_size=5": {
+    "status": 200,
+    "kind": "dict",
+    "size": 4,
+    "total": 4325
+  },
+  "/api/sales-trend": {
+    "status": 200,
+    "kind": "dict",
+    "size": 5
+  },
+  "/api/formal-update/status": {
+    "status": 200,
+    "kind": "dict",
+    "size": 15,
+    "formal_metrics": {
+      "sku_count": 1447,
+      "sku_region_count": 4325,
+      "gmv": 8922447.41,
+      "gross_profit_amount": 1314908.6999999997,
+      "gross_margin_rate": 0.1473708546072562
+    },
+    "active_formal_dir": "data-output/formal-versions/update_batch_20260708_132325_20260708_140602"
+  },
+  "/api/formal-update/snapshots": {
+    "status": 200,
+    "kind": "list",
+    "size": 9
+  },
+  "/": {
+    "status": 200,
+    "bytes": 458,
+    "has_root": true
+  },
+  "/update-center.html": {
+    "status": 200,
+    "bytes": 783,
+    "has_root": true
+  },
+  "/api/export?export_type=city_summary": {
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 6534
+  }
+}

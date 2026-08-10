@@ -1,0 +1,44 @@
+[
+  {
+    "level": "warning",
+    "item": "广州深圳库存缺失",
+    "message": "Guangzhou/Shenzhen inventory absence is a reminder, not an import failure.",
+    "sample": []
+  },
+  {
+    "level": "warning",
+    "item": "门店现货库存为负",
+    "message": "104 rows.",
+    "sample": []
+  },
+  {
+    "level": "warning",
+    "item": "门店可用库存为负",
+    "message": "250 rows.",
+    "sample": []
+  },
+  {
+    "level": "warning",
+    "item": "同一SKU属性冲突",
+    "message": "73 SKU have conflicting attributes.",
+    "sample": []
+  },
+  {
+    "level": "warning",
+    "item": "铺货范围无法解析",
+    "message": "18 rows need manual confirmation.",
+    "sample": []
+  },
+  {
+    "level": "warning",
+    "item": "非标准采购类型",
+    "message": "4 rows will preview as 地采 while retaining raw procurement type.",
+    "sample": []
+  },
+  {
+    "level": "warning",
+    "item": "最新月份为非完整月",
+    "message": "2026-06-01 to 2026-06-01",
+    "sample": []
+  }
+]

@@ -1,0 +1,9 @@
+Same: 19, Changed: 4, Missing: 0
+  CHANGED: data-output/phase2_metrics.json
+  CHANGED: data-output/phase2_validation_metrics.json
+  CHANGED: versions/formal-version.json
+  CHANGED: versions/candidates.json
+Traceback (most recent call last):
+  File "d:\sunwanxin.3\Desktop\新品复盘看板（joycode接管）2\scripts\_u2u3_verify_baseline.py", line 30, in <module>
+    print(f'\n\u2717 {len(changed)} files changed - protection boundary VIOLATED')
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2717' in position 2: illegal multibyte sequence

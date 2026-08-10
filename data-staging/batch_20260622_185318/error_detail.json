@@ -1,0 +1,8 @@
+[
+  {
+    "level": "error",
+    "item": "SKU为空",
+    "message": "1 rows have blank SKU.",
+    "sample": []
+  }
+]

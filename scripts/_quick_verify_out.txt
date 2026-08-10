@@ -1,0 +1,14 @@
+sku_count: 1735
+valid_stock_rate_sku_count: 1330
+valid_sell_through_rate_sku_count: 1401
+low_stock_rate_total_sku_count: 71
+low_sell_through_rate_total_sku_count: 747
+submission_success_rate: 0.8524495677233429
+submission_success_count: 1479
+submission_total_count: 1735
+
+by_procurement_type keys: ['集采', '地采']
+JC: success=494, total=560, rate=0.8821428571428571
+DC: success=985, total=1175, rate=0.8382978723404255
+
+DONE

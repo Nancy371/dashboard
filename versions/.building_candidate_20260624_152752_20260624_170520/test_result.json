@@ -1,0 +1,26 @@
+{
+  "stage": "tests",
+  "status": "passed",
+  "candidate_id": "candidate_20260624_152752",
+  "candidate_status": "building",
+  "tests_total": 43,
+  "tests_passed": 43,
+  "tests_failed": 0,
+  "tests_blocked": 0,
+  "tests_skipped": 0,
+  "sample_sku_count": 45,
+  "original_files_unchanged": true,
+  "formal_dashboard_unchanged": true,
+  "candidate_index_unchanged": true,
+  "frontend_unchanged": true,
+  "release_gate_status": "ready_for_candidate_finalize",
+  "duration_seconds": 4.910423040390015,
+  "output_files": {
+    "test_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-test-report.md",
+    "release_gate_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-release-gate-report.md",
+    "test_results_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本自动化测试结果.xlsx",
+    "sample_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本自动化测试抽样.xlsx",
+    "test_results_json": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\tests\\test-results.json",
+    "checkpoint": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\tests\\checkpoint.json"
+  }
+}

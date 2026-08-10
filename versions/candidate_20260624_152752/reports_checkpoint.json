@@ -1,0 +1,34 @@
+{
+  "stage": "reports",
+  "status": "passed",
+  "candidate_id": "candidate_20260624_152752",
+  "candidate_status": "building",
+  "reports_generated": [
+    "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-overview-report.md",
+    "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-metric-definition-report.md",
+    "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-page-field-and-filter-spec.md",
+    "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-preview-data-contract.md",
+    "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-user-acceptance-checklist.md",
+    "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-reports-stage-report.md"
+  ],
+  "excel_workbooks_generated": [
+    "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本最终人工验收包.xlsx",
+    "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8新候选与正式看板指标差异.xlsx"
+  ],
+  "consistency_checks_total": 18,
+  "consistency_checks_passed": 18,
+  "consistency_checks_failed": 0,
+  "blocking_issue_count": 0,
+  "duration_seconds": 31.36888337135315,
+  "output_files": {
+    "candidate_overview_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-overview-report.md",
+    "metric_definition_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-metric-definition-report.md",
+    "page_field_and_filter_spec": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-page-field-and-filter-spec.md",
+    "candidate_preview_data_contract": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-candidate-preview-data-contract.md",
+    "user_acceptance_checklist": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-user-acceptance-checklist.md",
+    "reports_stage_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-reports-stage-report.md",
+    "audit_pack": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本最终人工验收包.xlsx",
+    "formal_diff_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8新候选与正式看板指标差异.xlsx"
+  },
+  "failed_checks": []
+}

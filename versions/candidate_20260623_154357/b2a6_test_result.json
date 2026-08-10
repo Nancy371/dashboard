@@ -1,0 +1,153 @@
+{
+  "candidate_id": "candidate_20260623_154357",
+  "total": 29,
+  "passed": 29,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "采购类型筛选只返回集采和地采",
+      "passed": true,
+      "detail": "['集采', '地采']"
+    },
+    {
+      "name": "不出现集采；地采",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不出现地采；集采",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "非标准采购类型映射为地采",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "原始采购类型仍保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "采购类型冲突不生成第三种筛选项",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "多人字符串正确拆分",
+      "passed": true,
+      "detail": "24"
+    },
+    {
+      "name": "中英文分隔符均不出现在选项中",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "每个采购负责人选项只有一个姓名",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "人名去重正确",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "选择两个负责人使用OR逻辑",
+      "passed": true,
+      "detail": "68->84"
+    },
+    {
+      "name": "指标明细和导出同步",
+      "passed": true,
+      "detail": "172779"
+    },
+    {
+      "name": "空负责人显示未填写",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "页面不存在过会结束时间",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "接口不再使用结束时间参数",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "过会月份筛选正常",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "过会开始时间筛选正常",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "组合筛选正常",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "含一盘货销量字段存在",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "剔除一盘货销量字段存在",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SKU汇总销量字段有数值",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "两个销量字段不互相替代",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "null销量转0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "导出包含两个销量字段",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "页面没有动销率字段",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "候选状态仍为unpublished",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "正式看板指标保持不变",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "未执行发布或版本切换",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "候选页面可以加载最新候选",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

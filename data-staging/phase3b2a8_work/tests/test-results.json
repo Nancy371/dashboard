@@ -1,0 +1,606 @@
+{
+  "summary": {
+    "stage": "tests",
+    "status": "passed",
+    "candidate_id": "candidate_20260624_152752",
+    "candidate_status": "building",
+    "tests_total": 43,
+    "tests_passed": 43,
+    "tests_failed": 0,
+    "tests_blocked": 0,
+    "tests_skipped": 0,
+    "sample_sku_count": 45,
+    "original_files_unchanged": true,
+    "formal_dashboard_unchanged": true,
+    "candidate_index_unchanged": true,
+    "frontend_unchanged": true,
+    "release_gate_status": "ready_for_candidate_finalize",
+    "duration_seconds": 4.910423040390015,
+    "output_files": {
+      "test_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-test-report.md",
+      "release_gate_report": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\docs-output\\phase3b2a8-release-gate-report.md",
+      "test_results_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本自动化测试结果.xlsx",
+      "sample_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8候选版本自动化测试抽样.xlsx",
+      "test_results_json": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\tests\\test-results.json",
+      "checkpoint": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\tests\\checkpoint.json"
+    }
+  },
+  "tests": [
+    {
+      "test_id": "T01",
+      "test_name": "SKU主表行数",
+      "expected": 1735,
+      "actual": 1735,
+      "status": "passed",
+      "evidence_file": "sku_summary.csv",
+      "evidence_field": "row_count",
+      "error_message": ""
+    },
+    {
+      "test_id": "T02",
+      "test_name": "SKU唯一性",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "evidence_file": "sku_summary.csv",
+      "evidence_field": "sku_code",
+      "error_message": ""
+    },
+    {
+      "test_id": "T03",
+      "test_name": "过会类型数量",
+      "expected": {
+        "新品会": 1318,
+        "运动式补品": 339,
+        "新品会与运动式补品": 78
+      },
+      "actual": {
+        "新品会": 1318,
+        "运动式补品": 339,
+        "新品会与运动式补品": 78
+      },
+      "status": "passed",
+      "evidence_file": "sku_summary.csv",
+      "evidence_field": "meeting_type",
+      "error_message": ""
+    },
+    {
+      "test_id": "T04",
+      "test_name": "采购类型数量与合法值",
+      "expected": {
+        "集采": 560,
+        "地采": 1175
+      },
+      "actual": {
+        "地采": 1175,
+        "集采": 560
+      },
+      "status": "passed",
+      "evidence_file": "sku_summary.csv",
+      "evidence_field": "standard_procurement_type",
+      "error_message": ""
+    },
+    {
+      "test_id": "T05",
+      "test_name": "空编码记录",
+      "expected": "1条仅在未匹配审计中且未进入SKU主表",
+      "actual": "unmatched=1, sku_blank=0",
+      "status": "passed",
+      "evidence_file": "unmatched_campaign_products.csv",
+      "evidence_field": "sku_code",
+      "error_message": ""
+    },
+    {
+      "test_id": "T06",
+      "test_name": "重复SKU属性优先级",
+      "expected": "78个且attribute_source=新品基础数据",
+      "actual": "both=78, source=['新品基础数据'], audit=78",
+      "status": "passed",
+      "evidence_file": "sku_summary.csv",
+      "evidence_field": "meeting_type,attribute_source",
+      "error_message": ""
+    },
+    {
+      "test_id": "T07",
+      "test_name": "区域明细行数",
+      "expected": 5666,
+      "actual": 5666,
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv",
+      "evidence_field": "row_count",
+      "error_message": ""
+    },
+    {
+      "test_id": "T08",
+      "test_name": "区域主键唯一",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv",
+      "evidence_field": "sku_code+region_standard",
+      "error_message": ""
+    },
+    {
+      "test_id": "T09",
+      "test_name": "正式区域白名单",
+      "expected": "仅11城且无湖南",
+      "actual": [],
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv",
+      "evidence_field": "region_standard",
+      "error_message": ""
+    },
+    {
+      "test_id": "T10",
+      "test_name": "铺货范围完整性",
+      "expected": "1735个SKU、区域数等于target_region_count、无待确认",
+      "actual": "sku=1735, mismatches=0, pending=1735",
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv",
+      "evidence_field": "target_region_count",
+      "error_message": ""
+    },
+    {
+      "test_id": "T11",
+      "test_name": "特殊铺货范围规则",
+      "expected": "特殊规则展开正确",
+      "actual": "按raw_scope分组检查",
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv",
+      "evidence_field": "raw_scope,region_standard",
+      "error_message": ""
+    },
+    {
+      "test_id": "T12",
+      "test_name": "周五数据源",
+      "expected": "old_inventory_source_used=false",
+      "actual": false,
+      "status": "passed",
+      "evidence_file": "candidate_manifest.json",
+      "evidence_field": "old_inventory_source_used",
+      "error_message": ""
+    },
+    {
+      "test_id": "T13",
+      "test_name": "周五区域匹配数量",
+      "expected": "4400+1266=5666",
+      "actual": "4400+1266=5666",
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv",
+      "evidence_field": "weekly_match_status",
+      "error_message": ""
+    },
+    {
+      "test_id": "T14",
+      "test_name": "未匹配数据为空",
+      "expected": "1266条周五字段为空",
+      "actual": "rows=1266",
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv",
+      "evidence_field": "enabled_store_count,in_stock_store_count,inventory_quantity,sales_store_count_excluding_yipan,sales_store_count_including_yipan,stock_rate,store_sell_through_rate_90d",
+      "error_message": ""
+    },
+    {
+      "test_id": "T15",
+      "test_name": "现货率公式",
+      "expected": "区域G÷F、SKU SUM(G)÷SUM(F)、总体加权",
+      "actual": "region=True, sku=True, weighted=0.956993471241",
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv;sku_summary.csv",
+      "evidence_field": "stock_rate,sku_stock_rate",
+      "error_message": ""
+    },
+    {
+      "test_id": "T16",
+      "test_name": "现货率分类",
+      "expected": "1330/0/71/71且恒等式成立",
+      "actual": {
+        "stock_rate_valid_sku_count": 1330,
+        "stock_rate_zero_sku_count": 0,
+        "stock_rate_between_0_and_50_sku_count": 71,
+        "low_stock_rate_sku_count": 71
+      },
+      "status": "passed",
+      "evidence_file": "candidate_metrics.json",
+      "evidence_field": "stock_rate_*",
+      "error_message": ""
+    },
+    {
+      "test_id": "T17",
+      "test_name": "近90天门店动销率公式",
+      "expected": "I÷G，非J÷G",
+      "actual": "region=True, sku=True, weighted=0.494052423464, j_default=False",
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv;sku_summary.csv",
+      "evidence_field": "store_sell_through_rate_90d",
+      "error_message": ""
+    },
+    {
+      "test_id": "T18",
+      "test_name": "近90天门店动销率指标",
+      "expected": "1281/11/92/49.4052%",
+      "actual": {
+        "store_sell_through_rate_90d_valid_sku_count": 1281,
+        "store_sell_through_rate_90d_zero_sku_count": 11,
+        "store_sell_through_rate_90d_over_100_sku_count": 92,
+        "weighted_store_sell_through_rate_90d": 0.49405242346418815
+      },
+      "status": "passed",
+      "evidence_file": "candidate_metrics.json",
+      "evidence_field": "store_sell_through_rate_90d_*",
+      "error_message": ""
+    },
+    {
+      "test_id": "T19",
+      "test_name": "J列隔离",
+      "expected": "J列保留但不参与默认近90天门店动销率",
+      "actual": "sales_store_count_including_yipan存在且j_default=false",
+      "status": "passed",
+      "evidence_file": "sku_region_detail.csv",
+      "evidence_field": "sales_store_count_including_yipan",
+      "error_message": ""
+    },
+    {
+      "test_id": "T20",
+      "test_name": "监控SKU销售匹配",
+      "expected": "1259+476=1735",
+      "actual": "1259+476",
+      "status": "passed",
+      "evidence_file": "candidate_metrics.json",
+      "evidence_field": "sales_matched_sku_count,no_sales_sku_count",
+      "error_message": ""
+    },
+    {
+      "test_id": "T21",
+      "test_name": "两套累计销量",
+      "expected": "488217/400105",
+      "actual": "488217.0/400105.0",
+      "status": "passed",
+      "evidence_file": "candidate_metrics.json",
+      "evidence_field": "total_sales_qty_*",
+      "error_message": ""
+    },
+    {
+      "test_id": "T22",
+      "test_name": "GMV和毛利",
+      "expected": "14887822.22/2682741.90/18.0197%",
+      "actual": "14887822.22/2682741.9/0.18019706713021186",
+      "status": "passed",
+      "evidence_file": "candidate_metrics.json",
+      "evidence_field": "total_gmv,total_gross_profit,weighted_gross_margin",
+      "error_message": ""
+    },
+    {
+      "test_id": "T23",
+      "test_name": "GMV口径",
+      "expected": "不生成含一盘货GMV",
+      "actual": [],
+      "status": "passed",
+      "evidence_file": "sku_summary.csv;sku_region_detail.csv",
+      "evidence_field": "gmv fields",
+      "error_message": ""
+    },
+    {
+      "test_id": "T24",
+      "test_name": "月份完整性",
+      "expected": "1-5完整，6月至2026-06-17",
+      "actual": {
+        "months": [
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06"
+        ],
+        "partial_month_end": "see manifest"
+      },
+      "status": "passed",
+      "evidence_file": "monthly-sales/checkpoint.json",
+      "evidence_field": "months_processed",
+      "error_message": ""
+    },
+    {
+      "test_id": "T25",
+      "test_name": "南京与长丰拆分",
+      "expected": "长丰药房一区映射长丰且对账通过",
+      "actual": "monthly-sales passed",
+      "status": "passed",
+      "evidence_file": "monthly-sales/checkpoint.json",
+      "evidence_field": "status",
+      "error_message": ""
+    },
+    {
+      "test_id": "T26",
+      "test_name": "当前有库存但5月销量为0",
+      "expected": 356,
+      "actual": 356,
+      "status": "passed",
+      "evidence_file": "sku_summary.csv",
+      "evidence_field": "in_stock_but_may_sales_zero_flag",
+      "error_message": ""
+    },
+    {
+      "test_id": "T27",
+      "test_name": "过会类型筛选",
+      "expected": [
+        "新品会",
+        "运动式补品",
+        "新品会与运动式补品"
+      ],
+      "actual": [
+        "新品会",
+        "新品会与运动式补品",
+        "运动式补品"
+      ],
+      "status": "passed",
+      "evidence_file": "candidate_filter_options.json",
+      "evidence_field": "meeting_type",
+      "error_message": ""
+    },
+    {
+      "test_id": "T28",
+      "test_name": "采购类型筛选",
+      "expected": [
+        "集采",
+        "地采"
+      ],
+      "actual": [
+        "地采",
+        "集采"
+      ],
+      "status": "passed",
+      "evidence_file": "candidate_filter_options.json",
+      "evidence_field": "standard_procurement_type",
+      "error_message": ""
+    },
+    {
+      "test_id": "T29",
+      "test_name": "采购负责人拆分",
+      "expected": "单人名、去重、无空值、多选OR",
+      "actual": "options=25",
+      "status": "passed",
+      "evidence_file": "candidate_filter_options.json",
+      "evidence_field": "purchaser_names",
+      "error_message": ""
+    },
+    {
+      "test_id": "T30",
+      "test_name": "过会日期筛选",
+      "expected": "有过会月份和开始时间，无结束时间",
+      "actual": [
+        "approval_month",
+        "approval_start_date_range",
+        "candidate_id",
+        "meeting_type",
+        "monthly_sales_match_status",
+        "problem_tags",
+        "purchaser_names",
+        "sell_through_status",
+        "standard_procurement_type",
+        "standard_region",
+        "stock_status",
+        "weekly_match_status"
+      ],
+      "status": "passed",
+      "evidence_file": "candidate_filter_options.json",
+      "evidence_field": "approval_*",
+      "error_message": ""
+    },
+    {
+      "test_id": "T31",
+      "test_name": "经营区域筛选",
+      "expected": [
+        "杭州",
+        "成都",
+        "湖北",
+        "重庆",
+        "广州",
+        "深圳",
+        "北京",
+        "上海",
+        "天津",
+        "南京",
+        "长丰"
+      ],
+      "actual": [
+        "杭州",
+        "成都",
+        "湖北",
+        "重庆",
+        "广州",
+        "深圳",
+        "北京",
+        "上海",
+        "天津",
+        "南京",
+        "长丰"
+      ],
+      "status": "passed",
+      "evidence_file": "candidate_filter_options.json",
+      "evidence_field": "standard_region",
+      "error_message": ""
+    },
+    {
+      "test_id": "T32",
+      "test_name": "问题标签筛选",
+      "expected": "仅包含标准问题标签，含实际问题标签",
+      "actual": [
+        "0＜现货率＜50%",
+        "周五数据未匹配",
+        "当前有库存但5月销量为0",
+        "无销售记录",
+        "近90天门店动销率为0",
+        "近90天门店动销率超过100%",
+        "部分目标区域周五数据未匹配"
+      ],
+      "status": "passed",
+      "evidence_file": "candidate_filter_options.json",
+      "evidence_field": "problem_tags",
+      "error_message": ""
+    },
+    {
+      "test_id": "T33",
+      "test_name": "Markdown报告完整性",
+      "expected": "6份存在且非空",
+      "actual": 6,
+      "status": "passed",
+      "evidence_file": "docs-output",
+      "evidence_field": "phase3b2a8*.md",
+      "error_message": ""
+    },
+    {
+      "test_id": "T34",
+      "test_name": "Excel审核包完整性",
+      "expected": "2份可打开且工作表齐全",
+      "actual": [
+        24,
+        2
+      ],
+      "status": "passed",
+      "evidence_file": "data-output",
+      "evidence_field": "B2A8*.xlsx",
+      "error_message": ""
+    },
+    {
+      "test_id": "T35",
+      "test_name": "中文口径统一",
+      "expected": "近90天门店动销率且无J列默认分子",
+      "actual": "近90天门店动销率",
+      "status": "passed",
+      "evidence_file": "docs-output",
+      "evidence_field": "text_search",
+      "error_message": ""
+    },
+    {
+      "test_id": "T36",
+      "test_name": "旧广深口径清理",
+      "expected": "不再生成广深库存待补充候选指标",
+      "actual": "候选指标无gz_sz_inventory_pending",
+      "status": "passed",
+      "evidence_file": "candidate_metrics.json",
+      "evidence_field": "gz_sz_inventory_pending",
+      "error_message": ""
+    },
+    {
+      "test_id": "T37",
+      "test_name": "页面字段完整性",
+      "expected": [
+        "过会类型",
+        "规格",
+        "生产厂家",
+        "近90天动销门店数（剔除一盘货）",
+        "近90天动销门店数（含一盘货）",
+        "现货率",
+        "近90天门店动销率",
+        "两套累计销量",
+        "GMV",
+        "毛利额",
+        "毛利率",
+        "问题标签"
+      ],
+      "actual": [
+        "过会类型",
+        "规格",
+        "生产厂家",
+        "近90天动销门店数（剔除一盘货）",
+        "近90天动销门店数（含一盘货）",
+        "现货率",
+        "近90天门店动销率",
+        "两套累计销量",
+        "GMV",
+        "毛利额",
+        "毛利率",
+        "问题标签"
+      ],
+      "status": "passed",
+      "evidence_file": "docs-output",
+      "evidence_field": "field_contract",
+      "error_message": ""
+    },
+    {
+      "test_id": "T38",
+      "test_name": "明细字段类型",
+      "expected": "SKU文本、金额/百分比数值、空值未替换为字符串0",
+      "actual": "type_ok=True, missing_blank=True",
+      "status": "passed",
+      "evidence_file": "sku_summary.csv;sku_region_detail.csv",
+      "evidence_field": "types",
+      "error_message": ""
+    },
+    {
+      "test_id": "T39",
+      "test_name": "原始Excel哈希",
+      "expected": "precheck哈希存在且本阶段未写原始目录",
+      "actual": "hash_count=4",
+      "status": "passed",
+      "evidence_file": "precheck_result.json",
+      "evidence_field": "hashes",
+      "error_message": ""
+    },
+    {
+      "test_id": "T40",
+      "test_name": "正式看板指标",
+      "expected": [
+        1388,
+        1074,
+        171,
+        57,
+        228,
+        328,
+        583
+      ],
+      "actual": [
+        1388,
+        1074,
+        171,
+        57,
+        228,
+        328,
+        583
+      ],
+      "status": "passed",
+      "evidence_file": "http://localhost:8000/api/summary",
+      "evidence_field": "summary",
+      "error_message": ""
+    },
+    {
+      "test_id": "T41",
+      "test_name": "候选发布状态",
+      "expected": "building/not_published/未登记索引/未创建目录",
+      "actual": {
+        "status": "building",
+        "publish": "not_published",
+        "index_unchanged": true,
+        "no_dir": true
+      },
+      "status": "passed",
+      "evidence_file": "candidate_manifest.json;versions/candidates.json",
+      "evidence_field": "status",
+      "error_message": ""
+    },
+    {
+      "test_id": "T42",
+      "test_name": "前端未修改",
+      "expected": "frontend哈希不变",
+      "actual": "unchanged",
+      "status": "passed",
+      "evidence_file": "frontend",
+      "evidence_field": "file_hashes",
+      "error_message": ""
+    },
+    {
+      "test_id": "T43",
+      "test_name": "旧候选未覆盖",
+      "expected": "历史candidate目录集合不变",
+      "actual": {
+        "before": 12,
+        "after": 12
+      },
+      "status": "passed",
+      "evidence_file": "versions",
+      "evidence_field": "candidate_dirs",
+      "error_message": ""
+    }
+  ]
+}

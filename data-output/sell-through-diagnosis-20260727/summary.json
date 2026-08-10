@@ -1,0 +1,76 @@
+{
+  "batches": {
+    "old": "batch_20260724_151026",
+    "new": "batch_20260727_105251"
+  },
+  "source_old": {
+    "name": "新品动销率.csv",
+    "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据\\新品动销率.csv",
+    "size": 10843435,
+    "modified_time": "2026-07-23T10:42:46",
+    "sha256": "d707696c99f0bea46047ec80f21627ec8fffe0d5eede7603a7aa20a829d0524a",
+    "file_type": "sell_through_data",
+    "filename": "新品动销率.csv",
+    "status": "found"
+  },
+  "source_new": {
+    "name": "新品动销率.csv",
+    "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据\\新品动销率.csv",
+    "size": 10843435,
+    "modified_time": "2026-07-23T10:42:46",
+    "sha256": "d707696c99f0bea46047ec80f21627ec8fffe0d5eede7603a7aa20a829d0524a",
+    "file_type": "sell_through_data",
+    "filename": "新品动销率.csv",
+    "status": "found"
+  },
+  "source_hash_equal": true,
+  "source_columns": [
+    "三级部门名称",
+    "四级部门名称",
+    "五级部门名称",
+    "商品编码",
+    "即时零售_商品一级分类名称",
+    "即时零售_商品二级分类名称",
+    "近90天门店有货天数",
+    "求和_门店可用库存数量",
+    "求和_近90天总销量（含一盘货）",
+    "求和_近90天总销量（剔除一盘货）",
+    "求和_近90天销售额",
+    "求和_近90天毛利额",
+    "求和_近90天O2O销量",
+    "求和_近90天O2O销售额",
+    "求和_近90天O2O毛利额",
+    "求和_近90天线下销量",
+    "求和_近90天线下销售额",
+    "求和_近90天线下毛利额"
+  ],
+  "source_stages_recomputed_from_unchanged_source": {
+    "source_raw_rows": 93190,
+    "source_nonempty_key_rows": 93190,
+    "source_dedup_city_sku_store_rows": 93190,
+    "stock_days_ge_60_store_rows": 93190,
+    "eligible_store_rows": 90839,
+    "source_city_sku_groups": 2659,
+    "source_effective_city_sku_groups": 2647,
+    "scope_matched_city_sku_groups": 1680,
+    "scope_effective_city_sku_groups": 1675,
+    "scope_numerator_sum": 36661,
+    "scope_denominator_sum": 58586
+  },
+  "preview_valid_sku_counts": {
+    "old": 1237,
+    "new": 752,
+    "lost_sku_count": 485,
+    "lost_city_sku_row_count": 1299
+  },
+  "lost_reason_counts_at_sku_grain": {
+    "新品动销率表城市×SKU关联未命中": 484,
+    "新品动销率表已匹配，但有货天数≥60且可用库存>0的门店数为0": 1
+  },
+  "old_preview_has_source_denominator": false,
+  "new_preview_has_source_denominator": true,
+  "preview_city_sku_valid_counts": {
+    "old": 3366,
+    "new": 1675
+  }
+}

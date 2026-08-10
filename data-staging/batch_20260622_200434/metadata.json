@@ -1,0 +1,22 @@
+{
+  "batch_id": "batch_20260622_200434",
+  "created_at": "2026-06-22T20:04:34",
+  "status": "deleted",
+  "mode": "validation_only",
+  "notes": "Staged files are not applied to formal dashboard data.",
+  "validation_status": "cancelled",
+  "validation_started_at": "2026-06-22T20:04:34",
+  "validation_finished_at": "2026-06-22T20:04:35",
+  "current_file": null,
+  "current_step": "cancelled",
+  "completed_file_count": 0,
+  "total_file_count": 0,
+  "progress_percent": 100,
+  "error_file": null,
+  "error_step": null,
+  "error_message": null,
+  "last_validated_at": "2026-06-22T20:04:34",
+  "overall_status": "error",
+  "deleted_at": "2026-06-22T20:04:35",
+  "delete_note": "Physical deletion was blocked by the local OS/session; batch is hidden from active lists."
+}

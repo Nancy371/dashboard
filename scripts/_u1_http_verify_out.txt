@@ -1,0 +1,15 @@
+/update-center.html: HTTP 200, Content-Type=text/html; charset=utf-8, Size=925B
+  has_root=True, has_fallback=True, has_defer=True
+/src/update-center.js: HTTP 200, Content-Type=text/javascript; charset=utf-8, Size=11779B
+/src/update-center.css: HTTP 200, Content-Type=text/css; charset=utf-8, Size=4548B
+/src/styles.css: HTTP 200, Content-Type=text/css; charset=utf-8, Size=3734B
+/api/formal-update/status: HTTP 200, Content-Type=application/json; charset=utf-8, Size=1226B
+  sku_count: 1735
+  sku_region_count: 5666
+  gmv: 14887822.22
+  gross_margin_rate: 0.18019706713021186
+  stage: U1
+  keys: ['current_formal_version', 'staging_batches', 'available_candidates', 'snapshots', 'formal_metrics', 'update_center_stage', 'source_scan_enabled', 'validation_enabled', 'formal_update_enabled', 'rollback_enabled', 'notice']
+/api/health: HTTP 200, Content-Type=application/json; charset=utf-8, Size=474B
+
+DONE

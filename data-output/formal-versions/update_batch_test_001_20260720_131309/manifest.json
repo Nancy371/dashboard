@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-07-20T13:13:09",
+  "source_batch_id": "batch_test_001",
+  "update_history": [
+    {
+      "batch_id": "batch_test_001",
+      "updated_at": "2026-07-20T13:13:09",
+      "snapshot_id": "update_20260720_131309",
+      "action": "update"
+    }
+  ],
+  "updated_at": "2026-07-20T13:13:09",
+  "update_batch_id": "batch_test_001",
+  "snapshot_id": "update_20260720_131309",
+  "active_dir": "D:\\sunwanxin.3\\Desktop\\dashboard\\data-output\\formal-versions\\update_batch_test_001_20260720_131309",
+  "file_hashes": {
+    "phase2_sku_region_metrics.csv": "0926c69e145413b7c8ecfac6d33b9720f4a6f1a69bb824bef130d485d4c3cacd",
+    "phase2_sku_summary_metrics.csv": "17329963b824699f46743ea200e8d25e406911cb9c1254e3103c563cd3902b4b",
+    "phase2_region_stock_summary.csv": "62fc562b6f248975223b91e2c3d27a8283cc56676d26d9a0774e7c66add4e166",
+    "phase2_purchaser_stock_summary.csv": "6546f0ea3e7cb66aef72504485f1dd22e6aad5a0b3cbb2e5bbacf74ecafedb0f",
+    "phase2_metrics.json": "3dc82640aaa933d96dbe167d5106dd914b85af60c9018c0991ff6910a1fc0eac"
+  }
+}

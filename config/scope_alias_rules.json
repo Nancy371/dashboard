@@ -1,0 +1,122 @@
+[
+  {
+    "raw_scope_value": "北上广深",
+    "business_confirmed_scope": "北上广深",
+    "normalized_regions": ["北京", "上海", "广州", "深圳"],
+    "target_region_count": 4,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "采销沟通",
+    "business_confirmed_scope": "全国",
+    "normalized_regions": ["杭州", "成都", "湖北", "重庆", "广州", "深圳", "北京", "上海", "天津", "南京", "长丰"],
+    "target_region_count": 11,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "全仓",
+    "business_confirmed_scope": "全国",
+    "normalized_regions": ["杭州", "成都", "湖北", "重庆", "广州", "深圳", "北京", "上海", "天津", "南京", "长丰"],
+    "target_region_count": 11,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "全国（医药经营）",
+    "business_confirmed_scope": "全国",
+    "normalized_regions": ["杭州", "成都", "湖北", "重庆", "广州", "深圳", "北京", "上海", "天津", "南京", "长丰"],
+    "target_region_count": 11,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "替换现有经营城市",
+    "business_confirmed_scope": "全国",
+    "normalized_regions": ["杭州", "成都", "湖北", "重庆", "广州", "深圳", "北京", "上海", "天津", "南京", "长丰"],
+    "target_region_count": 11,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "建议铺货门店清单.xlsx",
+    "business_confirmed_scope": "全国",
+    "normalized_regions": ["杭州", "成都", "湖北", "重庆", "广州", "深圳", "北京", "上海", "天津", "南京", "长丰"],
+    "target_region_count": 11,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "川渝",
+    "business_confirmed_scope": "川渝",
+    "normalized_regions": ["成都", "重庆"],
+    "target_region_count": 2,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "广东",
+    "business_confirmed_scope": "广深",
+    "normalized_regions": ["广州", "深圳"],
+    "target_region_count": 2,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "广深社会店",
+    "business_confirmed_scope": "广深",
+    "normalized_regions": ["广州", "深圳"],
+    "target_region_count": 2,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "广深社区店",
+    "business_confirmed_scope": "广深",
+    "normalized_regions": ["广州", "深圳"],
+    "target_region_count": 2,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  },
+  {
+    "raw_scope_value": "佳创|金宝街|武圣路|东四|京康|枣林|东花市",
+    "business_confirmed_scope": "北京",
+    "normalized_regions": ["北京"],
+    "target_region_count": 1,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "contains_any"
+  },
+  {
+    "raw_scope_value": "京津",
+    "business_confirmed_scope": "京津",
+    "normalized_regions": ["北京", "天津"],
+    "target_region_count": 2,
+    "confirmation_source": "业务人工确认",
+    "effective_stage": "B2A.8 scope-expand修正",
+    "confirmed_at": "2026-06-24",
+    "match_type": "exact"
+  }
+]

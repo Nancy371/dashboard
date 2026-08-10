@@ -1,0 +1,71 @@
+{
+  "stage": "monthly-sales",
+  "status": "passed",
+  "months_processed": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "input_rows_by_month": {
+    "2026-01": 145066,
+    "2026-02": 139833,
+    "2026-03": 140934,
+    "2026-04": 140883,
+    "2026-05": 140751,
+    "2026-06": 142192
+  },
+  "cleaned_rows_by_month": {
+    "2026-01": 4130,
+    "2026-02": 4489,
+    "2026-03": 6519,
+    "2026-04": 9357,
+    "2026-05": 10805,
+    "2026-06": 12794
+  },
+  "duplicate_keys_by_month": {
+    "2026-01": 923,
+    "2026-02": 1014,
+    "2026-03": 1492,
+    "2026-04": 2155,
+    "2026-05": 2510,
+    "2026-06": 2993
+  },
+  "monitored_sku_count": 1735,
+  "sku_region_scope_rows": 5666,
+  "matched_sku_count": 1259,
+  "no_sales_sku_count": 476,
+  "in_scope_sales_rows": 48094,
+  "out_of_scope_sales_rows": 24775,
+  "extra_sku_sales_rows": 776790,
+  "hunan_excluded_rows": 0,
+  "blank_sku_rows": 0,
+  "total_sales_qty_including_yipan": 488217.0,
+  "total_sales_qty_excluding_yipan": 400105.0,
+  "total_gmv": 14887822.22,
+  "total_gross_profit": 2682741.9,
+  "weighted_gross_margin": 0.18019706713021186,
+  "has_stock_no_may_sales_sku_count": 356,
+  "reconciliation_passed": true,
+  "blocked_reasons": [],
+  "started_at": "2026-06-24T14:46:22",
+  "finished_at": "2026-06-24T15:15:27",
+  "duration_seconds": 1744.7807910442352,
+  "output_files": {
+    "monthly_sales_cleaned": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\monthly_sales_cleaned.csv",
+    "monthly_sales_region_sku": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\monthly_sales_region_sku.csv",
+    "monthly_sales_in_scope": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\monthly_sales_in_scope.csv",
+    "monthly_sales_out_of_scope": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\monthly_sales_out_of_scope.csv",
+    "monthly_sales_extra_skus": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\monthly_sales_extra_skus.csv",
+    "sku_region_monthly_sales": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\sku_region_monthly_sales.csv",
+    "sku_monthly_sales_summary": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\sku_monthly_sales_summary.csv",
+    "monthly_sales_metrics": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\monthly-sales\\monthly_sales_metrics.json",
+    "validation_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8月度销售清洗与匹配核验.xlsx",
+    "scope_exclusion_workbook": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A8月度销售铺货范围排除审计.xlsx"
+  },
+  "formal_dashboard_unchanged": true,
+  "candidate_index_unchanged": true,
+  "effective_candidate_created": false
+}

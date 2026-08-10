@@ -1,0 +1,53 @@
+{
+  "stage": "weekly-data",
+  "status": "passed",
+  "source_file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\启用、库存、动销数据\\静姐每周五销售明细数据.xlsx",
+  "source_sheet": "静姐每周五销售明细数据_20260623122723_liuh",
+  "source_hash": "18851a51c2ccfe0a4bee7e49716620b995e22b4fcb1c91699c74dcebf25a6385",
+  "source_workbook_time": "2026-06-23 12:27:23",
+  "input_rows": 55700,
+  "cleaned_rows": 55700,
+  "duplicate_key_count": 0,
+  "weekly_distinct_sku_count": 13928,
+  "matched_sku_count": 1589,
+  "unmatched_master_sku_count": 146,
+  "extra_weekly_sku_count": 12339,
+  "quality_issue_count": 52975,
+  "issue_summary": [
+    {
+      "issue_type": "门店数字段为空或非数值",
+      "count": 33635
+    },
+    {
+      "issue_type": "含一盘货动销门店数大于有库存门店数",
+      "count": 8841
+    },
+    {
+      "issue_type": "剔除一盘货动销门店数大于有库存门店数",
+      "count": 7204
+    },
+    {
+      "issue_type": "有库存门店数大于启用门店数",
+      "count": 3295
+    }
+  ],
+  "has_changfeng": true,
+  "city_sku_unique": true,
+  "stock_rate_generated": true,
+  "sell_through_rate_generated": true,
+  "old_inventory_source_read": false,
+  "started_at": "2026-06-24T09:41:26",
+  "finished_at": "2026-06-24T09:42:22",
+  "duration_seconds": 56.65739059448242,
+  "output_files": {
+    "weekly_data_cleaned": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\weekly-data\\weekly_data_cleaned.csv",
+    "weekly_data_matched": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\weekly-data\\weekly_data_matched.csv",
+    "weekly_data_unmatched_master_skus": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\weekly-data\\weekly_data_unmatched_master_skus.csv",
+    "weekly_data_extra_skus": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\weekly-data\\weekly_data_extra_skus.csv",
+    "weekly_data_quality_issues": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\weekly-data\\weekly_data_quality_issues.csv",
+    "weekly_data_metrics": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\weekly-data\\weekly_data_metrics.json"
+  },
+  "formal_dashboard_unchanged": true,
+  "candidate_index_unchanged": true,
+  "effective_candidate_created": false
+}

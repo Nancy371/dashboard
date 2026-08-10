@@ -1,0 +1,54 @@
+============================================================
+指标差异核查: 1401 vs 1281, 476 vs 356
+============================================================
+
+--- 1. 有效计算动销率SKU数: 1401 vs 1281 ---
+使用列: sku_in_stock_store_count
+方法A (summary级 in_stock_store_count>0): 1401
+方法B (B2A.8 sell_through_rate_valid_sku_count): 1281
+方法C (detail级 SUM(in_stock_store_count)>0): 1401
+
+summary中与库存相关的列:
+  sku_in_stock_store_count: 样例=['67.0', '207.0', '9.0']
+  sku_stock_rate: 样例=['0.9852941176470589', '0.9583333333333334', '1.0']
+  stock_rate_valid_flag: 样例=['True', 'True', 'True']
+  stock_rate_zero_flag: 样例=['False', 'False', 'False']
+  stock_rate_between_0_and_50_flag: 样例=['False', 'False', 'False']
+  low_stock_rate_flag: 样例=['False', 'False', 'False']
+  in_stock_but_may_sales_zero_flag: 样例=['False', 'False', 'False']
+  store_in_stock_rate: 样例=['0.9852941176470589', '0.9583333333333334', '1.0']
+
+差异分析: 1401 - 1281 = 120
+flag_1401=True的SKU数: 1401
+sell_through_rate_valid_flag=True的SKU数: 1281
+在1401但不在1281中的SKU数: 120
+  SKU 100339318392: sku_in_stock_store_count=5.0, sell_through_rate_valid_flag=False, store_sell_through_rate_90d=
+  SKU 100369063292: sku_in_stock_store_count=30.0, sell_through_rate_valid_flag=False, store_sell_through_rate_90d=
+  SKU 100289029136: sku_in_stock_store_count=37.0, sell_through_rate_valid_flag=False, store_sell_through_rate_90d=
+  SKU 100370517628: sku_in_stock_store_count=12.0, sell_through_rate_valid_flag=False, store_sell_through_rate_90d=
+  SKU 100084210527: sku_in_stock_store_count=1.0, sell_through_rate_valid_flag=False, store_sell_through_rate_90d=
+
+--- 2. 当前有库存但5月销量为0: 476 vs 356 ---
+no_sales_flag=True: 476
+business_issue_tags含'当前有库存但5月销量为0': 356
+
+API字段映射:
+has_stock_no_recent_sales_sku_count = no_sales_flag=True = 476
+B2A.8 in_stock_but_may_sales_zero_sku_count = 356
+差异: 476 - 356 = 120
+476是'无销售SKU数'(no_sales_sku_count)
+356是'当前有库存但5月销量为0'(in_stock_but_may_sales_zero_sku_count)
+
+交叉分析:
+  no_sales_flag=True AND 含'当前有库存但': 156
+  no_sales_flag=True AND 不含'当前有库存但': 320
+  no_sales_flag=False AND 含'当前有库存但': 200
+
+source-checkpoints.json记录:
+  no_sales_sku_count: 476
+  in_stock_but_may_sales_zero_sku_count: 356
+  sell_through_rate_valid_sku_count: 1281
+
+============================================================
+核查完成
+============================================================

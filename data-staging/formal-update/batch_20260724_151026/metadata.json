@@ -1,0 +1,19 @@
+{
+  "batch_id": "batch_20260724_151026",
+  "created_at": "2026-07-24T15:10:26",
+  "status": "previewed",
+  "scan_status": "completed",
+  "has_blocking_errors": false,
+  "file_count": 15,
+  "task_status": "success",
+  "task_step": "formal_update_completed",
+  "task_updated_at": "2026-07-24T15:14:21",
+  "task_result_summary": "success=True snapshot=update_20260724_151419",
+  "validation_status": "completed",
+  "validated_at": "2026-07-24T15:13:10",
+  "overall_status": "warning",
+  "blocking_count": 0,
+  "warning_count": 3,
+  "preview_status": "completed",
+  "previewed_at": "2026-07-24T15:13:29"
+}

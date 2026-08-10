@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "batch_id": "batch_20260708_132325",
+  "snapshot_id": "update_20260708_140507",
+  "updated_at": "2026-07-08T14:05:08",
+  "verification": {
+    "verified": true,
+    "sku_count": 1447,
+    "sku_region_count": 0,
+    "message": "API验证通过: SKU=1447, SKU×区域=0"
+  },
+  "generated_files": {
+    "detail_rows": 4325,
+    "summary_rows": 1447,
+    "region_rows": 11,
+    "purchaser_rows": 22
+  },
+  "version_dir": "data-output/formal-versions/update_batch_20260708_132325_20260708_140508",
+  "pointer": {
+    "active_dir": "data-output/formal-versions/update_batch_20260708_132325_20260708_140508",
+    "updated_at": "2026-07-08T14:05:08",
+    "batch_id": "batch_20260708_132325",
+    "snapshot_id": "update_20260708_140507",
+    "action": "update"
+  },
+  "message": "正式数据更新成功"
+}

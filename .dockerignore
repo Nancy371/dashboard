@@ -1,0 +1,115 @@
+# Version control
+.git
+.gitignore
+
+# IDE and editor files
+.vscode
+.idea
+*.swp
+*.swo
+
+# JoyCode agent files
+.agents
+.joycode
+
+# Python virtual environment and cache
+backend/.venv
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+pytest-cache-files-*
+
+# Node.js dependencies and build artifacts
+.pnpm-store
+frontend/node_modules
+frontend/dist
+
+# Logs (created at runtime)
+logs
+
+# Hotfix backups
+hotfix-backups
+
+# Temporary and diagnostic files
+tmp_phase3b2a0
+_*.txt
+_*.py
+_*.json
+_*.bat
+
+# Large test/import data (not needed at runtime)
+导入测试文件副本
+
+# Docker-related
+Dockerfile
+.dockerignore
+
+# Documentation (not needed at runtime)
+PRD
+docs-output/screenshots
+
+# Snapshots (large, can be regenerated)
+# Note: snapshots directory IS needed by update_service, so we keep it
+
+# Build artifacts
+*.egg-info
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# =========================================================================
+# 新品基础数据 (Chinese-named dir): we no longer COPY this dir at all.
+# DevCloud BuildKit repeatedly failed with `"/新品基础数据": not found`
+# (Chinese-name checksum mismatch), regardless of .dockerignore rules or
+# whole-dir vs per-file COPY. The Dockerfile now COPYs an ASCII staging dir
+# (new_product_base/) and renames files to the Chinese paths inside the
+# container, so the Chinese dir name never needs to match in the build
+# context. Keep new_product_base/ OUT of any ignore rule below.
+# The 74MB master table (新品基础数据.xlsx) is intentionally excluded.
+
+# Required deployment inputs: preserve these exact ASCII build-context paths
+# even if a later broad Excel or base-directory ignore pattern is added.
+!new_product_base/
+!new_product_base/owner_table.xlsx
+!new_product_base/sku_base.xlsx
+!new_product_base/sku_table.xlsx
+
+# Base64 deployment assets must remain in the JoyCode build context.
+!deploy_assets/
+!deploy_assets/owner_table.xlsx.b64
+!deploy_assets/purchase_owner_table.xlsx.b64
+!deploy_assets/sku_base.xlsx.b64
+!deploy_assets/sku_table.xlsx.b64
+# =========================================================================
+# Local test runs, unpacked deployment archives, and generated audit artifacts.
+# They are never read by the running dashboard and must not be uploaded.
+.test-tmp/
+pytest-run-*/
+.pytest-attention/
+.pytest-store-arrived/
+pytest-cache-files-*/
+outputs/
+hotfix-backups/
+tmp_phase*/
+.pnpm-store/
+frontend/node_modules/
+backend/.venv/
+导入测试文件副本/
+
+# Historical/rebuild artifacts. The dashboard loads the active formal data only.
+data-staging/
+versions/
+snapshots/
+baseline/
+docs-output/
+logs/
+
+# Development metadata and caches.
+.git/
+.agents/
+.joycode/
+__pycache__/
+*.py[cod]
+.pytest_cache/

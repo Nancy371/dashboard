@@ -1,0 +1,29 @@
+{
+  "auto_login_enabled": true,
+  "allowed_erps": [
+    "zhaoshanshan.79",
+    "yanglu.1800",
+    "wangxiaojun.158",
+    "lixueqin29",
+    "kongxiru.carolyn",
+    "chenwei.1148",
+    "liukexin.62",
+    "zhengzhibin8",
+    "chenqin.0821",
+    "chaiyuan.15",
+    "litianzhi.8",
+    "hushunyi.3",
+    "fengyuanyuan.2026",
+    "lujing.179",
+    "jishuye.1",
+    "chenyi.496",
+    "gaohui110",
+    "sunwanxin.3",
+    "zouyue.36",
+    "liangketing.1"
+  ],
+  "admin_erps": [
+    "sunwanxin.3"
+  ],
+  "local_dev_admin_erp": "sunwanxin.3"
+}

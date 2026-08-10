@@ -1,0 +1,15 @@
+.import-page { padding: 18px; }
+.slot-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 16px 0; }
+.slot { background: #fff; border: 1px dashed #cbd5e1; border-radius: 8px; padding: 14px; min-height: 132px; }
+.slot.drag { border-color: #1677ff; background: #eff6ff; }
+.slot h3 { margin: 0 0 8px; font-size: 16px; }
+.slot small { color: #64748b; display: block; margin-bottom: 8px; }
+.slot .file-meta { color: #1f2937; font-size: 13px; line-height: 1.6; }
+.summary-strip { display: flex; gap: 12px; flex-wrap: wrap; margin: 12px 0; }
+.summary-strip span { background: #fff; border-radius: 8px; padding: 10px 12px; box-shadow: 0 1px 3px rgba(15,23,42,.08); }
+.validation-table { width: 100%; min-width: 1100px; }
+.issue-list { display: grid; gap: 8px; }
+.issue { border-left: 4px solid #f59e0b; background: #fffbeb; padding: 8px 10px; border-radius: 4px; }
+.issue.error { border-color: #ef4444; background: #fef2f2; }
+.preview-box { max-height: 360px; overflow: auto; }
+@media (max-width: 900px) { .slot-grid { grid-template-columns: 1fr; } }

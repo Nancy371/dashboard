@@ -1,0 +1,817 @@
+{
+  "batch_id": "batch_20260724_113133",
+  "validated_at": "2026-07-24T11:32:38",
+  "overall_status": "warning",
+  "blocking_count": 0,
+  "warning_count": 3,
+  "pass_count": 25,
+  "issues": [
+    {
+      "level": "warning",
+      "item": "空SKU编码",
+      "message": "49行SKU编码为空，已记录",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "空SKU已记录",
+      "message": "49行空SKU已被记录，不参与计算",
+      "sample": []
+    },
+    {
+      "level": "warning",
+      "item": "未建码SKU",
+      "message": "73行SKU编码为空或标记为暂未建码，将在明细中显示为未建码",
+      "sample": []
+    },
+    {
+      "level": "warning",
+      "item": "采购负责人为空",
+      "message": "42行采购负责人为空",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "纯运动式补品过会时间",
+      "message": "456行纯运动式补品过会时间为空，允许显示--",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "SKU×城市去重",
+      "message": "展开后发现58个重复SKU×城市，将按最早过会时间保留",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "sku底表识别",
+      "message": "已识别sku底表.xlsx，数据行1649行，展开后SKU×区域4578行",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "周五未匹配规则",
+      "message": "周五数据未匹配的记录将保留空值",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "新品动销率字段识别",
+      "message": "已识别A/B/C/D/G列：城市/战区、区域/部门、门店、商品编码、近90天门店有货天数",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "库存明细总记录数",
+      "message": "3051",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "成功匹配过会时间的记录数",
+      "message": "2694",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "未匹配过会时间的记录数",
+      "message": "357",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "门店已到货记录数",
+      "message": "266",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "关注门店到货记录数",
+      "message": "62",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "关注仓到货记录数",
+      "message": "311",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "无需关注记录数",
+      "message": "2412",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "重复城市×SKU数量",
+      "message": "0",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "广东重复合并数量",
+      "message": "423",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "异常日期数量",
+      "message": "0",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "月度销售汇总格式",
+      "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "月度销售汇总格式",
+      "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "月度销售汇总格式",
+      "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "月度销售汇总格式",
+      "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "月度销售汇总格式",
+      "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "月度销售汇总格式",
+      "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "月度销售汇总格式",
+      "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "基础数据模式",
+      "message": "已启用sku底表.xlsx单表模式，旧双表不参与预览和正式更新",
+      "sample": []
+    },
+    {
+      "level": "pass",
+      "item": "11城规则",
+      "message": "正式11城规则保持不变: 杭州、成都、湖北、重庆、广州、深圳、北京、上海、天津、南京、长丰",
+      "sample": []
+    }
+  ],
+  "file_results": [
+    {
+      "name": "sku底表.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\新品基础数据\\sku底表.xlsx",
+      "file_type": "new_product",
+      "status": "warning",
+      "issues": [
+        {
+          "level": "warning",
+          "item": "空SKU编码",
+          "message": "49行SKU编码为空，已记录",
+          "sample": []
+        },
+        {
+          "level": "pass",
+          "item": "空SKU已记录",
+          "message": "49行空SKU已被记录，不参与计算",
+          "sample": []
+        },
+        {
+          "level": "warning",
+          "item": "未建码SKU",
+          "message": "73行SKU编码为空或标记为暂未建码，将在明细中显示为未建码",
+          "sample": []
+        },
+        {
+          "level": "warning",
+          "item": "采购负责人为空",
+          "message": "42行采购负责人为空",
+          "sample": []
+        },
+        {
+          "level": "pass",
+          "item": "纯运动式补品过会时间",
+          "message": "456行纯运动式补品过会时间为空，允许显示--",
+          "sample": []
+        },
+        {
+          "level": "pass",
+          "item": "SKU×城市去重",
+          "message": "展开后发现58个重复SKU×城市，将按最早过会时间保留",
+          "sample": []
+        },
+        {
+          "level": "pass",
+          "item": "sku底表识别",
+          "message": "已识别sku底表.xlsx，数据行1649行，展开后SKU×区域4578行",
+          "sample": []
+        }
+      ],
+      "sheet_name": null,
+      "row_count": 1649,
+      "field_count": 10,
+      "field_mapping": {
+        "sku_code": "编码",
+        "product_name": "商品名称",
+        "spec": "规格",
+        "manufacturer": "生产厂商",
+        "brand": null,
+        "region": "提报城市",
+        "report_city_raw": "提报城市",
+        "standard_city_scope": "城市（标准化）",
+        "purchaser": "采购",
+        "procurement_type": "集地",
+        "meeting_type": "类型",
+        "approval_date": "过会时间",
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": null,
+        "qty_without_yph": null,
+        "sales_amount": null,
+        "gross_profit": null,
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": [],
+      "sku_table_summary": {
+        "row_count": 1649,
+        "nonblank_sku_rows": 1576,
+        "blank_sku_rows": 73,
+        "unique_real_skus": 1440,
+        "analysis_sku_count_including_unbuilt": 1513,
+        "sku_region_before_dedupe": 4636,
+        "sku_region_after_dedupe": 4578,
+        "meeting_type_distribution": {
+          "新品会": 1187,
+          "运动式补品": 456,
+          "新品会与运动式补品": 6
+        },
+        "procurement_type_distribution": {
+          "地采": 1166,
+          "集采": 483
+        }
+      }
+    },
+    {
+      "name": "静姐每周五销售明细数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据\\静姐每周五销售明细数据.csv",
+      "file_type": "weekly_data",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "周五未匹配规则",
+          "message": "周五数据未匹配的记录将保留空值",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 55996,
+      "field_count": 34,
+      "field_mapping": {
+        "sku_code": "sku_id",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": "city",
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": null,
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": "dept_name_3",
+        "fourth_dept": null,
+        "enabled_store_count": "启用门店数",
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": "库存数量",
+        "available_stock_qty": null,
+        "in_stock_store_count": "有库存门店数",
+        "sales_store_count_excluding_yipan_90d": "剔除一盘货动销门店数_近90天",
+        "sales_store_count_including_yipan_90d": "动销门店数_近90天",
+        "qty_with_yph": null,
+        "qty_without_yph": null,
+        "sales_amount": null,
+        "gross_profit": "京东毛利额_近90天",
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": "线下销量_近90天",
+        "offline_amount": "线下销售额_近90天",
+        "offline_profit": "线下毛利额_近90天"
+      },
+      "missing_required_fields": []
+    },
+    {
+      "name": "新品动销率.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据\\新品动销率.csv",
+      "file_type": "sell_through_data",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "新品动销率字段识别",
+          "message": "已识别A/B/C/D/G列：城市/战区、区域/部门、门店、商品编码、近90天门店有货天数",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 93190,
+      "field_count": 18,
+      "field_mapping": {
+        "sku_code": "商品编码",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": null,
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": null,
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": "三级部门名称",
+        "fourth_dept": "四级部门名称",
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": "求和_门店可用库存数量",
+        "available_stock_qty": "求和_门店可用库存数量",
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": null,
+        "qty_without_yph": null,
+        "sales_amount": null,
+        "gross_profit": "求和_近90天毛利额",
+        "o2o_qty": "求和_近90天O2O销量",
+        "o2o_amount": "求和_近90天O2O销售额",
+        "o2o_profit": "求和_近90天O2O毛利额",
+        "offline_qty": "求和_近90天线下销量",
+        "offline_amount": "求和_近90天线下销售额",
+        "offline_profit": "求和_近90天线下毛利额"
+      },
+      "missing_required_fields": []
+    },
+    {
+      "file_type": "inventory_t1",
+      "filename": "总部库存分析t1数据.xlsx",
+      "status": "pass",
+      "validation_detail": {
+        "source_path": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据\\总部库存分析t1数据.xlsx",
+        "source_sheet": "总部库存分析t1数据_20260724092706",
+        "source_dimension_compatibility": "忽略错误dimension ref，流式解析worksheet XML实际row/cell",
+        "raw_rows": 88326,
+        "excluded_headquarters_rows": 18780,
+        "rows_after_headquarters_exclusion": 69546,
+        "matched_new_sku_rows": 5568,
+        "final_rows": 3051,
+        "unmatched_new_sku_count": 23323,
+        "unmapped_warehouses": {},
+        "duplicate_city_sku_count": 0,
+        "conflicts": [],
+        "abnormal_skus": [],
+        "unresolved_sku_scopes": [],
+        "approval_date_matched_rows": 2694,
+        "approval_date_unmatched_rows": 357,
+        "store_arrived_rows": 266,
+        "store_arrival_attention_rows": 62,
+        "warehouse_arrival_attention_rows": 311,
+        "no_attention_rows": 2412,
+        "guangdong_duplicate_merge_count": 423,
+        "abnormal_date_count": 0,
+        "city_counts": {
+          "上海": 334,
+          "北京": 306,
+          "南京": 377,
+          "天津": 204,
+          "广东": 459,
+          "成都": 356,
+          "杭州": 337,
+          "湖北": 271,
+          "重庆": 258,
+          "长丰": 149
+        },
+        "blocking": false,
+        "generated_at": "2026-07-24T11:32:37"
+      }
+    },
+    {
+      "name": "1月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\1月全品销售数据.csv",
+      "file_type": "monthly_sales",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "月度销售汇总格式",
+          "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 70645,
+      "field_count": 6,
+      "field_mapping": {
+        "sku_code": "商品编码",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": "城市名称",
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": "销售渠道类型名称",
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": "销售数量",
+        "qty_without_yph": "销售数量",
+        "sales_amount": "商品销售额",
+        "gross_profit": "毛利额",
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": []
+    },
+    {
+      "name": "2月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\2月全品销售数据.csv",
+      "file_type": "monthly_sales",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "月度销售汇总格式",
+          "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 71612,
+      "field_count": 6,
+      "field_mapping": {
+        "sku_code": "商品编码",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": "城市名称",
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": "销售渠道类型名称",
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": "销售数量",
+        "qty_without_yph": "销售数量",
+        "sales_amount": "商品销售额",
+        "gross_profit": "毛利额",
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": []
+    },
+    {
+      "name": "3月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\3月全品销售数据.csv",
+      "file_type": "monthly_sales",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "月度销售汇总格式",
+          "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 75489,
+      "field_count": 6,
+      "field_mapping": {
+        "sku_code": "商品编码",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": "城市名称",
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": "销售渠道类型名称",
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": "销售数量",
+        "qty_without_yph": "销售数量",
+        "sales_amount": "商品销售额",
+        "gross_profit": "毛利额",
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": []
+    },
+    {
+      "name": "4月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\4月全品销售数据.csv",
+      "file_type": "monthly_sales",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "月度销售汇总格式",
+          "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 76859,
+      "field_count": 6,
+      "field_mapping": {
+        "sku_code": "商品编码",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": "城市名称",
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": "销售渠道类型名称",
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": "销售数量",
+        "qty_without_yph": "销售数量",
+        "sales_amount": "商品销售额",
+        "gross_profit": "毛利额",
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": []
+    },
+    {
+      "name": "5月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\5月全品销售数据.csv",
+      "file_type": "monthly_sales",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "月度销售汇总格式",
+          "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 77712,
+      "field_count": 6,
+      "field_mapping": {
+        "sku_code": "商品编码",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": "城市名称",
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": "销售渠道类型名称",
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": "销售数量",
+        "qty_without_yph": "销售数量",
+        "sales_amount": "商品销售额",
+        "gross_profit": "毛利额",
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": []
+    },
+    {
+      "name": "6月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\6月全品销售数据.csv",
+      "file_type": "monthly_sales",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "月度销售汇总格式",
+          "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 78079,
+      "field_count": 6,
+      "field_mapping": {
+        "sku_code": "商品编码",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": "城市名称",
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": "销售渠道类型名称",
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": "销售数量",
+        "qty_without_yph": "销售数量",
+        "sales_amount": "商品销售额",
+        "gross_profit": "毛利额",
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": []
+    },
+    {
+      "name": "7月至昨全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\7月至昨全品销售数据.csv",
+      "file_type": "monthly_sales",
+      "status": "pass",
+      "issues": [
+        {
+          "level": "pass",
+          "item": "月度销售汇总格式",
+          "message": "已识别城市、渠道、SKU、销量、销售额和毛利额汇总字段",
+          "sample": []
+        }
+      ],
+      "sheet_name": "CSV",
+      "row_count": 75822,
+      "field_count": 6,
+      "field_mapping": {
+        "sku_code": "商品编码",
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": "城市名称",
+        "report_city_raw": null,
+        "standard_city_scope": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "meeting_type": "销售渠道类型名称",
+        "approval_date": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "in_stock_store_count": null,
+        "sales_store_count_excluding_yipan_90d": null,
+        "sales_store_count_including_yipan_90d": null,
+        "qty_with_yph": "销售数量",
+        "qty_without_yph": "销售数量",
+        "sales_amount": "商品销售额",
+        "gross_profit": "商品毛利额",
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": []
+    }
+  ]
+}

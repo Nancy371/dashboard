@@ -1,0 +1,12 @@
+CWD: d:\sunwanxin.3\Desktop\新品复盘看板（joycode接管）2
+sys.path[0]: d:\sunwanxin.3\Desktop\新品复盘看板（joycode接管）2
+data_service imported OK
+formal_update_status() OK
+Keys: ['current_formal_version', 'staging_batches', 'available_candidates', 'snapshots', 'formal_metrics', 'update_center_stage', 'source_scan_enabled', 'validation_enabled', 'formal_update_enabled', 'rollback_enabled', 'notice']
+sku_count: 1735
+sku_region_count: 5666
+gmv: 14887822.22
+gross_margin_rate: 0.18019706713021186
+stage: U1
+
+DONE

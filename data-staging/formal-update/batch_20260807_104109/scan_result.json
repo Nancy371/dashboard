@@ -1,0 +1,163 @@
+{
+  "batch_id": "batch_20260807_104109",
+  "scanned_at": "2026-08-07T10:41:09",
+  "source_directories": {
+    "new_product": "D:\\sunwanxin.3\\Desktop\\dashboard\\新品基础数据",
+    "weekly_data": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据",
+    "sales_data": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据"
+  },
+  "files": [
+    {
+      "name": "sku底表.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\新品基础数据\\sku底表.xlsx",
+      "size": 161545,
+      "modified_time": "2026-08-07T09:39:35",
+      "sha256": "49ac85c48c30349ac8ecc48a574df8fe1a67f086faa871796499a01098ac0569",
+      "file_type": "new_product",
+      "filename": "sku底表.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "商品部人员分工表.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\新品基础数据\\商品部人员分工表.xlsx",
+      "size": 11493,
+      "modified_time": "2026-07-23T15:26:27",
+      "sha256": "2ab9caf807686856e956db11758d05905b171262273d33058419b988a10ae79c",
+      "file_type": "ignored_base_file",
+      "status": "ignored",
+      "ignore_reason": "单表模式下仅使用sku底表.xlsx，旧基础表不参与预览和正式更新",
+      "filename": "商品部人员分工表.xlsx"
+    },
+    {
+      "name": "总部库存分析t1数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据\\总部库存分析t1数据.xlsx",
+      "size": 53302636,
+      "modified_time": "2026-08-07T09:25:12",
+      "sha256": "4ba1082d197b20593225d1681733f603af53abeec1e6c14ce875e69eaaa8963c",
+      "file_type": "inventory_t1",
+      "filename": "总部库存分析t1数据.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "新品动销率.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据\\新品动销率.csv",
+      "size": 12909524,
+      "modified_time": "2026-08-07T10:15:53",
+      "sha256": "b5066ddc71d39d0e9c436bfd53ea0789b309c4332b901230afadcd84a98c5d6c",
+      "file_type": "sell_through_data",
+      "filename": "新品动销率.csv",
+      "status": "found"
+    },
+    {
+      "name": "静姐每周五销售明细数据.xlsx",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\启用、库存、动销数据\\静姐每周五销售明细数据.xlsx",
+      "size": 11414483,
+      "modified_time": "2026-07-31T15:51:29",
+      "sha256": "9b75ca8c310aa45772db573aa4b1948bfba32b65f6c086111e1defeb4373d271",
+      "file_type": "weekly_data",
+      "filename": "静姐每周五销售明细数据.xlsx",
+      "status": "found"
+    },
+    {
+      "name": "1月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\1月全品销售数据.csv",
+      "size": 4825976,
+      "modified_time": "2026-07-16T15:13:50",
+      "sha256": "548a6f11ccd7f6f7da38bfc75d530404102c1ff9a26fd206cb57015b16460946",
+      "file_type": "monthly_sales",
+      "month": 1,
+      "filename": "1月全品销售数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "2月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\2月全品销售数据.csv",
+      "size": 4880932,
+      "modified_time": "2026-07-16T15:13:57",
+      "sha256": "8e7be4d0bc2c2b7e90c3cf27e557250b94eaf13e76595ee3aa5cff3cf1306786",
+      "file_type": "monthly_sales",
+      "month": 2,
+      "filename": "2月全品销售数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "3月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\3月全品销售数据.csv",
+      "size": 5174915,
+      "modified_time": "2026-07-16T15:14:05",
+      "sha256": "6330a85365a142f625ebe662fa1bdaba71340645e7a0c75ece2072575848a7f7",
+      "file_type": "monthly_sales",
+      "month": 3,
+      "filename": "3月全品销售数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "4月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\4月全品销售数据.csv",
+      "size": 5279319,
+      "modified_time": "2026-07-16T15:14:13",
+      "sha256": "769196327115e2788e549d3afb6446b7993cfde34916f855e987db1a57c8e9f6",
+      "file_type": "monthly_sales",
+      "month": 4,
+      "filename": "4月全品销售数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "5月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\5月全品销售数据.csv",
+      "size": 5345207,
+      "modified_time": "2026-07-16T15:14:20",
+      "sha256": "da6418924cc23cfc7e00aac0f29718bdcfcecac5669e6a3cfb52a99fe4e75e8d",
+      "file_type": "monthly_sales",
+      "month": 5,
+      "filename": "5月全品销售数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "6月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\6月全品销售数据.csv",
+      "size": 5376313,
+      "modified_time": "2026-07-16T15:14:26",
+      "sha256": "230bed880c04ffda9532d8a48be8aa588d3940f15d0e83ab11420b64918d4816",
+      "file_type": "monthly_sales",
+      "month": 6,
+      "filename": "6月全品销售数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "7月至昨全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\7月至昨全品销售数据.csv",
+      "size": 5770301,
+      "modified_time": "2026-08-03T13:39:17",
+      "sha256": "222339f32bb5a6ddf620e1eb2fea333ea888b7be23aec74ccc6e078ab66a4065",
+      "file_type": "monthly_sales",
+      "month": 7,
+      "filename": "7月至昨全品销售数据.csv",
+      "status": "found"
+    },
+    {
+      "name": "8月全品销售数据.csv",
+      "path": "D:\\sunwanxin.3\\Desktop\\dashboard\\销售数据\\8月全品销售数据.csv",
+      "size": 4234807,
+      "modified_time": "2026-08-07T10:31:03",
+      "sha256": "54b9514cecf6800dc4999dc6b94c580312ac46792224253766a05794d93fce4e",
+      "file_type": "monthly_sales",
+      "month": 8,
+      "filename": "8月全品销售数据.csv",
+      "status": "found"
+    }
+  ],
+  "file_count": 13,
+  "type_counts": {
+    "new_product": 1,
+    "inventory_t1": 1,
+    "sell_through_data": 1,
+    "weekly_data": 1,
+    "monthly_sales": 8
+  },
+  "errors": [],
+  "warnings": [],
+  "has_required_files": true,
+  "missing_types": [],
+  "duplicates": []
+}

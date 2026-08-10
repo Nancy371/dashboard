@@ -1,0 +1,3800 @@
+{
+  "batch_id": "batch_20260728_105959",
+  "computed_at": "2026-07-28T11:01:11",
+  "preview_metrics": {
+    "sku_count": 1513,
+    "unbuilt_sku_count": 73,
+    "sku_region_count": 4578,
+    "central_procurement_sku_count": 429,
+    "local_procurement_sku_count": 1092,
+    "new_product_meeting_sku_count": 1158,
+    "sport_product_meeting_sku_count": 379,
+    "both_meeting_sku_count": 6,
+    "rate_diagnostics": {
+      "stock_rate_over_100_sku_region_count": 252,
+      "stock_rate_over_100_regions": [
+        "上海",
+        "北京",
+        "南京",
+        "天津",
+        "广州",
+        "成都",
+        "杭州",
+        "深圳",
+        "湖北",
+        "重庆",
+        "长丰"
+      ],
+      "sell_through_source_denominator_zero_sku_region_count": 2702,
+      "sell_through_rate_over_100_count": 0,
+      "sell_through_source_samples": [
+        {
+          "sku_code_norm": "100000059746",
+          "region_standard": "广州",
+          "product_name": "都乐 金嗓子喉片 2g*16片/盒  疏风清热 解毒利咽 芳香辟秽 咽炎片 喉宝",
+          "effective_calculation_store_90d_count": "50",
+          "sell_through_store_90d_with_yipan_count": "50"
+        },
+        {
+          "sku_code_norm": "100000059746",
+          "region_standard": "深圳",
+          "product_name": "都乐 金嗓子喉片 2g*16片/盒  疏风清热 解毒利咽 芳香辟秽 咽炎片 喉宝",
+          "effective_calculation_store_90d_count": "64",
+          "sell_through_store_90d_with_yipan_count": "64"
+        },
+        {
+          "sku_code_norm": "100000060865",
+          "region_standard": "广州",
+          "product_name": "十滴水",
+          "effective_calculation_store_90d_count": "49",
+          "sell_through_store_90d_with_yipan_count": "49"
+        },
+        {
+          "sku_code_norm": "100000060865",
+          "region_standard": "杭州",
+          "product_name": "十滴水[乙]/5ml*10",
+          "effective_calculation_store_90d_count": "32",
+          "sell_through_store_90d_with_yipan_count": "31"
+        },
+        {
+          "sku_code_norm": "100000060865",
+          "region_standard": "深圳",
+          "product_name": "十滴水",
+          "effective_calculation_store_90d_count": "59",
+          "sell_through_store_90d_with_yipan_count": "58"
+        },
+        {
+          "sku_code_norm": "100000100531",
+          "region_standard": "长丰",
+          "product_name": "东秦牌 香菊片 0.3g*60片急慢性鼻炎鼻窦炎 鼻痒喷嚏鼻塞流涕",
+          "effective_calculation_store_90d_count": "8",
+          "sell_through_store_90d_with_yipan_count": "8"
+        },
+        {
+          "sku_code_norm": "100000413122",
+          "region_standard": "南京",
+          "product_name": "哈瑞美 复方樟脑乳膏（OTC） 20克 武汉诺安药业有限公司",
+          "effective_calculation_store_90d_count": "29",
+          "sell_through_store_90d_with_yipan_count": "23"
+        },
+        {
+          "sku_code_norm": "100000413122",
+          "region_standard": "湖北",
+          "product_name": "复方樟脑乳膏",
+          "effective_calculation_store_90d_count": "13",
+          "sell_through_store_90d_with_yipan_count": "13"
+        },
+        {
+          "sku_code_norm": "100002534159",
+          "region_standard": "上海",
+          "product_name": "美皮护自粘性软聚硅酮瘢痕敷贴",
+          "effective_calculation_store_90d_count": "20",
+          "sell_through_store_90d_with_yipan_count": "18"
+        },
+        {
+          "sku_code_norm": "100002930397",
+          "region_standard": "湖北",
+          "product_name": "银杏叶滴丸",
+          "effective_calculation_store_90d_count": "13",
+          "sell_through_store_90d_with_yipan_count": "10"
+        },
+        {
+          "sku_code_norm": "100004055986",
+          "region_standard": "深圳",
+          "product_name": "舒尔佳奥利司他胶囊120mg*14粒",
+          "effective_calculation_store_90d_count": "3",
+          "sell_through_store_90d_with_yipan_count": "2"
+        },
+        {
+          "sku_code_norm": "100004588231",
+          "region_standard": "杭州",
+          "product_name": "金莲花颗粒[乙]/8g*9袋",
+          "effective_calculation_store_90d_count": "33",
+          "sell_through_store_90d_with_yipan_count": "24"
+        },
+        {
+          "sku_code_norm": "100004859527",
+          "region_standard": "长丰",
+          "product_name": "清开灵颗粒",
+          "effective_calculation_store_90d_count": "8",
+          "sell_through_store_90d_with_yipan_count": "8"
+        },
+        {
+          "sku_code_norm": "100004938360",
+          "region_standard": "上海",
+          "product_name": "麝香祛痛气雾剂",
+          "effective_calculation_store_90d_count": "19",
+          "sell_through_store_90d_with_yipan_count": "6"
+        },
+        {
+          "sku_code_norm": "100005190823",
+          "region_standard": "杭州",
+          "product_name": "感冒疏风颗粒[康恩贝][甲]/10g*10袋",
+          "effective_calculation_store_90d_count": "30",
+          "sell_through_store_90d_with_yipan_count": "30"
+        },
+        {
+          "sku_code_norm": "100005549672",
+          "region_standard": "成都",
+          "product_name": "复方感冒灵片",
+          "effective_calculation_store_90d_count": "29",
+          "sell_through_store_90d_with_yipan_count": "27"
+        },
+        {
+          "sku_code_norm": "100005801677",
+          "region_standard": "长丰",
+          "product_name": "复方醋酸氟轻松酊",
+          "effective_calculation_store_90d_count": "4",
+          "sell_through_store_90d_with_yipan_count": "3"
+        },
+        {
+          "sku_code_norm": "100005839344",
+          "region_standard": "广州",
+          "product_name": "小葵花 小儿柴桂退热颗粒",
+          "effective_calculation_store_90d_count": "34",
+          "sell_through_store_90d_with_yipan_count": "34"
+        },
+        {
+          "sku_code_norm": "100005839344",
+          "region_standard": "深圳",
+          "product_name": "小葵花 小儿柴桂退热颗粒",
+          "effective_calculation_store_90d_count": "42",
+          "sell_through_store_90d_with_yipan_count": "42"
+        },
+        {
+          "sku_code_norm": "100006263973",
+          "region_standard": "长丰",
+          "product_name": "小儿碳酸钙D3颗粒",
+          "effective_calculation_store_90d_count": "9",
+          "sell_through_store_90d_with_yipan_count": "9"
+        }
+      ]
+    },
+    "weighted_stock_rate": 0.8676606412455469,
+    "zero_stock_rate_sku_count": 187,
+    "positive_low_stock_rate_sku_count": 50,
+    "low_stock_rate_total_sku_count": 237,
+    "valid_stock_rate_sku_count": 1230,
+    "inventory_coverage_rate": 0.8505825908156271,
+    "central_procurement_success_rate": 0.9128329297820823,
+    "central_procurement_success_count": 377,
+    "local_procurement_success_rate": 0.8318840579710145,
+    "local_procurement_success_count": 861,
+    "gmv": 16218929.9,
+    "gross_profit_amount": 2608042.09,
+    "gross_margin_rate": 0.16080235293451758,
+    "jan_qty": 10733.0,
+    "feb_qty": 10229.0,
+    "mar_qty": 22676.0,
+    "apr_qty": 38894.0,
+    "may_qty": 76948.0,
+    "jun_until_17_qty": 121065.0,
+    "total_qty_including_yipan": 421395.0,
+    "total_qty_excluding_yipan": 280545.0,
+    "sales_filter_audit": {
+      "raw_sales_rows": 528058,
+      "sku_filtered_sales_rows": 28962,
+      "sku_region_filtered_sales_rows": 15036,
+      "gmv_unique_sku_count": 1152,
+      "gmv_sku_region_count": 3002,
+      "sales_skus_not_in_base_count": 10600,
+      "all_sales_unique_sku_count": 11814,
+      "top20_sku_region": [
+        {
+          "sku_code": "100191613349",
+          "region_standard": "北京",
+          "product_name": "",
+          "gmv": 550288.41,
+          "gross_profit_amount": -115336.9
+        },
+        {
+          "sku_code": "100191614581",
+          "region_standard": "北京",
+          "product_name": "",
+          "gmv": 536490.85,
+          "gross_profit_amount": -110681.7
+        },
+        {
+          "sku_code": "100323829410",
+          "region_standard": "上海",
+          "product_name": "",
+          "gmv": 401816.19,
+          "gross_profit_amount": 41162.19
+        },
+        {
+          "sku_code": "100191613349",
+          "region_standard": "上海",
+          "product_name": "",
+          "gmv": 372130.28,
+          "gross_profit_amount": -75778.28
+        },
+        {
+          "sku_code": "100323829410",
+          "region_standard": "北京",
+          "product_name": "",
+          "gmv": 289051.21,
+          "gross_profit_amount": 33186.31
+        },
+        {
+          "sku_code": "100191614581",
+          "region_standard": "上海",
+          "product_name": "",
+          "gmv": 286421.04000000004,
+          "gross_profit_amount": -68716.2
+        },
+        {
+          "sku_code": "100017364100",
+          "region_standard": "南京",
+          "product_name": "",
+          "gmv": 246100.40999999997,
+          "gross_profit_amount": 37600.41
+        },
+        {
+          "sku_code": "100191613349",
+          "region_standard": "深圳",
+          "product_name": "",
+          "gmv": 182526.35,
+          "gross_profit_amount": -39056.5
+        },
+        {
+          "sku_code": "100160926808",
+          "region_standard": "天津",
+          "product_name": "",
+          "gmv": 181338.86000000002,
+          "gross_profit_amount": 11526.35
+        },
+        {
+          "sku_code": "100191614581",
+          "region_standard": "深圳",
+          "product_name": "",
+          "gmv": 170181.45,
+          "gross_profit_amount": -37975.4
+        },
+        {
+          "sku_code": "100077896219",
+          "region_standard": "北京",
+          "product_name": "",
+          "gmv": 169678.66,
+          "gross_profit_amount": 8205.68
+        },
+        {
+          "sku_code": "100191614581",
+          "region_standard": "天津",
+          "product_name": "",
+          "gmv": 154263.04,
+          "gross_profit_amount": -42826.21
+        },
+        {
+          "sku_code": "2943396",
+          "region_standard": "广州",
+          "product_name": "",
+          "gmv": 152018.45,
+          "gross_profit_amount": 16339.17
+        },
+        {
+          "sku_code": "100191613349",
+          "region_standard": "成都",
+          "product_name": "",
+          "gmv": 150656.16999999998,
+          "gross_profit_amount": -33051.99
+        },
+        {
+          "sku_code": "100335364508",
+          "region_standard": "北京",
+          "product_name": "",
+          "gmv": 147912.0,
+          "gross_profit_amount": 7542.08
+        },
+        {
+          "sku_code": "100191613349",
+          "region_standard": "广州",
+          "product_name": "",
+          "gmv": 147476.9,
+          "gross_profit_amount": -27393.59
+        },
+        {
+          "sku_code": "100335364508",
+          "region_standard": "上海",
+          "product_name": "",
+          "gmv": 145371.1,
+          "gross_profit_amount": 7591.9
+        },
+        {
+          "sku_code": "100009641205",
+          "region_standard": "天津",
+          "product_name": "",
+          "gmv": 140535.28,
+          "gross_profit_amount": 79267.24
+        },
+        {
+          "sku_code": "3140732",
+          "region_standard": "天津",
+          "product_name": "",
+          "gmv": 139799.46,
+          "gross_profit_amount": 59892.96
+        },
+        {
+          "sku_code": "100038547213",
+          "region_standard": "深圳",
+          "product_name": "",
+          "gmv": 133792.22,
+          "gross_profit_amount": 65175.670000000006
+        }
+      ]
+    },
+    "weekly_unmatched_sku_count": 293,
+    "matching_diagnostics": {
+      "real_sku_region_count": 4377,
+      "weekly_matched_sku_region_count": 3723,
+      "weekly_unmatched_sku_region_count": 654,
+      "sell_through_matched_sku_region_count": 1680,
+      "sell_through_unmatched_sku_region_count": 2697,
+      "unmatched_reason_counts": {
+        "周五数据未匹配": 654,
+        "新品动销率数据未匹配": 2697
+      }
+    },
+    "unresolved_scope_sku_count": 0,
+    "valid_sell_through_rate_sku_count": 752,
+    "zero_sell_through_rate_sku_count": 52,
+    "positive_low_sell_through_rate_sku_count": 317,
+    "low_sell_through_rate_total_sku_count": 369,
+    "has_stock_no_recent_sales_sku_count": 0,
+    "unbuilt_issue_count": 201,
+    "not_enabled_issue_count": 967,
+    "no_stock_issue_count": 331,
+    "no_sell_through_issue_count": 63
+  },
+  "formal_metrics": {
+    "sku_count": 1513,
+    "sku_region_count": 4578,
+    "gmv": 16031769.46,
+    "gross_profit_amount": 2572832.96,
+    "gross_margin_rate": 0.16048340555416143,
+    "weighted_stock_rate": 0.8676606412455469,
+    "valid_stock_rate_sku_count": 1230,
+    "valid_sell_through_rate_sku_count": 752,
+    "zero_sell_through_rate_sku_count": 52,
+    "positive_low_sell_through_rate_sku_count": 317,
+    "low_sell_through_rate_total_sku_count": 369,
+    "has_stock_no_recent_sales_sku_count": 0,
+    "gz_sz_inventory_pending_sku_count": 583,
+    "inventory_coverage_rate": 0.0,
+    "central_procurement_success_rate": 0.9128329297820823,
+    "central_procurement_success_count": 377,
+    "local_procurement_success_rate": 0.8318840579710145,
+    "local_procurement_success_count": 861
+  },
+  "diff_items": [
+    {
+      "field_key": "sku_count",
+      "field_name": "唯一SKU数",
+      "field_type": "num",
+      "old_value": 1513,
+      "new_value": 1513,
+      "old_display": "1,513",
+      "new_display": "1,513",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "unbuilt_sku_count",
+      "field_name": "未建码SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 73,
+      "old_display": "-",
+      "new_display": "73",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "sku_region_count",
+      "field_name": "SKU×区域数",
+      "field_type": "num",
+      "old_value": 4578,
+      "new_value": 4578,
+      "old_display": "4,578",
+      "new_display": "4,578",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "new_product_meeting_sku_count",
+      "field_name": "新品会SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 1158,
+      "old_display": "-",
+      "new_display": "1,158",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "sport_product_meeting_sku_count",
+      "field_name": "运动式补品SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 379,
+      "old_display": "-",
+      "new_display": "379",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "both_meeting_sku_count",
+      "field_name": "新品会与运动式补品SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 6,
+      "old_display": "-",
+      "new_display": "6",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "central_procurement_sku_count",
+      "field_name": "集采SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 429,
+      "old_display": "-",
+      "new_display": "429",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "local_procurement_sku_count",
+      "field_name": "地采SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 1092,
+      "old_display": "-",
+      "new_display": "1,092",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "valid_stock_rate_sku_count",
+      "field_name": "有效计算现货率SKU数",
+      "field_type": "num",
+      "old_value": 1230,
+      "new_value": 1230,
+      "old_display": "1,230",
+      "new_display": "1,230",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "valid_sell_through_rate_sku_count",
+      "field_name": "有效计算近90天动销率SKU数",
+      "field_type": "num",
+      "old_value": 752,
+      "new_value": 752,
+      "old_display": "752",
+      "new_display": "752",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "weighted_stock_rate",
+      "field_name": "加权现货率",
+      "field_type": "rate",
+      "old_value": 0.8676606412455469,
+      "new_value": 0.8676606412455469,
+      "old_display": "86.77%",
+      "new_display": "86.77%",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "zero_stock_rate_sku_count",
+      "field_name": "现货率为0的SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 187,
+      "old_display": "-",
+      "new_display": "187",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "positive_low_stock_rate_sku_count",
+      "field_name": "0<现货率<50%的SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 50,
+      "old_display": "-",
+      "new_display": "50",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "low_stock_rate_total_sku_count",
+      "field_name": "现货率低于50%总数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 237,
+      "old_display": "-",
+      "new_display": "237",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "zero_sell_through_rate_sku_count",
+      "field_name": "动销率为0的SKU数",
+      "field_type": "num",
+      "old_value": 52,
+      "new_value": 52,
+      "old_display": "52",
+      "new_display": "52",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "positive_low_sell_through_rate_sku_count",
+      "field_name": "0<动销率<50%的SKU数",
+      "field_type": "num",
+      "old_value": 317,
+      "new_value": 317,
+      "old_display": "317",
+      "new_display": "317",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "low_sell_through_rate_total_sku_count",
+      "field_name": "动销率低于50%总数",
+      "field_type": "num",
+      "old_value": 369,
+      "new_value": 369,
+      "old_display": "369",
+      "new_display": "369",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "central_procurement_success_rate",
+      "field_name": "集采提报新品成功率",
+      "field_type": "rate",
+      "old_value": 0.9128329297820823,
+      "new_value": 0.9128329297820823,
+      "old_display": "91.28%",
+      "new_display": "91.28%",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "local_procurement_success_rate",
+      "field_name": "地采提报新品成功率",
+      "field_type": "rate",
+      "old_value": 0.8318840579710145,
+      "new_value": 0.8318840579710145,
+      "old_display": "83.19%",
+      "new_display": "83.19%",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "central_procurement_success_count",
+      "field_name": "集采提报新品成功数",
+      "field_type": "num",
+      "old_value": 377,
+      "new_value": 377,
+      "old_display": "377",
+      "new_display": "377",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "local_procurement_success_count",
+      "field_name": "地采提报新品成功数",
+      "field_type": "num",
+      "old_value": 861,
+      "new_value": 861,
+      "old_display": "861",
+      "new_display": "861",
+      "absolute_change": 0.0,
+      "percent_change": 0.0,
+      "status": "same"
+    },
+    {
+      "field_key": "inventory_coverage_rate",
+      "field_name": "库存覆盖率",
+      "field_type": "rate",
+      "old_value": 0.0,
+      "new_value": 0.8505825908156271,
+      "old_display": "0.00%",
+      "new_display": "85.06%",
+      "absolute_change": 0.8505825908156271,
+      "percent_change": null,
+      "status": "up"
+    },
+    {
+      "field_key": "gmv",
+      "field_name": "GMV",
+      "field_type": "money",
+      "old_value": 16031769.46,
+      "new_value": 16218929.9,
+      "old_display": "16,031,769.46",
+      "new_display": "16,218,929.90",
+      "absolute_change": 187160.43999999948,
+      "percent_change": 0.011674347018710153,
+      "status": "up"
+    },
+    {
+      "field_key": "gross_profit_amount",
+      "field_name": "毛利额",
+      "field_type": "money",
+      "old_value": 2572832.96,
+      "new_value": 2608042.09,
+      "old_display": "2,572,832.96",
+      "new_display": "2,608,042.09",
+      "absolute_change": 35209.12999999989,
+      "percent_change": 0.013684965385393651,
+      "status": "up"
+    },
+    {
+      "field_key": "gross_margin_rate",
+      "field_name": "毛利率",
+      "field_type": "rate",
+      "old_value": 0.16048340555416143,
+      "new_value": 0.16080235293451758,
+      "old_display": "16.05%",
+      "new_display": "16.08%",
+      "absolute_change": 0.00031894738035614933,
+      "percent_change": 0.001987416575905775,
+      "status": "same"
+    },
+    {
+      "field_key": "total_qty_excluding_yipan",
+      "field_name": "总销量(剔除一盘货)",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 280545.0,
+      "old_display": "-",
+      "new_display": "280,545",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "jan_qty",
+      "field_name": "1月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 10733.0,
+      "old_display": "-",
+      "new_display": "10,733",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "feb_qty",
+      "field_name": "2月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 10229.0,
+      "old_display": "-",
+      "new_display": "10,229",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "mar_qty",
+      "field_name": "3月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 22676.0,
+      "old_display": "-",
+      "new_display": "22,676",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "apr_qty",
+      "field_name": "4月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 38894.0,
+      "old_display": "-",
+      "new_display": "38,894",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "may_qty",
+      "field_name": "5月销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 76948.0,
+      "old_display": "-",
+      "new_display": "76,948",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "jun_until_17_qty",
+      "field_name": "6月截至销量",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 121065.0,
+      "old_display": "-",
+      "new_display": "121,065",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "has_stock_no_recent_sales_sku_count",
+      "field_name": "有库存无销售SKU数",
+      "field_type": "num",
+      "old_value": 0,
+      "new_value": 0,
+      "old_display": "0",
+      "new_display": "0",
+      "absolute_change": 0.0,
+      "percent_change": null,
+      "status": "same"
+    },
+    {
+      "field_key": "gz_sz_inventory_pending_sku_count",
+      "field_name": "广深库存待补充SKU数",
+      "field_type": "num",
+      "old_value": 583,
+      "new_value": null,
+      "old_display": "583",
+      "new_display": "-",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "removed"
+    },
+    {
+      "field_key": "weekly_unmatched_sku_count",
+      "field_name": "周五完全未匹配SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 293,
+      "old_display": "-",
+      "new_display": "293",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    },
+    {
+      "field_key": "unresolved_scope_sku_count",
+      "field_name": "铺货范围未识别SKU数",
+      "field_type": "num",
+      "old_value": null,
+      "new_value": 0,
+      "old_display": "-",
+      "new_display": "0",
+      "absolute_change": null,
+      "percent_change": null,
+      "status": "new"
+    }
+  ],
+  "diff_detail": {
+    "new_skus": [],
+    "removed_skus": [
+      "UNBUILT_ROW_1582",
+      "UNBUILT_ROW_1583",
+      "UNBUILT_ROW_1584",
+      "UNBUILT_ROW_1585",
+      "UNBUILT_ROW_1586",
+      "UNBUILT_ROW_1587",
+      "UNBUILT_ROW_1588",
+      "UNBUILT_ROW_1589",
+      "UNBUILT_ROW_1593",
+      "UNBUILT_ROW_1594",
+      "UNBUILT_ROW_1595",
+      "UNBUILT_ROW_1598",
+      "UNBUILT_ROW_1599",
+      "UNBUILT_ROW_1602",
+      "UNBUILT_ROW_1603",
+      "UNBUILT_ROW_1604",
+      "UNBUILT_ROW_1605",
+      "UNBUILT_ROW_1606",
+      "UNBUILT_ROW_1607",
+      "UNBUILT_ROW_1608",
+      "UNBUILT_ROW_1614",
+      "UNBUILT_ROW_1615",
+      "UNBUILT_ROW_1618",
+      "UNBUILT_ROW_1619",
+      "UNBUILT_ROW_1633",
+      "UNBUILT_ROW_1634",
+      "UNBUILT_ROW_1636",
+      "UNBUILT_ROW_1637",
+      "UNBUILT_ROW_1638",
+      "UNBUILT_ROW_1639",
+      "UNBUILT_ROW_1640",
+      "UNBUILT_ROW_1641",
+      "UNBUILT_ROW_1642",
+      "UNBUILT_ROW_1643",
+      "UNBUILT_ROW_1644",
+      "UNBUILT_ROW_1645",
+      "UNBUILT_ROW_1646",
+      "UNBUILT_ROW_1647",
+      "UNBUILT_ROW_1648",
+      "UNBUILT_ROW_1649",
+      "UNBUILT_ROW_415",
+      "UNBUILT_ROW_451",
+      "UNBUILT_ROW_467",
+      "UNBUILT_ROW_533",
+      "UNBUILT_ROW_534",
+      "UNBUILT_ROW_565",
+      "UNBUILT_ROW_696",
+      "UNBUILT_ROW_706",
+      "UNBUILT_ROW_780",
+      "UNBUILT_ROW_781",
+      "UNBUILT_ROW_782",
+      "UNBUILT_ROW_783",
+      "UNBUILT_ROW_784",
+      "UNBUILT_ROW_785",
+      "UNBUILT_ROW_790",
+      "UNBUILT_ROW_791",
+      "UNBUILT_ROW_793",
+      "UNBUILT_ROW_798",
+      "UNBUILT_ROW_800",
+      "UNBUILT_ROW_801",
+      "UNBUILT_ROW_803",
+      "UNBUILT_ROW_811",
+      "UNBUILT_ROW_814",
+      "UNBUILT_ROW_817",
+      "UNBUILT_ROW_834",
+      "UNBUILT_ROW_836",
+      "UNBUILT_ROW_837",
+      "UNBUILT_ROW_838",
+      "UNBUILT_ROW_844",
+      "UNBUILT_ROW_845",
+      "UNBUILT_ROW_846",
+      "UNBUILT_ROW_847",
+      "UNBUILT_ROW_848"
+    ],
+    "new_sku_count": 0,
+    "removed_sku_count": 73,
+    "new_unbuilt_rows": [
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1582",
+        "product_name": "复方板蓝根颗粒",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1583",
+        "product_name": "金嗓子喉片(铁盒)",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1584",
+        "product_name": "复方黄柏液涂剂",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1585",
+        "product_name": "鸡眼贴",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1586",
+        "product_name": "麻仁润肠丸",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1587",
+        "product_name": "复方感冒灵颗粒",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1588",
+        "product_name": "艾草三伏贴",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1589",
+        "product_name": "艾草越橘叶黄素眼贴",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1593",
+        "product_name": "维生素D滴剂",
+        "region_standard": "成都",
+        "purchaser": "卢荧",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1594",
+        "product_name": "赖氨酸维B12颗粒",
+        "region_standard": "成都",
+        "purchaser": "卢荧",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1595",
+        "product_name": "医用丁腈检查手套",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1598",
+        "product_name": "六神驱蚊花露水",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1599",
+        "product_name": "固精补肾丸",
+        "region_standard": "天津",
+        "purchaser": "张春雷",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1602",
+        "product_name": "黄芪生脉饮",
+        "region_standard": "北京",
+        "purchaser": "李申奥",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1603",
+        "product_name": "仁丹",
+        "region_standard": "北京",
+        "purchaser": "李申奥",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1604",
+        "product_name": "脑力静糖浆",
+        "region_standard": "北京",
+        "purchaser": "李申奥",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1605",
+        "product_name": "枸橼酸西地那非片",
+        "region_standard": "湖北",
+        "purchaser": "熊芬",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1606",
+        "product_name": "诺斯清高渗缓冲海水鼻腔护理喷雾器（儿童）",
+        "region_standard": "湖北",
+        "purchaser": "熊芬",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "上海",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "北京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "南京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "天津",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "广州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "成都",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "杭州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "深圳",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "湖北",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "重庆",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1607",
+        "product_name": "马应龙彩虹牌卫生湿巾200mm x133mm80片/袋",
+        "region_standard": "长丰",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1608",
+        "product_name": "依帕司他片",
+        "region_standard": "天津",
+        "purchaser": "张春雷",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "上海",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "北京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "南京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "天津",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "广州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "成都",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "杭州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "深圳",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "湖北",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "重庆",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1614",
+        "product_name": "【振东】吡美莫司乳膏1%*15g/盒",
+        "region_standard": "长丰",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "上海",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "北京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "南京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "天津",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "广州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "成都",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "杭州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "深圳",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "湖北",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "重庆",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1615",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "长丰",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "上海",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "北京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "南京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "天津",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "广州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "成都",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "杭州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "深圳",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "湖北",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "重庆",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1618",
+        "product_name": "地奈德乳膏",
+        "region_standard": "长丰",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "上海",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "北京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "南京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "天津",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "广州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "成都",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "杭州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "深圳",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "湖北",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "重庆",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1619",
+        "product_name": "达霏欣 米诺地尔搽剂",
+        "region_standard": "长丰",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1633",
+        "product_name": "万通筋骨片",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1634",
+        "product_name": "口腔溃疡散",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1636",
+        "product_name": "绞股蓝总苷胶囊",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1637",
+        "product_name": "澳琳达深海鱼油凝胶糖果",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1638",
+        "product_name": "澳琳达深海鱼油凝胶糖果",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1639",
+        "product_name": "澳琳达乳清蛋白粉",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1640",
+        "product_name": "澳琳达乳清蛋白粉",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1641",
+        "product_name": "澳琳达蓝莓叶黄素酯",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1642",
+        "product_name": "澳琳达蛋白粉礼盒",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1643",
+        "product_name": "澳琳达蛋白粉礼盒",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1644",
+        "product_name": "澳琳达DHA藻油",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1645",
+        "product_name": "澳琳达蜂胶",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1646",
+        "product_name": "薇诺娜柔润保湿洁颜慕斯",
+        "region_standard": "天津",
+        "purchaser": "张春雷",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1647",
+        "product_name": "薇诺娜柔润保湿霜",
+        "region_standard": "天津",
+        "purchaser": "张春雷",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1648",
+        "product_name": "薇诺娜柔润保湿乳液",
+        "region_standard": "天津",
+        "purchaser": "张春雷",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_1649",
+        "product_name": "薇诺娜柔润保湿柔肤水",
+        "region_standard": "天津",
+        "purchaser": "张春雷",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "上海",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "北京",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "南京",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "天津",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "广州",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "成都",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "杭州",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "深圳",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "湖北",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "重庆",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_415",
+        "product_name": "石药牌褪黑素片",
+        "region_standard": "长丰",
+        "purchaser": "郝建欢",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_451",
+        "product_name": "尼群地平片",
+        "region_standard": "长丰",
+        "purchaser": "方加友",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_467",
+        "product_name": "重组胶原蛋自灌透抗皱次抛精华液",
+        "region_standard": "成都",
+        "purchaser": "卢荧",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_533",
+        "product_name": "加味逍遥丸",
+        "region_standard": "北京",
+        "purchaser": "李申奥",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_534",
+        "product_name": "益母草颗粒",
+        "region_standard": "北京",
+        "purchaser": "李申奥",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_565",
+        "product_name": "磺胺醋酰钠滴眼液",
+        "region_standard": "湖北",
+        "purchaser": "熊芬",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_696",
+        "product_name": "十滴水",
+        "region_standard": "成都",
+        "purchaser": "卢荧",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_706",
+        "product_name": "洛索洛芬钠凝胶贴膏",
+        "region_standard": "北京",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_706",
+        "product_name": "洛索洛芬钠凝胶贴膏",
+        "region_standard": "南京",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_706",
+        "product_name": "洛索洛芬钠凝胶贴膏",
+        "region_standard": "天津",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_706",
+        "product_name": "洛索洛芬钠凝胶贴膏",
+        "region_standard": "广州",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_706",
+        "product_name": "洛索洛芬钠凝胶贴膏",
+        "region_standard": "成都",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_706",
+        "product_name": "洛索洛芬钠凝胶贴膏",
+        "region_standard": "深圳",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_706",
+        "product_name": "洛索洛芬钠凝胶贴膏",
+        "region_standard": "湖北",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_706",
+        "product_name": "洛索洛芬钠凝胶贴膏",
+        "region_standard": "重庆",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_780",
+        "product_name": "无糖阿胶黑芝麻丸",
+        "region_standard": "广州",
+        "purchaser": "沈碧涛",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_780",
+        "product_name": "无糖阿胶黑芝麻丸",
+        "region_standard": "深圳",
+        "purchaser": "沈碧涛",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_781",
+        "product_name": "无糖山楂黑芝麻丸",
+        "region_standard": "广州",
+        "purchaser": "沈碧涛",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_781",
+        "product_name": "无糖山楂黑芝麻丸",
+        "region_standard": "深圳",
+        "purchaser": "沈碧涛",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_782",
+        "product_name": "重组胶原蛋白灌透抗皱次抛精华液30支",
+        "region_standard": "成都",
+        "purchaser": "卢荧",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_783",
+        "product_name": "断血流胶囊",
+        "region_standard": "北京",
+        "purchaser": "李申奥",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_784",
+        "product_name": "护肝片",
+        "region_standard": "北京",
+        "purchaser": "李申奥",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "上海",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "北京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "南京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "天津",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "广州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "成都",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "杭州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "深圳",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "湖北",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "重庆",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_785",
+        "product_name": "奇力康灰指甲护理盒",
+        "region_standard": "长丰",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "上海",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "北京",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "南京",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "天津",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "广州",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "成都",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "杭州",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "深圳",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "湖北",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "重庆",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_790",
+        "product_name": "复合维生素B片",
+        "region_standard": "长丰",
+        "purchaser": "冯媛媛",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_791",
+        "product_name": "蛋白琥珀酸铁口服溶液",
+        "region_standard": "上海",
+        "purchaser": "李勤",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_791",
+        "product_name": "蛋白琥珀酸铁口服溶液",
+        "region_standard": "北京",
+        "purchaser": "李勤",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "上海",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "北京",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "南京",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "天津",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "广州",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "成都",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "杭州",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "深圳",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "湖北",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_793",
+        "product_name": "【小葵花】 医用退热贴 感温变色型 120mmx50mm*6贴",
+        "region_standard": "重庆",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_798",
+        "product_name": "大豆分离乳清蛋白粉",
+        "region_standard": "重庆",
+        "purchaser": "何济宏",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "上海",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "北京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "南京",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "天津",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "广州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "成都",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "杭州",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "深圳",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "湖北",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "重庆",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_800",
+        "product_name": "[米雅]酪酸梭菌活菌片 10片",
+        "region_standard": "长丰",
+        "purchaser": "王大豪",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "上海",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "北京",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "南京",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "天津",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "广州",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "成都",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "杭州",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "深圳",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "湖北",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "重庆",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_801",
+        "product_name": "水杨酸软膏2% 4g",
+        "region_standard": "长丰",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "上海",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "北京",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "南京",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "天津",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "广州",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "成都",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "杭州",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "深圳",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "湖北",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_803",
+        "product_name": "人类免疫缺陷病毒（HIV1/2)尿液抗体检测试剂盒（胶体金法）",
+        "region_standard": "重庆",
+        "purchaser": "王东芳",
+        "procurement_type_standard": "集采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_811",
+        "product_name": "视方极 妥布霉素滴眼液",
+        "region_standard": "杭州",
+        "purchaser": "沈燕磊",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_814",
+        "product_name": "五子衍宗丸",
+        "region_standard": "杭州",
+        "purchaser": "沈燕磊",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_817",
+        "product_name": "血塞通软胶囊",
+        "region_standard": "杭州",
+        "purchaser": "沈燕磊",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_834",
+        "product_name": "注射用鼠神经生长因子",
+        "region_standard": "湖北",
+        "purchaser": "熊芬",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_836",
+        "product_name": "脉络通片",
+        "region_standard": "湖北",
+        "purchaser": "熊芬",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_837",
+        "product_name": "参芪十一味颗粒",
+        "region_standard": "湖北",
+        "purchaser": "熊芬",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_838",
+        "product_name": "绞股蓝总苷胶囊",
+        "region_standard": "湖北",
+        "purchaser": "熊芬",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_844",
+        "product_name": "布洛芬乳膏",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_845",
+        "product_name": "盐酸地芬尼多片",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_846",
+        "product_name": "双氯芬酸钠肠溶片",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      },
+      {
+        "analysis_sku_id": "UNBUILT_ROW_847",
+        "product_name": "养阴清肺丸",
+        "region_standard": "上海",
+        "purchaser": "吴丽",
+        "procurement_type_standard": "地采",
+        "meeting_type": "新品会"
+      }
+    ],
+    "new_unbuilt_row_count": 73,
+    "procurement_type_changes": [
+      {
+        "sku_code": "5272283",
+        "old_type": "集采",
+        "new_type": "地采"
+      },
+      {
+        "sku_code": "3140732",
+        "old_type": "地采",
+        "new_type": "集采"
+      },
+      {
+        "sku_code": "100022954029",
+        "old_type": "集采",
+        "new_type": "地采"
+      }
+    ],
+    "meeting_type_changes": [],
+    "purchaser_changes": [
+      {
+        "sku_code": "100016322209",
+        "old_purchaser": "李勤",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100050649892",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "卢荧"
+      },
+      {
+        "sku_code": "100330262526",
+        "old_purchaser": "",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "5272283",
+        "old_purchaser": "李华",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "3140732",
+        "old_purchaser": "方加友",
+        "new_purchaser": "杨阳"
+      },
+      {
+        "sku_code": "100068427583",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100306706204",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100030606558",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "100028077496",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "刘耀玲"
+      },
+      {
+        "sku_code": "100022954029",
+        "old_purchaser": "李勤",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100330066478",
+        "old_purchaser": "张骏",
+        "new_purchaser": "杨阳"
+      },
+      {
+        "sku_code": "100000059746",
+        "old_purchaser": "沈碧涛",
+        "new_purchaser": "刘耀玲"
+      },
+      {
+        "sku_code": "100000413122",
+        "old_purchaser": "方加友",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100221043641",
+        "old_purchaser": "杨阳",
+        "new_purchaser": "沈碧涛"
+      },
+      {
+        "sku_code": "100228475255",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100013774488",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "4000991",
+        "old_purchaser": "沈碧涛",
+        "new_purchaser": ""
+      },
+      {
+        "sku_code": "100346564818",
+        "old_purchaser": "沈碧涛",
+        "new_purchaser": "刘耀玲"
+      },
+      {
+        "sku_code": "100292104426",
+        "old_purchaser": "张春雷",
+        "new_purchaser": "刘耀玲"
+      },
+      {
+        "sku_code": "100328310666",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "100099449926",
+        "old_purchaser": "沈碧涛",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100036226030",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "100006912749",
+        "old_purchaser": "李申奥",
+        "new_purchaser": "李勤"
+      },
+      {
+        "sku_code": "100007993093",
+        "old_purchaser": "",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100248873845",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "7765771",
+        "old_purchaser": "沈碧涛",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100019699959",
+        "old_purchaser": "方加友",
+        "new_purchaser": "刘耀玲"
+      },
+      {
+        "sku_code": "100269459479",
+        "old_purchaser": "方加友",
+        "new_purchaser": ""
+      },
+      {
+        "sku_code": "100145550412",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "刘珂歆"
+      },
+      {
+        "sku_code": "100145125218",
+        "old_purchaser": "方加友",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "100054059252",
+        "old_purchaser": "方加友",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100114925320",
+        "old_purchaser": "方加友",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "3027176",
+        "old_purchaser": "沈碧涛",
+        "new_purchaser": ""
+      },
+      {
+        "sku_code": "100099077669",
+        "old_purchaser": "张春雷",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100284956190",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100245458229",
+        "old_purchaser": "李勤",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100043017914",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "100092289307",
+        "old_purchaser": "方加友",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "100219236991",
+        "old_purchaser": "李勤",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100214229853",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "方加友"
+      },
+      {
+        "sku_code": "100019453500",
+        "old_purchaser": "卢荧",
+        "new_purchaser": "何济宏"
+      },
+      {
+        "sku_code": "100321974952",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100014181134",
+        "old_purchaser": "",
+        "new_purchaser": "沈燕磊"
+      },
+      {
+        "sku_code": "100080293094",
+        "old_purchaser": "沈碧涛",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100198388082",
+        "old_purchaser": "沈燕磊",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100047288217",
+        "old_purchaser": "李勤",
+        "new_purchaser": "熊芬"
+      },
+      {
+        "sku_code": "100251657307",
+        "old_purchaser": "吴丽",
+        "new_purchaser": "何济宏"
+      }
+    ],
+    "scope_changes": [],
+    "sku_region_new": [],
+    "sku_region_removed": [
+      {
+        "sku_code": "UNBUILT_ROW_1582",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1583",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1584",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1585",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1586",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1587",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1588",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1589",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1593",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1594",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1595",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1598",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1599",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1602",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1603",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1604",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1605",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1606",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1607",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1608",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1614",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1615",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1618",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1619",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1633",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1634",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1636",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1637",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1638",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1639",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1640",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1641",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1642",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1643",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1644",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1645",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1646",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1647",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1648",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_1649",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_415",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_451",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_467",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_533",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_534",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_565",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_696",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_706",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_706",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_706",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_706",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_706",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_706",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_706",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_706",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_780",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_780",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_781",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_781",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_782",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_783",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_784",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_785",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_790",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_791",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_791",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_793",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_798",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_800",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_801",
+        "region": "长丰"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "北京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "南京"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "天津"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "广州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "成都"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "深圳"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_803",
+        "region": "重庆"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_811",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_814",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_817",
+        "region": "杭州"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_834",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_836",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_837",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_838",
+        "region": "湖北"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_844",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_845",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_846",
+        "region": "上海"
+      },
+      {
+        "sku_code": "UNBUILT_ROW_847",
+        "region": "上海"
+      }
+    ],
+    "sku_region_new_count": 0,
+    "sku_region_removed_count": 201,
+    "weekly_match_changes": [],
+    "enabled_store_changes": [],
+    "instock_store_changes": []
+  },
+  "city_summary": [
+    {
+      "region_standard": "广州",
+      "city_sku_count": 474.0,
+      "coded_sku_count": 459.0,
+      "enabled_sku_count": 382.0,
+      "in_stock_sku_count": 395.0,
+      "sku_stock_rate": 1.0,
+      "sell_through_sku_count": 192.0,
+      "sku_sell_through_rate": 0.4860759493670886,
+      "enabled_store_sum": 22041.0,
+      "in_stock_store_sum": 21006.0,
+      "store_stock_rate": 0.9530420579828501,
+      "effective_calculation_store_90d_sum": 8339.0,
+      "sell_through_store_90d_with_yipan_sum": 5696.0,
+      "sell_through_store_90d_excluding_yipan_sum": 5241.0,
+      "store_sell_through_rate_90d_with_yipan": 0.6830555222448735,
+      "store_sell_through_rate_90d_excluding_yipan": 0.6284926250149898,
+      "not_enabled_sku_count": 77.0
+    },
+    {
+      "region_standard": "深圳",
+      "city_sku_count": 450.0,
+      "coded_sku_count": 435.0,
+      "enabled_sku_count": 367.0,
+      "in_stock_sku_count": 370.0,
+      "sku_stock_rate": 1.0,
+      "sell_through_sku_count": 185.0,
+      "sku_sell_through_rate": 0.5,
+      "enabled_store_sum": 22225.0,
+      "in_stock_store_sum": 21251.0,
+      "store_stock_rate": 0.9561754780652418,
+      "effective_calculation_store_90d_sum": 9392.0,
+      "sell_through_store_90d_with_yipan_sum": 6332.0,
+      "sell_through_store_90d_excluding_yipan_sum": 5723.0,
+      "store_sell_through_rate_90d_with_yipan": 0.674190800681431,
+      "store_sell_through_rate_90d_excluding_yipan": 0.6093483816013628,
+      "not_enabled_sku_count": 68.0
+    },
+    {
+      "region_standard": "上海",
+      "city_sku_count": 442.0,
+      "coded_sku_count": 410.0,
+      "enabled_sku_count": 342.0,
+      "in_stock_sku_count": 342.0,
+      "sku_stock_rate": 1.0,
+      "sell_through_sku_count": 195.0,
+      "sku_sell_through_rate": 0.5701754385964912,
+      "enabled_store_sum": 20495.0,
+      "in_stock_store_sum": 19447.0,
+      "store_stock_rate": 0.9488655769699926,
+      "effective_calculation_store_90d_sum": 10693.0,
+      "sell_through_store_90d_with_yipan_sum": 6340.0,
+      "sell_through_store_90d_excluding_yipan_sum": 5865.0,
+      "store_sell_through_rate_90d_with_yipan": 0.5929112503506967,
+      "store_sell_through_rate_90d_excluding_yipan": 0.548489666136725,
+      "not_enabled_sku_count": 68.0
+    },
+    {
+      "region_standard": "北京",
+      "city_sku_count": 383.0,
+      "coded_sku_count": 362.0,
+      "enabled_sku_count": 314.0,
+      "in_stock_sku_count": 302.0,
+      "sku_stock_rate": 0.9617834394904459,
+      "sell_through_sku_count": 158.0,
+      "sku_sell_through_rate": 0.5231788079470199,
+      "enabled_store_sum": 18450.0,
+      "in_stock_store_sum": 16669.0,
+      "store_stock_rate": 0.9034688346883469,
+      "effective_calculation_store_90d_sum": 7799.0,
+      "sell_through_store_90d_with_yipan_sum": 5518.0,
+      "sell_through_store_90d_excluding_yipan_sum": 4953.0,
+      "store_sell_through_rate_90d_with_yipan": 0.7075266059751251,
+      "store_sell_through_rate_90d_excluding_yipan": 0.6350814206949609,
+      "not_enabled_sku_count": 48.0
+    },
+    {
+      "region_standard": "南京",
+      "city_sku_count": 499.0,
+      "coded_sku_count": 486.0,
+      "enabled_sku_count": 414.0,
+      "in_stock_sku_count": 396.0,
+      "sku_stock_rate": 0.9565217391304348,
+      "sell_through_sku_count": 185.0,
+      "sku_sell_through_rate": 0.4671717171717172,
+      "enabled_store_sum": 19324.0,
+      "in_stock_store_sum": 14348.0,
+      "store_stock_rate": 0.7424963775615815,
+      "effective_calculation_store_90d_sum": 5535.0,
+      "sell_through_store_90d_with_yipan_sum": 2455.0,
+      "sell_through_store_90d_excluding_yipan_sum": 2313.0,
+      "store_sell_through_rate_90d_with_yipan": 0.44354110207768743,
+      "store_sell_through_rate_90d_excluding_yipan": 0.41788617886178864,
+      "not_enabled_sku_count": 72.0
+    },
+    {
+      "region_standard": "天津",
+      "city_sku_count": 369.0,
+      "coded_sku_count": 350.0,
+      "enabled_sku_count": 213.0,
+      "in_stock_sku_count": 255.0,
+      "sku_stock_rate": 1.0,
+      "sell_through_sku_count": 105.0,
+      "sku_sell_through_rate": 0.4117647058823529,
+      "enabled_store_sum": 12419.0,
+      "in_stock_store_sum": 13006.0,
+      "store_stock_rate": 1.0,
+      "effective_calculation_store_90d_sum": 5069.0,
+      "sell_through_store_90d_with_yipan_sum": 3333.0,
+      "sell_through_store_90d_excluding_yipan_sum": 3143.0,
+      "store_sell_through_rate_90d_with_yipan": 0.6575261392779641,
+      "store_sell_through_rate_90d_excluding_yipan": 0.6200434010652989,
+      "not_enabled_sku_count": 137.0
+    },
+    {
+      "region_standard": "成都",
+      "city_sku_count": 455.0,
+      "coded_sku_count": 437.0,
+      "enabled_sku_count": 352.0,
+      "in_stock_sku_count": 345.0,
+      "sku_stock_rate": 0.9801136363636364,
+      "sell_through_sku_count": 178.0,
+      "sku_sell_through_rate": 0.5159420289855072,
+      "enabled_store_sum": 10851.0,
+      "in_stock_store_sum": 9706.0,
+      "store_stock_rate": 0.894479771449636,
+      "effective_calculation_store_90d_sum": 4742.0,
+      "sell_through_store_90d_with_yipan_sum": 2786.0,
+      "sell_through_store_90d_excluding_yipan_sum": 2454.0,
+      "store_sell_through_rate_90d_with_yipan": 0.5875158161113454,
+      "store_sell_through_rate_90d_excluding_yipan": 0.5175031632222691,
+      "not_enabled_sku_count": 85.0
+    },
+    {
+      "region_standard": "杭州",
+      "city_sku_count": 505.0,
+      "coded_sku_count": 490.0,
+      "enabled_sku_count": 344.0,
+      "in_stock_sku_count": 320.0,
+      "sku_stock_rate": 0.9302325581395349,
+      "sell_through_sku_count": 155.0,
+      "sku_sell_through_rate": 0.484375,
+      "enabled_store_sum": 10950.0,
+      "in_stock_store_sum": 9345.0,
+      "store_stock_rate": 0.8534246575342466,
+      "effective_calculation_store_90d_sum": 4362.0,
+      "sell_through_store_90d_with_yipan_sum": 2787.0,
+      "sell_through_store_90d_excluding_yipan_sum": 2722.0,
+      "store_sell_through_rate_90d_with_yipan": 0.6389270976616231,
+      "store_sell_through_rate_90d_excluding_yipan": 0.6240256762952774,
+      "not_enabled_sku_count": 146.0
+    },
+    {
+      "region_standard": "湖北",
+      "city_sku_count": 397.0,
+      "coded_sku_count": 377.0,
+      "enabled_sku_count": 246.0,
+      "in_stock_sku_count": 291.0,
+      "sku_stock_rate": 1.0,
+      "sell_through_sku_count": 107.0,
+      "sku_sell_through_rate": 0.36769759450171824,
+      "enabled_store_sum": 2992.0,
+      "in_stock_store_sum": 3298.0,
+      "store_stock_rate": 1.0,
+      "effective_calculation_store_90d_sum": 1170.0,
+      "sell_through_store_90d_with_yipan_sum": 594.0,
+      "sell_through_store_90d_excluding_yipan_sum": 518.0,
+      "store_sell_through_rate_90d_with_yipan": 0.5076923076923077,
+      "store_sell_through_rate_90d_excluding_yipan": 0.4427350427350427,
+      "not_enabled_sku_count": 131.0
+    },
+    {
+      "region_standard": "重庆",
+      "city_sku_count": 367.0,
+      "coded_sku_count": 345.0,
+      "enabled_sku_count": 289.0,
+      "in_stock_sku_count": 218.0,
+      "sku_stock_rate": 0.754325259515571,
+      "sell_through_sku_count": 81.0,
+      "sku_sell_through_rate": 0.37155963302752293,
+      "enabled_store_sum": 2945.0,
+      "in_stock_store_sum": 2507.0,
+      "store_stock_rate": 0.8512733446519525,
+      "effective_calculation_store_90d_sum": 859.0,
+      "sell_through_store_90d_with_yipan_sum": 503.0,
+      "sell_through_store_90d_excluding_yipan_sum": 437.0,
+      "store_sell_through_rate_90d_with_yipan": 0.5855646100116414,
+      "store_sell_through_rate_90d_excluding_yipan": 0.5087310826542492,
+      "not_enabled_sku_count": 56.0
+    },
+    {
+      "region_standard": "长丰",
+      "city_sku_count": 237.0,
+      "coded_sku_count": 226.0,
+      "enabled_sku_count": 147.0,
+      "in_stock_sku_count": 132.0,
+      "sku_stock_rate": 0.8979591836734694,
+      "sell_through_sku_count": 71.0,
+      "sku_sell_through_rate": 0.5378787878787878,
+      "enabled_store_sum": 1309.0,
+      "in_stock_store_sum": 1098.0,
+      "store_stock_rate": 0.8388082505729565,
+      "effective_calculation_store_90d_sum": 626.0,
+      "sell_through_store_90d_with_yipan_sum": 317.0,
+      "sell_through_store_90d_excluding_yipan_sum": 304.0,
+      "store_sell_through_rate_90d_with_yipan": 0.5063897763578274,
+      "store_sell_through_rate_90d_excluding_yipan": 0.48562300319488816,
+      "not_enabled_sku_count": 79.0
+    },
+    {
+      "region_standard": "总计",
+      "city_sku_count": 4578.0,
+      "coded_sku_count": 4377.0,
+      "enabled_sku_count": 3410.0,
+      "in_stock_sku_count": 3366.0,
+      "sku_stock_rate": 0.9870967741935484,
+      "sell_through_sku_count": 1612.0,
+      "sku_sell_through_rate": 0.47890671420083186,
+      "enabled_store_sum": 144001.0,
+      "in_stock_store_sum": 131681.0,
+      "store_stock_rate": 0.914445038576121,
+      "effective_calculation_store_90d_sum": 58586.0,
+      "sell_through_store_90d_with_yipan_sum": 36661.0,
+      "sell_through_store_90d_excluding_yipan_sum": 33673.0,
+      "store_sell_through_rate_90d_with_yipan": 0.6257638343631584,
+      "store_sell_through_rate_90d_excluding_yipan": 0.5747618885057864,
+      "not_enabled_sku_count": 967.0
+    }
+  ],
+  "status": "completed"
+}

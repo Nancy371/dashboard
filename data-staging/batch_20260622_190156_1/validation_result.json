@@ -1,0 +1,172 @@
+{
+  "summary": {
+    "batch_id": "batch_20260622_190156_1",
+    "validated_at": "2026-06-22T19:01:56",
+    "file_count": 1,
+    "required_file_count": 8,
+    "error_count": 9,
+    "warning_count": 0,
+    "pass_count": 0,
+    "overall_status": "error"
+  },
+  "files": [
+    {
+      "slot": "new_product",
+      "slot_label": "新品基础数据",
+      "original_filename": "fake.xlsx",
+      "stored_filename": "new_product__fake.xlsx",
+      "size": 5300,
+      "modified_time": "test",
+      "sha256": "928a54fe2a3bec5e16b54e0534271cee0993e652d1b3fb0fe6d117fe6caa4eed",
+      "extension": ".xlsx",
+      "status": "error",
+      "sheet_name": "Sheet1",
+      "sheet_names": [
+        "Sheet1"
+      ],
+      "row_count": 1,
+      "field_count": 1,
+      "fields": [
+        "only_one_column"
+      ],
+      "field_mapping": {
+        "sku_code": null,
+        "product_name": null,
+        "spec": null,
+        "manufacturer": null,
+        "brand": null,
+        "region": null,
+        "purchaser": null,
+        "procurement_type": null,
+        "new_product_date": null,
+        "enabled_time": null,
+        "dt": null,
+        "third_dept": null,
+        "fourth_dept": null,
+        "enabled_store_count": null,
+        "out_of_stock_store_count": null,
+        "physical_stock_qty": null,
+        "available_stock_qty": null,
+        "qty_with_yph": null,
+        "qty_without_yph": null,
+        "sales_amount": null,
+        "gross_profit": null,
+        "o2o_qty": null,
+        "o2o_amount": null,
+        "o2o_profit": null,
+        "offline_qty": null,
+        "offline_amount": null,
+        "offline_profit": null
+      },
+      "missing_required_fields": [
+        "sku_code",
+        "product_name",
+        "region",
+        "procurement_type"
+      ],
+      "errors": [
+        {
+          "level": "error",
+          "item": "必填字段缺失",
+          "message": "sku_code, product_name, region, procurement_type",
+          "sample": []
+        },
+        {
+          "level": "error",
+          "item": "SKU为空",
+          "message": "1 rows have blank SKU.",
+          "sample": []
+        }
+      ],
+      "warnings": [],
+      "passes": [],
+      "detected_type": "new_product",
+      "scores": {
+        "new_product": 0,
+        "inventory": 0,
+        "sales": 0
+      },
+      "validation_detail": {
+        "total_rows": 1,
+        "distinct_sku_count": 0,
+        "central_procurement_sku_count": 0,
+        "local_procurement_sku_count": 0,
+        "non_central_procurement_rows": 0,
+        "blank_sku_rows": 1,
+        "attribute_conflict_sku_count": 0,
+        "unparsed_scope_rows": 0,
+        "hunan_rows": 0,
+        "central_target_region_expansion_estimate": 0,
+        "local_scope_parsed_region_rows": 0,
+        "issues": [
+          {
+            "level": "error",
+            "item": "SKU为空",
+            "message": "1 rows have blank SKU.",
+            "sample": []
+          }
+        ]
+      },
+      "error_count": 2,
+      "warning_count": 0,
+      "pass_count": 0
+    }
+  ],
+  "errors": [
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "实时库存数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "1月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "2月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "3月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "4月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "5月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "最新非完整月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填字段缺失",
+      "message": "sku_code, product_name, region, procurement_type",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "SKU为空",
+      "message": "1 rows have blank SKU.",
+      "sample": []
+    }
+  ],
+  "warnings": []
+}

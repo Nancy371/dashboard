@@ -1,0 +1,189 @@
+{
+  "sku_count": 1447,
+  "unbuilt_sku_count": 38,
+  "sku_region_count": 4325,
+  "central_procurement_sku_count": 407,
+  "local_procurement_sku_count": 1046,
+  "new_product_meeting_sku_count": 1091,
+  "sport_product_meeting_sku_count": 379,
+  "both_meeting_sku_count": 6,
+  "weighted_stock_rate": 0.9606344171292625,
+  "zero_stock_rate_sku_count": 0,
+  "positive_low_stock_rate_sku_count": 58,
+  "low_stock_rate_total_sku_count": 58,
+  "valid_stock_rate_sku_count": 1183,
+  "inventory_coverage_rate": 0.8042290330244714,
+  "central_procurement_success_rate": 0.8944723618090452,
+  "central_procurement_success_count": 356,
+  "local_procurement_success_rate": 0.8190757128810227,
+  "local_procurement_success_count": 833,
+  "gmv": 8922447.41,
+  "gross_profit_amount": 1314908.6999999997,
+  "gross_margin_rate": 0.1473708546072562,
+  "jan_qty": 8046.0,
+  "feb_qty": 8383.0,
+  "mar_qty": 19255.0,
+  "apr_qty": 35828.0,
+  "may_qty": 73374.0,
+  "jun_until_17_qty": 63425.0,
+  "total_qty_including_yipan": 267336.0,
+  "total_qty_excluding_yipan": 208311.0,
+  "sales_filter_audit": {
+    "raw_sales_rows": 849659,
+    "sku_filtered_sales_rows": 51234,
+    "sku_region_filtered_sales_rows": 30176,
+    "gmv_unique_sku_count": 1204,
+    "gmv_sku_region_count": 3452,
+    "sales_skus_not_in_base_count": 13958,
+    "all_sales_unique_sku_count": 15225,
+    "top20_sku_region": [
+      {
+        "sku_code": "100191613349",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 421037.39,
+        "gross_profit_amount": -91572.1
+      },
+      {
+        "sku_code": "100191614581",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 351730.85,
+        "gross_profit_amount": -79937.8
+      },
+      {
+        "sku_code": "100323829410",
+        "region_standard": "上海",
+        "product_name": "",
+        "gmv": 246528.02,
+        "gross_profit_amount": 26313.02
+      },
+      {
+        "sku_code": "100191613349",
+        "region_standard": "上海",
+        "product_name": "",
+        "gmv": 233964.38,
+        "gross_profit_amount": -45702.15
+      },
+      {
+        "sku_code": "100191614581",
+        "region_standard": "上海",
+        "product_name": "",
+        "gmv": 196672.18,
+        "gross_profit_amount": -51701.66
+      },
+      {
+        "sku_code": "100323829410",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 163925.5,
+        "gross_profit_amount": 19913.2
+      },
+      {
+        "sku_code": "100160926808",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 142837.56,
+        "gross_profit_amount": 8049.28
+      },
+      {
+        "sku_code": "100038547213",
+        "region_standard": "深圳",
+        "product_name": "",
+        "gmv": 124678.52,
+        "gross_profit_amount": 61978.31
+      },
+      {
+        "sku_code": "100017364100",
+        "region_standard": "南京",
+        "product_name": "",
+        "gmv": 123365.16,
+        "gross_profit_amount": 17165.16
+      },
+      {
+        "sku_code": "2943396",
+        "region_standard": "广州",
+        "product_name": "",
+        "gmv": 121498.86,
+        "gross_profit_amount": 12834.04
+      },
+      {
+        "sku_code": "100191613349",
+        "region_standard": "深圳",
+        "product_name": "",
+        "gmv": 119510.52,
+        "gross_profit_amount": -21577.97
+      },
+      {
+        "sku_code": "100009641205",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 109719.45999999999,
+        "gross_profit_amount": 62485.55
+      },
+      {
+        "sku_code": "3140732",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 109567.79999999999,
+        "gross_profit_amount": 46779.299999999996
+      },
+      {
+        "sku_code": "100191613349",
+        "region_standard": "广州",
+        "product_name": "",
+        "gmv": 107842.8,
+        "gross_profit_amount": -16265.45
+      },
+      {
+        "sku_code": "100018474612",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 106220.64,
+        "gross_profit_amount": 15299.84
+      },
+      {
+        "sku_code": "100191614581",
+        "region_standard": "深圳",
+        "product_name": "",
+        "gmv": 100683.75,
+        "gross_profit_amount": -22428.36
+      },
+      {
+        "sku_code": "100335364508",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 91472.1,
+        "gross_profit_amount": 4800.74
+      },
+      {
+        "sku_code": "100335364508",
+        "region_standard": "上海",
+        "product_name": "",
+        "gmv": 89583.38,
+        "gross_profit_amount": 5031.7
+      },
+      {
+        "sku_code": "100191613349",
+        "region_standard": "成都",
+        "product_name": "",
+        "gmv": 86522.15,
+        "gross_profit_amount": -20317.99
+      },
+      {
+        "sku_code": "100191614581",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 81991.04,
+        "gross_profit_amount": -20719.67
+      }
+    ]
+  },
+  "weekly_unmatched_sku_count": 380,
+  "unresolved_scope_sku_count": 0,
+  "valid_sell_through_rate_sku_count": 959,
+  "zero_sell_through_rate_sku_count": 25,
+  "positive_low_sell_through_rate_sku_count": 643,
+  "low_sell_through_rate_total_sku_count": 668,
+  "has_stock_no_recent_sales_sku_count": 0
+}

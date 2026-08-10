@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "batch_id": "batch_20260622_200434",
+    "validated_at": "2026-06-22T20:04:34",
+    "file_count": 0,
+    "required_file_count": 8,
+    "error_count": 8,
+    "warning_count": 0,
+    "pass_count": 0,
+    "overall_status": "error"
+  },
+  "files": [],
+  "errors": [
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "新品基础数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "实时库存数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "1月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "2月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "3月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "4月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "5月销售数据 not uploaded.",
+      "sample": []
+    },
+    {
+      "level": "error",
+      "item": "必填文件缺失",
+      "message": "最新非完整月销售数据 not uploaded.",
+      "sample": []
+    }
+  ],
+  "warnings": []
+}

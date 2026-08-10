@@ -1,0 +1,10 @@
+CWD: d:\sunwanxin.3\Desktop\新品复盘看板（joycode接管）2
+Python: d:\sunwanxin.3\Desktop\新品复盘看板（joycode接管）2\backend\.venv\Scripts\python.exe
+File: d:\sunwanxin.3\Desktop\新品复盘看板（joycode接管）2\scripts\_u1_diag3.py
+ERROR: No module named 'backend'
+Traceback (most recent call last):
+  File "d:\sunwanxin.3\Desktop\新品复盘看板（joycode接管）2\scripts\_u1_diag3.py", line 8, in <module>
+    from backend.app.services.data_service import dashboard_data
+ModuleNotFoundError: No module named 'backend'
+
+DONE

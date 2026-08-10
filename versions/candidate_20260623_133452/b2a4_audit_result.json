@@ -1,0 +1,73 @@
+{
+  "candidate_id": "candidate_20260623_133452",
+  "generated_at": "2026-06-23T14:41:25",
+  "exclude_subtype_counts": {
+    "全国（除长丰）": 5,
+    "全国（剔杭州、武汉）": 4,
+    "全国（剔长丰）": 1
+  },
+  "blank_scope_sku_count": 5,
+  "restored_count": 1339,
+  "excluded_count": 1057,
+  "restored_reason_counts": {
+    "启用门店数为0但属于铺货范围": 1018,
+    "广深无销量但属于铺货范围": 321
+  },
+  "excluded_reason_counts": {
+    "经营区域不属于原始铺货范围": 1057
+  },
+  "gmv_diff": {
+    "previous_gmv": 13936555.16,
+    "candidate_gmv": 12971162.31,
+    "gmv_change": -965392.8499999996,
+    "previous_gross_profit": 2491839.4299999997,
+    "candidate_gross_profit": 2273202.23,
+    "gross_profit_change": -218637.19999999972,
+    "previous_margin": 0.17879880654811686,
+    "candidate_margin": 0.17525046527615304,
+    "margin_change": -0.003548341271963823,
+    "involved_sku_count": 132,
+    "involved_region_count": 11,
+    "involved_sales_record_count": 1229,
+    "proof_candidate_gmv_from_sales": 12971162.309999999,
+    "proof_candidate_gross_profit_from_sales": 2273202.23,
+    "proof_gmv_matches": true,
+    "proof_gp_matches": true
+  },
+  "stock_change_counts": {
+    "no_longer_valid": 47,
+    "zero_reduced": 5,
+    "positive_low_reduced": 3,
+    "low_total_reduced": 6
+  },
+  "candidate_metrics": {
+    "candidate_sku_count": 1388,
+    "candidate_region_detail_rows": 5064,
+    "valid_stock_rate_sku_count": 1027,
+    "zero_stock_rate_sku_count": 168,
+    "positive_low_stock_rate_sku_count": 54,
+    "low_stock_rate_total_sku_count": 222,
+    "has_stock_no_recent_sales_sku_count": 299,
+    "gz_sz_inventory_pending_sku_count": 465,
+    "gmv": 12971162.31,
+    "gross_profit_amount": 2273202.2299999995,
+    "gross_margin_rate": 0.17525046527615298
+  },
+  "formal_metrics_unchanged": true,
+  "block_conditions": {
+    "全国剔除规则已细分": true,
+    "全国剔杭州武汉为9城": true,
+    "5个空白铺货范围需人工确认": true,
+    "1339条恢复记录均属于铺货范围": true,
+    "1057条排除记录均不属于铺货范围": true,
+    "GMV减少可由范围过滤解释": true,
+    "正式看板数据未修改": true
+  },
+  "ready_for_publish": false,
+  "outputs": {
+    "scope_classification": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\47个集采SKU铺货范围分类复核.xlsx",
+    "blank_scope": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\铺货范围为空的5个SKU待确认.xlsx",
+    "gmv_diff": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\候选版本GMV毛利范围差异审计.xlsx",
+    "audit_pack": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\B2A4候选版本最终人工审核包.xlsx"
+  }
+}

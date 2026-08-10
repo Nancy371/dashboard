@@ -1,0 +1,40 @@
+=== 热修复基线验证 ===
+
+--- 基线断言 ---
+  [PASS] SKU数: 实际=1735, 期望=1735
+  [PASS] SKU×区域: 实际=5666, 期望=5666
+  [PASS] 有效计算现货率SKU: 实际=1330, 期望=1330
+  [PASS] 现货率为0: 实际=0, 期望=0
+  [PASS] 现货率低于50%总数: 实际=71, 期望=71
+  [PASS] GMV: 实际=14887822.22, 期望=14887822.22
+  [PASS] 毛利率%: 实际=18.0197%, 期望=18.0197%
+
+总结果: ALL PASS
+
+--- 全部指标值 ---
+  sku_count: 1735
+  valid_stock_rate_sku_count: 1330
+  weighted_stock_rate: 0.9569934712412498
+  zero_stock_rate_sku_count: 0
+  positive_low_stock_rate_sku_count: 71
+  low_stock_rate_total_sku_count: 71
+  has_stock_no_recent_sales_sku_count: 476
+  gz_sz_inventory_pending_sku_count: 0
+  formal_sku_count: 1735
+  formal_sku_region_count: 5666
+  formal_gmv: 14887822.22
+  formal_gross_margin_rate: 0.18019706713021186
+  detail_has_approval_month: True
+  detail_has_weekly_match_status: True
+  detail_has_sales_store_count_excluding_yipan: True
+  detail_has_store_sell_through_rate_90d: True
+  summary_has_approval_month: True
+  summary_has_weekly_match_status: True
+
+--- 数据列可用性 ---
+  detail_has_approval_month: True
+  detail_has_weekly_match_status: True
+  detail_has_sales_store_count_excluding_yipan: True
+  detail_has_store_sell_through_rate_90d: True
+  summary_has_approval_month: True
+  summary_has_weekly_match_status: True

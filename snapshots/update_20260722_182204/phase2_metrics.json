@@ -1,0 +1,405 @@
+{
+  "sku_count": 1492,
+  "unbuilt_sku_count": 69,
+  "sku_region_count": 4538,
+  "central_procurement_sku_count": 427,
+  "local_procurement_sku_count": 1073,
+  "new_product_meeting_sku_count": 1137,
+  "sport_product_meeting_sku_count": 379,
+  "both_meeting_sku_count": 6,
+  "rate_diagnostics": {
+    "stock_rate_over_100_sku_region_count": 252,
+    "stock_rate_over_100_regions": [
+      "上海",
+      "北京",
+      "南京",
+      "天津",
+      "广州",
+      "成都",
+      "杭州",
+      "深圳",
+      "湖北",
+      "重庆",
+      "长丰"
+    ],
+    "sell_through_raw_over_denominator_sku_region_count": 79,
+    "sell_through_capped_sku_region_count": 79,
+    "sell_through_rate_over_100_after_cap_count": 0,
+    "sell_through_cap_samples": [
+      {
+        "sku_code_norm": "100002534159",
+        "region_standard": "上海",
+        "product_name": "美皮护自粘性软聚硅酮瘢痕敷贴",
+        "enabled_store_count": "63",
+        "in_stock_store_count": "13",
+        "raw_sell_through_store_90d_with_yipan_count": "21",
+        "sell_through_store_90d_with_yipan_count": "13"
+      },
+      {
+        "sku_code_norm": "100006263973",
+        "region_standard": "长丰",
+        "product_name": "小儿碳酸钙D3颗粒",
+        "enabled_store_count": "9",
+        "in_stock_store_count": "8",
+        "raw_sell_through_store_90d_with_yipan_count": "9",
+        "sell_through_store_90d_with_yipan_count": "8"
+      },
+      {
+        "sku_code_norm": "100007859025",
+        "region_standard": "杭州",
+        "product_name": "熊胆滴眼液",
+        "enabled_store_count": "33",
+        "in_stock_store_count": "31",
+        "raw_sell_through_store_90d_with_yipan_count": "33",
+        "sell_through_store_90d_with_yipan_count": "31"
+      },
+      {
+        "sku_code_norm": "100007865839",
+        "region_standard": "长丰",
+        "product_name": "小儿复方麝香草酚撒粉",
+        "enabled_store_count": "9",
+        "in_stock_store_count": "6",
+        "raw_sell_through_store_90d_with_yipan_count": "9",
+        "sell_through_store_90d_with_yipan_count": "6"
+      },
+      {
+        "sku_code_norm": "100008428452",
+        "region_standard": "深圳",
+        "product_name": "【原研进口】卡格列净片 0.1g*10片/盒",
+        "enabled_store_count": "38",
+        "in_stock_store_count": "36",
+        "raw_sell_through_store_90d_with_yipan_count": "38",
+        "sell_through_store_90d_with_yipan_count": "36"
+      },
+      {
+        "sku_code_norm": "100011251973",
+        "region_standard": "湖北",
+        "product_name": "维德（WELLDAY）氧气瓶便携式供氧器孕妇老人吸氧机高原旅游氧气罐1000ml*4瓶",
+        "enabled_store_count": "14",
+        "in_stock_store_count": "10",
+        "raw_sell_through_store_90d_with_yipan_count": "12",
+        "sell_through_store_90d_with_yipan_count": "10"
+      },
+      {
+        "sku_code_norm": "100011257405",
+        "region_standard": "杭州",
+        "product_name": "麝香追风膏",
+        "enabled_store_count": "33",
+        "in_stock_store_count": "32",
+        "raw_sell_through_store_90d_with_yipan_count": "33",
+        "sell_through_store_90d_with_yipan_count": "32"
+      },
+      {
+        "sku_code_norm": "100013208242",
+        "region_standard": "长丰",
+        "product_name": "三七伤药片",
+        "enabled_store_count": "9",
+        "in_stock_store_count": "7",
+        "raw_sell_through_store_90d_with_yipan_count": "9",
+        "sell_through_store_90d_with_yipan_count": "7"
+      },
+      {
+        "sku_code_norm": "100013774488",
+        "region_standard": "成都",
+        "product_name": "葡萄糖粉剂",
+        "enabled_store_count": "31",
+        "in_stock_store_count": "26",
+        "raw_sell_through_store_90d_with_yipan_count": "29",
+        "sell_through_store_90d_with_yipan_count": "26"
+      },
+      {
+        "sku_code_norm": "100019692674",
+        "region_standard": "南京",
+        "product_name": "[强列]烧烫伤膏20g/支/盒长春海外制药集团有限公司",
+        "enabled_store_count": "51",
+        "in_stock_store_count": "14",
+        "raw_sell_through_store_90d_with_yipan_count": "25",
+        "sell_through_store_90d_with_yipan_count": "14"
+      },
+      {
+        "sku_code_norm": "100022954029",
+        "region_standard": "广州",
+        "product_name": "999 益血生胶囊 0.25g*84粒",
+        "enabled_store_count": "56",
+        "in_stock_store_count": "28",
+        "raw_sell_through_store_90d_with_yipan_count": "43",
+        "sell_through_store_90d_with_yipan_count": "28"
+      },
+      {
+        "sku_code_norm": "100022954029",
+        "region_standard": "深圳",
+        "product_name": "999 益血生胶囊 0.25g*84粒",
+        "enabled_store_count": "69",
+        "in_stock_store_count": "38",
+        "raw_sell_through_store_90d_with_yipan_count": "50",
+        "sell_through_store_90d_with_yipan_count": "38"
+      },
+      {
+        "sku_code_norm": "100023455680",
+        "region_standard": "成都",
+        "product_name": "[优甲乐]左甲状腺素钠片",
+        "enabled_store_count": "31",
+        "in_stock_store_count": "27",
+        "raw_sell_through_store_90d_with_yipan_count": "29",
+        "sell_through_store_90d_with_yipan_count": "27"
+      },
+      {
+        "sku_code_norm": "100029463836",
+        "region_standard": "杭州",
+        "product_name": "硫酸庆大霉素滴眼液",
+        "enabled_store_count": "33",
+        "in_stock_store_count": "19",
+        "raw_sell_through_store_90d_with_yipan_count": "26",
+        "sell_through_store_90d_with_yipan_count": "19"
+      },
+      {
+        "sku_code_norm": "100029525002",
+        "region_standard": "杭州",
+        "product_name": "养胃舒软胶囊",
+        "enabled_store_count": "33",
+        "in_stock_store_count": "31",
+        "raw_sell_through_store_90d_with_yipan_count": "33",
+        "sell_through_store_90d_with_yipan_count": "31"
+      },
+      {
+        "sku_code_norm": "100030377066",
+        "region_standard": "杭州",
+        "product_name": "邦迪创口贴防水创可贴70mm*22mm*10片/盒防水阻菌后跟帖家庭出游常备",
+        "enabled_store_count": "33",
+        "in_stock_store_count": "2",
+        "raw_sell_through_store_90d_with_yipan_count": "3",
+        "sell_through_store_90d_with_yipan_count": "2"
+      },
+      {
+        "sku_code_norm": "100030714363",
+        "region_standard": "杭州",
+        "product_name": "盐酸金霉素眼膏",
+        "enabled_store_count": "34",
+        "in_stock_store_count": "29",
+        "raw_sell_through_store_90d_with_yipan_count": "33",
+        "sell_through_store_90d_with_yipan_count": "29"
+      },
+      {
+        "sku_code_norm": "100033038858",
+        "region_standard": "上海",
+        "product_name": "上海药皂精品健康抑菌药皂125g",
+        "enabled_store_count": "63",
+        "in_stock_store_count": "27",
+        "raw_sell_through_store_90d_with_yipan_count": "31",
+        "sell_through_store_90d_with_yipan_count": "27"
+      },
+      {
+        "sku_code_norm": "100039077442",
+        "region_standard": "湖北",
+        "product_name": "艾司奥美拉唑镁肠溶胶囊",
+        "enabled_store_count": "13",
+        "in_stock_store_count": "12",
+        "raw_sell_through_store_90d_with_yipan_count": "13",
+        "sell_through_store_90d_with_yipan_count": "12"
+      },
+      {
+        "sku_code_norm": "100053329311",
+        "region_standard": "杭州",
+        "product_name": "保妇康栓",
+        "enabled_store_count": "34",
+        "in_stock_store_count": "30",
+        "raw_sell_through_store_90d_with_yipan_count": "33",
+        "sell_through_store_90d_with_yipan_count": "30"
+      }
+    ]
+  },
+  "weighted_stock_rate": 0.8359728111661439,
+  "zero_stock_rate_sku_count": 193,
+  "positive_low_stock_rate_sku_count": 42,
+  "low_stock_rate_total_sku_count": 235,
+  "valid_stock_rate_sku_count": 1257,
+  "inventory_coverage_rate": 0.8471706864564007,
+  "central_procurement_success_rate": 0.9142156862745098,
+  "central_procurement_success_count": 373,
+  "local_procurement_success_rate": 0.8709677419354839,
+  "local_procurement_success_count": 891,
+  "gmv": 13931914.409999998,
+  "gross_profit_amount": 2146339.8499999996,
+  "gross_margin_rate": 0.15405921877178685,
+  "jan_qty": 10726.0,
+  "feb_qty": 10226.0,
+  "mar_qty": 22672.0,
+  "apr_qty": 38893.0,
+  "may_qty": 76948.0,
+  "jun_until_17_qty": 121065.0,
+  "total_qty_including_yipan": 353481.0,
+  "total_qty_excluding_yipan": 280530.0,
+  "sales_filter_audit": {
+    "raw_sales_rows": 520955,
+    "sku_filtered_sales_rows": 27909,
+    "sku_region_filtered_sales_rows": 14289,
+    "gmv_unique_sku_count": 1099,
+    "gmv_sku_region_count": 2768,
+    "sales_skus_not_in_base_count": 10437,
+    "all_sales_unique_sku_count": 11607,
+    "top20_sku_region": [
+      {
+        "sku_code": "100191613349",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 508555.41,
+        "gross_profit_amount": -109932.55
+      },
+      {
+        "sku_code": "100191614581",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 488049.85,
+        "gross_profit_amount": -104752.45
+      },
+      {
+        "sku_code": "100323829410",
+        "region_standard": "上海",
+        "product_name": "",
+        "gmv": 363741.6,
+        "gross_profit_amount": 37574.1
+      },
+      {
+        "sku_code": "100191613349",
+        "region_standard": "上海",
+        "product_name": "",
+        "gmv": 333958.53,
+        "gross_profit_amount": -71164.95
+      },
+      {
+        "sku_code": "100323829410",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 259250.46,
+        "gross_profit_amount": 29811.36
+      },
+      {
+        "sku_code": "100191614581",
+        "region_standard": "上海",
+        "product_name": "",
+        "gmv": 259044.95,
+        "gross_profit_amount": -67424.34
+      },
+      {
+        "sku_code": "100017364100",
+        "region_standard": "南京",
+        "product_name": "",
+        "gmv": 207555.21,
+        "gross_profit_amount": 31455.21
+      },
+      {
+        "sku_code": "100160926808",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 167644.74,
+        "gross_profit_amount": 10008.83
+      },
+      {
+        "sku_code": "100191613349",
+        "region_standard": "深圳",
+        "product_name": "",
+        "gmv": 160600.35,
+        "gross_profit_amount": -36326.71
+      },
+      {
+        "sku_code": "100191614581",
+        "region_standard": "深圳",
+        "product_name": "",
+        "gmv": 153614.25,
+        "gross_profit_amount": -36747.979999999996
+      },
+      {
+        "sku_code": "100077896219",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 143547.79,
+        "gross_profit_amount": 6718.75
+      },
+      {
+        "sku_code": "2943396",
+        "region_standard": "广州",
+        "product_name": "",
+        "gmv": 141540.65,
+        "gross_profit_amount": 14987.369999999999
+      },
+      {
+        "sku_code": "100191613349",
+        "region_standard": "广州",
+        "product_name": "",
+        "gmv": 139059.9,
+        "gross_profit_amount": -26383.38
+      },
+      {
+        "sku_code": "100191614581",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 132772.04,
+        "gross_profit_amount": -40520.01
+      },
+      {
+        "sku_code": "100009641205",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 131584.2,
+        "gross_profit_amount": 74402.51
+      },
+      {
+        "sku_code": "3140732",
+        "region_standard": "天津",
+        "product_name": "",
+        "gmv": 131207.15,
+        "gross_profit_amount": 55971.65
+      },
+      {
+        "sku_code": "100335364508",
+        "region_standard": "北京",
+        "product_name": "",
+        "gmv": 130946.5,
+        "gross_profit_amount": 6591.9400000000005
+      },
+      {
+        "sku_code": "100038547213",
+        "region_standard": "深圳",
+        "product_name": "",
+        "gmv": 130923.42,
+        "gross_profit_amount": 64285.91
+      },
+      {
+        "sku_code": "100191613349",
+        "region_standard": "成都",
+        "product_name": "",
+        "gmv": 130647.12,
+        "gross_profit_amount": -30580.77
+      },
+      {
+        "sku_code": "100335364508",
+        "region_standard": "上海",
+        "product_name": "",
+        "gmv": 125645.11,
+        "gross_profit_amount": 6707.509999999999
+      }
+    ]
+  },
+  "weekly_unmatched_sku_count": 295,
+  "matching_diagnostics": {
+    "real_sku_region_count": 4312,
+    "weekly_matched_sku_region_count": 3653,
+    "weekly_unmatched_sku_region_count": 659,
+    "sell_through_matched_sku_region_count": 1193,
+    "sell_through_unmatched_sku_region_count": 3119,
+    "unmatched_reason_counts": {
+      "周五数据未匹配": 659,
+      "新品动销率数据未匹配": 3119
+    }
+  },
+  "unresolved_scope_sku_count": 0,
+  "valid_sell_through_rate_sku_count": 1211,
+  "zero_sell_through_rate_sku_count": 814,
+  "positive_low_sell_through_rate_sku_count": 67,
+  "low_sell_through_rate_total_sku_count": 881,
+  "has_stock_no_recent_sales_sku_count": 0,
+  "unbuilt_issue_count": 226,
+  "not_enabled_issue_count": 876,
+  "no_stock_issue_count": 391,
+  "no_sell_through_issue_count": 1858
+}

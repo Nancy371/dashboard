@@ -1,0 +1,34 @@
+{
+  "snapshot_id": "update_20260707_182245",
+  "created_at": "2026-07-07T18:22:45",
+  "batch_id": "batch_20260629_173959",
+  "file_hashes": {
+    "phase2_sku_region_metrics.csv": "9707d0aaf8e8c09c7a75411837f65e67816127b2409b02c00c614f34ec353d49",
+    "phase2_sku_summary_metrics.csv": "5593cf8da3c9bac6378c372e82ac23bf57ad96722dd9e5f7e6d41060b57a20a3",
+    "phase2_region_stock_summary.csv": "f58b5fb538f8c022d24d5a578d984088f0b3d04244c41ffffe2ae1004aee255c",
+    "phase2_purchaser_stock_summary.csv": "623568776a96157bb307f4db152eeb809a77bdeed7894178e33f89826afc54d1",
+    "phase2_metrics.json": "f4743cf0e0cb77a29992f5142643ef3e6c0f93aee513bd9363845658619110b3",
+    "manifest.json": "4e2444659c6d14ce30f7239290dd63d7af8bdfdc1aa1d64d1dc2d050af6f6b8f",
+    "formal-version.json": "9db27b82729f36ebc8e80b383f038a1ec4363674fff87f98c5b2251e73ab05d4"
+  },
+  "file_count": 7,
+  "formal_metrics": {
+    "sku_count": 1735,
+    "sku_region_count": 5666,
+    "gmv": 14887822.22,
+    "gross_margin_rate": 0.18019706713021186,
+    "weighted_stock_rate": 0.9569934712412498,
+    "valid_stock_rate_sku_count": 1330,
+    "valid_sell_through_rate_sku_count": 1281,
+    "zero_sell_through_rate_sku_count": 11,
+    "positive_low_sell_through_rate_sku_count": 736,
+    "low_sell_through_rate_total_sku_count": 747,
+    "has_stock_no_recent_sales_sku_count": 356,
+    "gz_sz_inventory_pending_sku_count": 0,
+    "inventory_coverage_rate": 1.0,
+    "central_procurement_success_rate": 0.8821428571428571,
+    "central_procurement_success_count": 494,
+    "local_procurement_success_rate": 0.8382978723404255,
+    "local_procurement_success_count": 985
+  }
+}

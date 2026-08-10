@@ -1,0 +1,97 @@
+{
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "全国剔除规则已细分",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全国剔杭州武汉正确展开9城",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "5个空白铺货范围已列入待确认",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1339条恢复记录均属于铺货范围",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1057条排除记录均不属于铺货范围",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMV和毛利差异可由范围过滤解释",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "正式看板指标未修改",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "候选页面静态资源和API可访问",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "候选SKU数为1388",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "采购负责人单选可用",
+      "passed": true,
+      "detail": "63"
+    },
+    {
+      "name": "采购负责人两选OR逻辑",
+      "passed": true,
+      "detail": "63->77"
+    },
+    {
+      "name": "采购负责人三选OR逻辑",
+      "passed": true,
+      "detail": "77->79"
+    },
+    {
+      "name": "清空采购负责人恢复全量",
+      "passed": true,
+      "detail": "1388"
+    },
+    {
+      "name": "过会月份单选可用",
+      "passed": true,
+      "detail": "16"
+    },
+    {
+      "name": "过会月份多选OR逻辑",
+      "passed": true,
+      "detail": "16->154"
+    },
+    {
+      "name": "采购负责人和过会月份组合筛选可用",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "导出遵循筛选且可生成文件",
+      "passed": true,
+      "detail": "14277"
+    },
+    {
+      "name": "候选版本仍未发布",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

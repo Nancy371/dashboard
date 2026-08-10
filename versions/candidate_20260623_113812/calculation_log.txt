@@ -1,0 +1,7 @@
+candidate_id=candidate_20260623_113812
+status=unpublished
+GMV raw field=总销售额
+GMV standard field=gmv
+GMV scope=剔除一盘货口径
+removed_invalid_central_region_rows=2396
+formal data overwritten=no

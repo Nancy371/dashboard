@@ -1,0 +1,247 @@
+[
+  {
+    "relative_path": "audit/B2A8候选版本最终人工验收包.xlsx",
+    "file_size": 3734771,
+    "sha256": "c75418a63311d0aaef552a9594aaa1a16ad710819a90f41b90f371cdd0897e59",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "audit/B2A8候选版本自动化测试抽样.xlsx",
+    "file_size": 11993,
+    "sha256": "4ed5a6999511cfb0def7d70dd782a8ccd0e11ab708b0b78fe7313f6805bca57c",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "audit/B2A8候选版本自动化测试结果.xlsx",
+    "file_size": 30847,
+    "sha256": "b270ac2b20784137e27152b6dd1bbaeafea94eb11b2444ae5d4c88f9a522c8cd",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "audit/B2A8新候选与正式看板指标差异.xlsx",
+    "file_size": 6928,
+    "sha256": "6cd30347bb493665f1c1ac714c0c7f9a9025236a4b0a261f895e759834bd970e",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_approval_month_summary.csv",
+    "file_size": 947,
+    "sha256": "78c3b339bbbd12945ed99a74f87485516d492ffa7fc3be38cee20d4a5a74efde",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_data_checkpoint.json",
+    "file_size": 6401,
+    "sha256": "25978b88709e2a3af32b00c946e6da24bc255f559283a85dc82a8880ce33f3b3",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_data_quality.json",
+    "file_size": 504,
+    "sha256": "9364f329329310e4f686c8a56873e2a0ee62542903be6491cc5d8fd10561f786",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_filter_options.json",
+    "file_size": 1875,
+    "sha256": "83c95e5dcf6d31ff24bc2209f9e50f7fbb16c6e0fd6319a64ce8682e29027ef8",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_gmv_profit_summary.csv",
+    "file_size": 188,
+    "sha256": "6c4bbec179998ebeb06ea02373b8cd8e337ba3a1fe59c7594c86fb0fb330834e",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_manifest.json",
+    "file_size": 2598,
+    "sha256": "2b0587097d2a3afec2641ba30c5f13c45c8e463e29a2d19e4af5b0cca191b530",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_metrics.json",
+    "file_size": 2036,
+    "sha256": "f4743cf0e0cb77a29992f5142643ef3e6c0f93aee513bd9363845658619110b3",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_problem_products.csv",
+    "file_size": 832716,
+    "sha256": "ba0f54eb4105c1f56d023fc4dbb4ff2a9885ce56af8da2c24e190d32ed2e52cb",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_purchaser_summary.csv",
+    "file_size": 1980,
+    "sha256": "74fe56b5651d9549dde06155e35815f4a381b81adeaada46905f7484f6c24d13",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_region_summary.csv",
+    "file_size": 1394,
+    "sha256": "f58b5fb538f8c022d24d5a578d984088f0b3d04244c41ffffe2ae1004aee255c",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_sku_region_detail.csv",
+    "file_size": 5946601,
+    "sha256": "9707d0aaf8e8c09c7a75411837f65e67816127b2409b02c00c614f34ec353d49",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "candidate_sku_summary.csv",
+    "file_size": 1478904,
+    "sha256": "5593cf8da3c9bac6378c372e82ac23bf57ad96722dd9e5f7e6d41060b57a20a3",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "meeting_type_summary.csv",
+    "file_size": 386,
+    "sha256": "ae954e2aa2255b85a885bf82e05fafd287f42ae2b32fb92b68b377d6b5e9c265",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "problem_summary.csv",
+    "file_size": 251,
+    "sha256": "ce10be8097fc46c503a98c137b8dd2779c1f9ed0766f11e65534d65ec14ceb21",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "problem_tag_naming_fix.json",
+    "file_size": 8070,
+    "sha256": "37dcd8a769bcd9c75e06f06e00883c91b60c6fdb65ee7a449710336cf0bd6da2",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "procurement_type_summary.csv",
+    "file_size": 290,
+    "sha256": "72ee9c6671857bf4bbf007e6d8b7fcb4ae72ed65083fd1c26cfb76cec7a9364e",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-candidate-overview-report.md",
+    "file_size": 1457,
+    "sha256": "0932587f174bd5d66af22352e5de6c5a9846e8267cbd3b88d8a42c9257764d3a",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-candidate-preview-data-contract.md",
+    "file_size": 687,
+    "sha256": "dfc989e3f5448796df4767ca001227947779229435911237f5ff099935e27370",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-metric-definition-report.md",
+    "file_size": 1425,
+    "sha256": "a69dbd9a85c618f0e23b133500831ccd8e37733554977a39dafd43e390fb37a3",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-page-field-and-filter-spec.md",
+    "file_size": 1105,
+    "sha256": "b13d86da654fe6865b66790366c569c71843e3f646fa32489be92357abdfd9ab",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-problem-tag-naming-fix-report.md",
+    "file_size": 1500,
+    "sha256": "239aaf7687145cab015235034c89d1ff60fcb2c2570c02561781168716720495",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-release-gate-report.md",
+    "file_size": 442,
+    "sha256": "70ff5029217fac92275908756206b83280e17f688b6efe1e525c44ec2d7e4afa",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-reports-stage-report.md",
+    "file_size": 495,
+    "sha256": "bef82d975a5fc2bf4a82935ad3b7d488b56f92e20fb7c08dfe3c47317d9f7163",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-test-report.md",
+    "file_size": 452,
+    "sha256": "ea7dba8a226687c504c0b2e28d74b9afbe9fb128050569a7e175ce341cc4e211",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports/phase3b2a8-user-acceptance-checklist.md",
+    "file_size": 831,
+    "sha256": "1bd428880d8b5f9b0c1330b4184be2f0861562f256ed482fc07e0c885a8e10cb",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "reports_checkpoint.json",
+    "file_size": 2519,
+    "sha256": "9420a7d9039571ed6406e565823ad8ff08faa30d139b7d501b48acf60d69085d",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "run_result.json",
+    "file_size": 198,
+    "sha256": "575183abedde302a5ee7e21c904f4d13af6fd5ecb11b9fdf199d2fe1674687a2",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "sku_region_detail.csv",
+    "file_size": 4801831,
+    "sha256": "37a9fdfecd176ca20501b3e084d739ae7878b81584f645296979b4b2b8c73524",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "sku_summary.csv",
+    "file_size": 1226788,
+    "sha256": "3f239a6fad1ef15a1037459b5c80fef25176ce2411a0b8d27077aa9f97617afb",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "source-checkpoints.json",
+    "file_size": 19179,
+    "sha256": "438329a99417c64789020284e39f3979d3397c6ea079130765e12ab10892d41f",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  },
+  {
+    "relative_path": "test_result.json",
+    "file_size": 1344,
+    "sha256": "ee857250d2bbb0163cfbc0ea5ff4033d826faab54549e6faaedb25ee46a93876",
+    "source_path": "",
+    "copied_at": "2026-06-24 17:07:31"
+  }
+]

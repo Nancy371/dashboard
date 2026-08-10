@@ -1,0 +1,29 @@
+{
+  "candidate_id": "candidate_20260623_133452",
+  "previous_candidate_id": "candidate_20260623_122615",
+  "metrics": {
+    "candidate_sku_count": 1388,
+    "candidate_region_detail_rows": 5064,
+    "valid_stock_rate_sku_count": 1027,
+    "zero_stock_rate_sku_count": 168,
+    "positive_low_stock_rate_sku_count": 54,
+    "low_stock_rate_total_sku_count": 222,
+    "has_stock_no_recent_sales_sku_count": 299,
+    "gz_sz_inventory_pending_sku_count": 465,
+    "gmv": 12971162.31,
+    "gross_profit_amount": 2273202.2299999995,
+    "gross_margin_rate": 0.17525046527615298
+  },
+  "scope_47_type_counts": {
+    "全国": 18,
+    "具体城市": 13,
+    "全国剔除": 10,
+    "空白": 5,
+    "广深": 1
+  },
+  "rejudge_2396_counts": {
+    "恢复区域明细": 1339,
+    "不在铺货范围内": 1057
+  },
+  "formal_metrics_unchanged": true
+}

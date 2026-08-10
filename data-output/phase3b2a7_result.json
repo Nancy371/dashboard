@@ -1,0 +1,78 @@
+{
+  "current_candidate": "candidate_20260623_154357",
+  "weekly_file": "静姐每周五销售明细数据.xlsx",
+  "business_date": "20260623；122723",
+  "field_map": [
+    {
+      "excel_column": "B",
+      "original_field_name": "city",
+      "suggested_standard_field": "region",
+      "data_type": "text",
+      "missing_rate": 0.0,
+      "min_value": null,
+      "max_value": null
+    },
+    {
+      "excel_column": "C",
+      "original_field_name": "sku_id",
+      "suggested_standard_field": "sku_code",
+      "data_type": "numeric",
+      "missing_rate": 0.0,
+      "min_value": 139841,
+      "max_value": 100375874764
+    },
+    {
+      "excel_column": "F",
+      "original_field_name": "启用门店数",
+      "suggested_standard_field": "enabled_store_count",
+      "data_type": "numeric",
+      "missing_rate": 0.2510053859964093,
+      "min_value": 1,
+      "max_value": 70
+    },
+    {
+      "excel_column": "G",
+      "original_field_name": "有库存门店数",
+      "suggested_standard_field": "in_stock_store_count",
+      "data_type": "numeric",
+      "missing_rate": 0.11712746858168761,
+      "min_value": 1,
+      "max_value": 69
+    },
+    {
+      "excel_column": "H",
+      "original_field_name": "库存数量",
+      "suggested_standard_field": "inventory_quantity",
+      "data_type": "numeric",
+      "missing_rate": 0.11712746858168761,
+      "min_value": 1,
+      "max_value": 34249
+    },
+    {
+      "excel_column": "I",
+      "original_field_name": "剔除一盘货动销门店数_近90天",
+      "suggested_standard_field": "sales_store_count_excluding_yipan",
+      "data_type": "numeric",
+      "missing_rate": 0.11786355475763016,
+      "min_value": 0,
+      "max_value": 70
+    },
+    {
+      "excel_column": "J",
+      "original_field_name": "动销门店数_近90天",
+      "suggested_standard_field": "sales_store_count_including_yipan",
+      "data_type": "numeric",
+      "missing_rate": 0.11786355475763016,
+      "min_value": 0,
+      "max_value": 70
+    }
+  ],
+  "new_sku_count": 1396,
+  "sport_sku_count": 417,
+  "duplicate_sku_count": 78,
+  "sport_unresolved_scope_count": 0,
+  "blockers": [
+    "新品与运动式补品存在重复SKU，需业务确认后才能重算"
+  ],
+  "formal_data_modified": false
+}

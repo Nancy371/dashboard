@@ -1,0 +1,118 @@
+{
+  "candidate_id": "candidate_20260623_113947",
+  "total": 22,
+  "passed": 22,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "总销售额正确映射为gmv",
+      "passed": true,
+      "detail": "{\"raw_field\": \"总销售额\", \"standard_field\": \"gmv\", \"scope\": \"剔除一盘货口径\"}"
+    },
+    {
+      "name": "GMV口径说明为剔除一盘货",
+      "passed": true,
+      "detail": "剔除一盘货口径"
+    },
+    {
+      "name": "不生成含一盘货GMV字段",
+      "passed": true,
+      "detail": "sku_code,region_standard,procurement_type,raw_scope,scope_level,scope_parse_status,product_name,specification,manufacturer,brand,purchaser,approval_date,enable_date,inventory_status,近90天销量,O2O_启用门店数（不含药机和仓前店）,O2O_缺货门店数（不含药机和仓前店）,current_stock_store_count,stock_rate,门店现货库存,门店可用库存,inventory_match_status,2026-01_总销量_剔除一盘货,2026-01_sales_match_status,2026-02_总销量_剔除一盘货,2026-02_sales_match_status,2026-03_总销量_剔除一盘货,2026-03_sales_match_status,2026-04_总销量_剔除一盘货,2026-04_sales_match_status,2026-05_总销量_剔除一盘货,2026-05_sales_match_status,2026-06_总销量_剔除一盘货,2026-06_sales_match_status,累计_总销量_含一盘货,累计_总销量_剔除一盘货,累计_总销售额,累计_总毛利额,累计_O2O销量,累计_O2O销售额,累计_O2O毛利额,累计_线下销量,累计_线下销售额,累计_线下毛利额,duplicate_fix_note,inventory_data_status,sales_data_status,inventory_issue_tag,problem_tags,problem_category,problem_level,procurement_type_raw,procurement_type_standard,procurement_type_transform_rule,formal_analysis_eligible,enabled_store_count,out_of_stock_store_count,in_stock_store_count,physical_stock_qty,available_stock_qty,audit_store_in_stock_rate,stock_rate_calculation_status,stock_rate_valid_for_formal_metric,store_in_stock_rate,stock_rate_numerator,stock_rate_denominator,2026-01_sales_status,2026-02_sales_status,2026-03_sales_status,2026-04_sales_status,2026-05_sales_status,2026-06_sales_status,jan_qty,feb_qty,mar_qty,apr_qty,may_qty,jun_until_17_qty,jan_to_may_qty,jan_to_jun17_qty,recent_full_month,recent_full_month_qty,previous_full_month_qty,may_daily_qty,jun_until_17_daily_qty,business_issue_tags,coverage_issue_tags,data_quality_tags,business_issue_level,coverage_issue_level,data_quality_level,overall_issue_level,stock_rate_bucket,sku_code_norm,gmv,gross_profit_amount,gross_margin_numerator,gross_margin_denominator,gross_margin_rate,sales_qty_including_yipan,sales_qty_excluding_yipan,approval_month,approval_date_parse_status,gmv_scope_note,has_actual_sales,inferred_sales_qty_excluding_yipan,sales_gmv,enabled_store_count_num,effective_region_flag,effective_region_source"
+    },
+    {
+      "name": "销量仍保留含一盘货和剔除一盘货两套字段",
+      "passed": true,
+      "detail": "sku_code,region_standard,procurement_type,raw_scope,scope_level,scope_parse_status,product_name,specification,manufacturer,brand,purchaser,approval_date,enable_date,inventory_status,近90天销量,O2O_启用门店数（不含药机和仓前店）,O2O_缺货门店数（不含药机和仓前店）,current_stock_store_count,stock_rate,门店现货库存,门店可用库存,inventory_match_status,2026-01_总销量_剔除一盘货,2026-01_sales_match_status,2026-02_总销量_剔除一盘货,2026-02_sales_match_status,2026-03_总销量_剔除一盘货,2026-03_sales_match_status,2026-04_总销量_剔除一盘货,2026-04_sales_match_status,2026-05_总销量_剔除一盘货,2026-05_sales_match_status,2026-06_总销量_剔除一盘货,2026-06_sales_match_status,累计_总销量_含一盘货,累计_总销量_剔除一盘货,累计_总销售额,累计_总毛利额,累计_O2O销量,累计_O2O销售额,累计_O2O毛利额,累计_线下销量,累计_线下销售额,累计_线下毛利额,duplicate_fix_note,inventory_data_status,sales_data_status,inventory_issue_tag,problem_tags,problem_category,problem_level,procurement_type_raw,procurement_type_standard,procurement_type_transform_rule,formal_analysis_eligible,enabled_store_count,out_of_stock_store_count,in_stock_store_count,physical_stock_qty,available_stock_qty,audit_store_in_stock_rate,stock_rate_calculation_status,stock_rate_valid_for_formal_metric,store_in_stock_rate,stock_rate_numerator,stock_rate_denominator,2026-01_sales_status,2026-02_sales_status,2026-03_sales_status,2026-04_sales_status,2026-05_sales_status,2026-06_sales_status,jan_qty,feb_qty,mar_qty,apr_qty,may_qty,jun_until_17_qty,jan_to_may_qty,jan_to_jun17_qty,recent_full_month,recent_full_month_qty,previous_full_month_qty,may_daily_qty,jun_until_17_daily_qty,business_issue_tags,coverage_issue_tags,data_quality_tags,business_issue_level,coverage_issue_level,data_quality_level,overall_issue_level,stock_rate_bucket,sku_code_norm,gmv,gross_profit_amount,gross_margin_numerator,gross_margin_denominator,gross_margin_rate,sales_qty_including_yipan,sales_qty_excluding_yipan,approval_month,approval_date_parse_status,gmv_scope_note,has_actual_sales,inferred_sales_qty_excluding_yipan,sales_gmv,enabled_store_count_num,effective_region_flag,effective_region_source"
+    },
+    {
+      "name": "销量口径切换不影响GMV",
+      "passed": true,
+      "detail": "13931952.29"
+    },
+    {
+      "name": "GMV贡献占比分母使用当前筛选范围",
+      "passed": true,
+      "detail": "0.9999999999999994"
+    },
+    {
+      "name": "毛利率等于总毛利额除以总销售额",
+      "passed": true,
+      "detail": "0.17876085190067786"
+    },
+    {
+      "name": "毛利率采用加权计算",
+      "passed": true,
+      "detail": "0.1787608519006779"
+    },
+    {
+      "name": "毛利贡献占比计算正确",
+      "passed": true,
+      "detail": "0.9999999999999997"
+    },
+    {
+      "name": "分母为0时比例为空",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "name": "采购负责人多选采用OR逻辑",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "name": "过会月份解析正确",
+      "passed": true,
+      "detail": "0    2026-05\n1    2026-04\n2    2026-04\n3    2026-05\n4    2026-04"
+    },
+    {
+      "name": "规格和生产厂家进入明细",
+      "passed": true,
+      "detail": "sku_code,region_standard,procurement_type,raw_scope,scope_level,scope_parse_status,product_name,specification,manufacturer,brand,purchaser,approval_date,enable_date,inventory_status,近90天销量,O2O_启用门店数（不含药机和仓前店）,O2O_缺货门店数（不含药机和仓前店）,current_stock_store_count,stock_rate,门店现货库存,门店可用库存,inventory_match_status,2026-01_总销量_剔除一盘货,2026-01_sales_match_status,2026-02_总销量_剔除一盘货,2026-02_sales_match_status,2026-03_总销量_剔除一盘货,2026-03_sales_match_status,2026-04_总销量_剔除一盘货,2026-04_sales_match_status,2026-05_总销量_剔除一盘货,2026-05_sales_match_status,2026-06_总销量_剔除一盘货,2026-06_sales_match_status,累计_总销量_含一盘货,累计_总销量_剔除一盘货,累计_总销售额,累计_总毛利额,累计_O2O销量,累计_O2O销售额,累计_O2O毛利额,累计_线下销量,累计_线下销售额,累计_线下毛利额,duplicate_fix_note,inventory_data_status,sales_data_status,inventory_issue_tag,problem_tags,problem_category,problem_level,procurement_type_raw,procurement_type_standard,procurement_type_transform_rule,formal_analysis_eligible,enabled_store_count,out_of_stock_store_count,in_stock_store_count,physical_stock_qty,available_stock_qty,audit_store_in_stock_rate,stock_rate_calculation_status,stock_rate_valid_for_formal_metric,store_in_stock_rate,stock_rate_numerator,stock_rate_denominator,2026-01_sales_status,2026-02_sales_status,2026-03_sales_status,2026-04_sales_status,2026-05_sales_status,2026-06_sales_status,jan_qty,feb_qty,mar_qty,apr_qty,may_qty,jun_until_17_qty,jan_to_may_qty,jan_to_jun17_qty,recent_full_month,recent_full_month_qty,previous_full_month_qty,may_daily_qty,jun_until_17_daily_qty,business_issue_tags,coverage_issue_tags,data_quality_tags,business_issue_level,coverage_issue_level,data_quality_level,overall_issue_level,stock_rate_bucket,sku_code_norm,gmv,gross_profit_amount,gross_margin_numerator,gross_margin_denominator,gross_margin_rate,sales_qty_including_yipan,sales_qty_excluding_yipan,approval_month,approval_date_parse_status,gmv_scope_note,has_actual_sales,inferred_sales_qty_excluding_yipan,sales_gmv,enabled_store_count_num,effective_region_flag,effective_region_source"
+    },
+    {
+      "name": "集采SKU只保留有效经营区域",
+      "passed": true,
+      "detail": "4031"
+    },
+    {
+      "name": "广深有效区域根据销售推断",
+      "passed": true,
+      "detail": "10    广深销售推断"
+    },
+    {
+      "name": "广深不计算现货率",
+      "passed": true,
+      "detail": "667"
+    },
+    {
+      "name": "候选版本不影响正式看板",
+      "passed": true,
+      "detail": "[1388, 1074, 171, 57, 228, 328, 583]"
+    },
+    {
+      "name": "页面和导出不出现动销率",
+      "passed": true,
+      "detail": "sku_code region_standard procurement_type raw_scope scope_level scope_parse_status product_name specification manufacturer brand purchaser approval_date enable_date inventory_status 近90天销量 O2O_启用门店数（不含药机和仓前店） O2O_缺货门店数（不含药机和仓前店） current_stock_store_count stock_rate 门店现货库存 门店可用库存 inventory_match_status 2026-01_总销量_剔除一盘货 2026-01_sales_match_status 2026-02_总销量_剔除一盘货 2026-02_sales_match_status 2026-03_总销量_剔除一盘货 2026-03_sales_match_status 2026-04_总销量_剔除一盘货 2026-04_sales_match_status 2026-05_总销量_剔除一盘货 2026-05_sales_match_status 2026-06_总销量_剔除一盘货 2026-06_sales_match_status 累计_总销量_含一盘货 累计_总销量_剔除一盘货 累计_总销售额 累计_总毛利额 累计_O2O销量 累计_O2O销售额 累计_O2O毛利额 累计_线下销量 累计_线下销售额 累计_线下毛利额 duplicate_fix_note inventory_data_status sales_data_status inventory_issue_tag problem_tags problem_category problem_level procurement_type_raw procurement_type_standard procurement_type_transform_rule formal_analysis_eligible enabled_store_count out_of_stock_store_count in_stock_store_count physical_stock_qty available_stock_qty audit_store_in_stock_rate stock_rate_calculation_status stock_rate_valid_for_formal_metric store_in_stock_rate stock_rate_numerator stock_rate_denominator 2026-01_sales_status 2026-02_sales_status 2026-03_sales_status 2026-04_sales_status 2026-05_sales_status 2026-06_sales_status jan_qty feb_qty mar_qty apr_qty may_qty jun_until_17_qty jan_to_may_qty jan_to_jun17_qty recent_full_month recent_full_month_qty previous_full_month_qty may_daily_qty jun_until_17_daily_qty business_issue_tags coverage_issue_tags data_quality_tags business_issue_level coverage_issue_level data_quality_level overall_issue_level stock_rate_bucket sku_code_norm gmv gross_profit_amount gross_margin_numerator gross_margin_denominator gross_margin_rate sales_qty_including_yipan sales_qty_excluding_yipan approval_month approval_date_parse_status gmv_scope_note has_actual_sales inferred_sales_qty_excluding_yipan sales_gmv enabled_store_count_num effective_region_flag effective_region_source sku_code_norm sku_code product_name specification manufacturer brand purchaser procurement_type_raw procurement_type_standard approval_date approval_month formal_analysis_eligible gmv_scope_note gmv gross_profit_amount sales_qty_including_yipan sales_qty_excluding_yipan jan_qty feb_qty mar_qty apr_qty may_qty jun_until_17_qty effective_regions effective_region_count stock_rate_numerator stock_rate_denominator store_in_stock_rate stock_rate_bucket gross_margin_numerator gross_margin_denominator gross_margin_rate region_standard sku_count region_detail_rows gmv gross_profit_amount stock_rate_numerator stock_rate_denominator gmv_contribution_rate gross_margin_rate gross_profit_contribution_rate group_dimension"
+    },
+    {
+      "name": "不出现库存库龄超过60天字段",
+      "passed": true,
+      "detail": "sku_code region_standard procurement_type raw_scope scope_level scope_parse_status product_name specification manufacturer brand purchaser approval_date enable_date inventory_status 近90天销量 O2O_启用门店数（不含药机和仓前店） O2O_缺货门店数（不含药机和仓前店） current_stock_store_count stock_rate 门店现货库存 门店可用库存 inventory_match_status 2026-01_总销量_剔除一盘货 2026-01_sales_match_status 2026-02_总销量_剔除一盘货 2026-02_sales_match_status 2026-03_总销量_剔除一盘货 2026-03_sales_match_status 2026-04_总销量_剔除一盘货 2026-04_sales_match_status 2026-05_总销量_剔除一盘货 2026-05_sales_match_status 2026-06_总销量_剔除一盘货 2026-06_sales_match_status 累计_总销量_含一盘货 累计_总销量_剔除一盘货 累计_总销售额 累计_总毛利额 累计_O2O销量 累计_O2O销售额 累计_O2O毛利额 累计_线下销量 累计_线下销售额 累计_线下毛利额 duplicate_fix_note inventory_data_status sales_data_status inventory_issue_tag problem_tags problem_category problem_level procurement_type_raw procurement_type_standard procurement_type_transform_rule formal_analysis_eligible enabled_store_count out_of_stock_store_count in_stock_store_count physical_stock_qty available_stock_qty audit_store_in_stock_rate stock_rate_calculation_status stock_rate_valid_for_formal_metric store_in_stock_rate stock_rate_numerator stock_rate_denominator 2026-01_sales_status 2026-02_sales_status 2026-03_sales_status 2026-04_sales_status 2026-05_sales_status 2026-06_sales_status jan_qty feb_qty mar_qty apr_qty may_qty jun_until_17_qty jan_to_may_qty jan_to_jun17_qty recent_full_month recent_full_month_qty previous_full_month_qty may_daily_qty jun_until_17_daily_qty business_issue_tags coverage_issue_tags data_quality_tags business_issue_level coverage_issue_level data_quality_level overall_issue_level stock_rate_bucket sku_code_norm gmv gross_profit_amount gross_margin_numerator gross_margin_denominator gross_margin_rate sales_qty_including_yipan sales_qty_excluding_yipan approval_month approval_date_parse_status gmv_scope_note has_actual_sales inferred_sales_qty_excluding_yipan sales_gmv enabled_store_count_num effective_region_flag effective_region_source sku_code_norm sku_code product_name specification manufacturer brand purchaser procurement_type_raw procurement_type_standard approval_date approval_month formal_analysis_eligible gmv_scope_note gmv gross_profit_amount sales_qty_including_yipan sales_qty_excluding_yipan jan_qty feb_qty mar_qty apr_qty may_qty jun_until_17_qty effective_regions effective_region_count stock_rate_numerator stock_rate_denominator store_in_stock_rate stock_rate_bucket gross_margin_numerator gross_margin_denominator gross_margin_rate region_standard sku_count region_detail_rows gmv gross_profit_amount stock_rate_numerator stock_rate_denominator gmv_contribution_rate gross_margin_rate gross_profit_contribution_rate group_dimension"
+    },
+    {
+      "name": "被移除无效集采区域有记录",
+      "passed": true,
+      "detail": "2396"
+    },
+    {
+      "name": "候选状态为unpublished",
+      "passed": true,
+      "detail": "unpublished"
+    },
+    {
+      "name": "过会月份汇总已生成",
+      "passed": true,
+      "detail": "10"
+    }
+  ]
+}

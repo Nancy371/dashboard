@@ -1,0 +1,6 @@
+﻿sku_code,region_standard,procurement_type_standard,purchaser,brand
+SKU001,杭州,集采,张三,品牌A
+SKU001,上海,集采,张三,品牌A
+SKU002,北京,地采,李四,品牌B
+SKU003,广州,集采,王五,品牌C
+SKU003,深圳,集采,王五,品牌C

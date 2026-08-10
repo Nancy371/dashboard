@@ -1,0 +1,19 @@
+{
+  "batch_id": "batch_20260720_175500",
+  "created_at": "2026-07-20T17:55:00",
+  "status": "previewed",
+  "scan_status": "completed",
+  "has_blocking_errors": false,
+  "file_count": 14,
+  "task_status": "success",
+  "task_step": "preview_completed",
+  "task_updated_at": "2026-07-20T17:56:54",
+  "task_result_summary": "diff_items=36",
+  "validation_status": "completed",
+  "validated_at": "2026-07-20T17:56:03",
+  "overall_status": "warning",
+  "blocking_count": 0,
+  "warning_count": 3,
+  "preview_status": "completed",
+  "previewed_at": "2026-07-20T17:56:54"
+}

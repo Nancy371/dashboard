@@ -1,0 +1,46 @@
+{
+    "sku_count": 1735,
+    "central_procurement_sku_count": 560,
+    "local_procurement_sku_count": 1175,
+    "valid_stock_rate_sku_count": 1330,
+    "valid_sell_through_rate_sku_count": 1281,
+    "weighted_stock_rate": 0.9569934712412498,
+    "zero_stock_rate_sku_count": 0,
+    "positive_low_stock_rate_sku_count": 71,
+    "low_stock_rate_total_sku_count": 71,
+    "low_sell_through_rate_total_sku_count": 747,
+    "zero_sell_through_rate_sku_count": 11,
+    "positive_low_sell_through_rate_sku_count": 736,
+    "low_rate_ratio_denominator": 1330,
+    "has_stock_no_recent_sales_sku_count": 356,
+    "gz_sz_inventory_pending_sku_count": 0,
+    "inventory_coverage_rate": 1.0,
+    "central_procurement_success": {
+        "rate": 0.8821428571428571,
+        "success_sku_count": 494,
+        "total_sku_count": 560
+    },
+    "local_procurement_success": {
+        "rate": 0.8382978723404255,
+        "success_sku_count": 985,
+        "total_sku_count": 1175
+    },
+    "by_procurement_type": {
+        "\u95c6\u55db\u5670": {
+            "sku_count": 560,
+            "weighted_stock_rate": 0.9574785444749936,
+            "low_stock_rate_total_sku_count": 38,
+            "success_sku_count": 494,
+            "total_sku_count": 560,
+            "rate": 0.8821428571428571
+        },
+        "\u9366\u4f34\u5670": {
+            "sku_count": 1175,
+            "weighted_stock_rate": 0.9558297281418576,
+            "low_stock_rate_total_sku_count": 33,
+            "success_sku_count": 985,
+            "total_sku_count": 1175,
+            "rate": 0.8382978723404255
+        }
+    }
+}

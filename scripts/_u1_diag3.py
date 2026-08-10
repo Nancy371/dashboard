@@ -1,0 +1,25 @@
+import sys, os, traceback
+try:
+    out = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '_u1_diag3_out.txt'), 'w', encoding='utf-8')
+    out.write("CWD: " + os.getcwd() + "\n")
+    out.write("Python: " + sys.executable + "\n")
+    out.write("File: " + __file__ + "\n")
+    out.flush()
+    from backend.app.services.data_service import dashboard_data
+    out.write("data_service imported OK\n")
+    out.flush()
+    status = dashboard_data.formal_update_status()
+    out.write("formal_update_status() OK\n")
+    out.write("Keys: " + str(list(status.keys())) + "\n")
+    m = status.get('formal_metrics', {})
+    out.write("sku_count: " + str(m.get('sku_count')) + "\n")
+    out.write("sku_region_count: " + str(m.get('sku_region_count')) + "\n")
+    out.write("gmv: " + str(m.get('gmv')) + "\n")
+    out.write("gross_margin_rate: " + str(m.get('gross_margin_rate')) + "\n")
+    out.write("stage: " + str(status.get('update_center_stage')) + "\n")
+    out.flush()
+except Exception as e:
+    out.write("ERROR: " + str(e) + "\n")
+    traceback.print_exc(file=out)
+out.write("\nDONE\n")
+out.close()

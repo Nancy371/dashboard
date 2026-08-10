@@ -1,0 +1,103 @@
+{
+  "candidate_id": "candidate_20260623_122615",
+  "total": 19,
+  "passed": 19,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "SKU汇总恢复为1388",
+      "passed": true,
+      "detail": "1388"
+    },
+    {
+      "name": "无有效经营区域SKU保留在汇总",
+      "passed": true,
+      "detail": "47"
+    },
+    {
+      "name": "无有效经营区域SKU不生成区域明细",
+      "passed": true,
+      "detail": "no overlap"
+    },
+    {
+      "name": "有效区域明细行数保持4031",
+      "passed": true,
+      "detail": "4031"
+    },
+    {
+      "name": "2396条移除明细完整",
+      "passed": true,
+      "detail": "2396"
+    },
+    {
+      "name": "未误删启用门店数大于0的区域",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "移除分类汇总等于2396",
+      "passed": true,
+      "detail": "{'启用门店数等于0': 970, '库存数据未匹配': 939, '广州、深圳销量和GMV均为0': 487}"
+    },
+    {
+      "name": "21个有库存无销售变化SKU已识别",
+      "passed": true,
+      "detail": "21"
+    },
+    {
+      "name": "233个广深待补充变化SKU已识别",
+      "passed": true,
+      "detail": "233"
+    },
+    {
+      "name": "广深有效去重SKU数为350",
+      "passed": true,
+      "detail": "350"
+    },
+    {
+      "name": "累计GMV等于候选GMV",
+      "passed": true,
+      "detail": "13936555.16"
+    },
+    {
+      "name": "累计毛利额等于候选毛利额",
+      "passed": true,
+      "detail": "2491839.43"
+    },
+    {
+      "name": "累计毛利率为累计毛利额除以累计GMV",
+      "passed": true,
+      "detail": "0.1787988065481169"
+    },
+    {
+      "name": "人工审核包已生成",
+      "passed": true,
+      "detail": "1391273"
+    },
+    {
+      "name": "候选版本未保留的47个SKU核验.xlsx已生成",
+      "passed": true,
+      "detail": "23445"
+    },
+    {
+      "name": "集采无效经营区域2396条审计明细.xlsx已生成",
+      "passed": true,
+      "detail": "1217677"
+    },
+    {
+      "name": "正式指标保持不变",
+      "passed": true,
+      "detail": "[1388, 1074, 171, 57, 228, 328, 583]"
+    },
+    {
+      "name": "旧候选已标记为范围审计替代",
+      "passed": true,
+      "detail": "candidate_20260623_113947"
+    },
+    {
+      "name": "新候选仍未发布",
+      "passed": true,
+      "detail": "candidate_20260623_122615"
+    }
+  ]
+}

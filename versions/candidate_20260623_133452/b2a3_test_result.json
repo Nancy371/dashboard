@@ -1,0 +1,113 @@
+{
+  "candidate_id": "candidate_20260623_133452",
+  "total": 21,
+  "passed": 21,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "全国展开为11个区域",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全国(除长丰)展开为10个区域",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全国(剔长丰)展开为10个区域",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全国(剔杭州、武汉)展开为9个区域",
+      "passed": true,
+      "detail": "成都、重庆、广州、深圳、北京、上海、天津、南京、长丰"
+    },
+    {
+      "name": "武汉映射为湖北",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "广深展开为广州深圳",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "具体城市只生成具体城市",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "多城市正确拆分并去重",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "空白范围不默认全国",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "无法解析范围标记待确认",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "启用门店数为0的范围内区域仍保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "库存未匹配的范围内区域仍保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "广深无销售时仍保留广深区域",
+      "passed": true,
+      "detail": "369"
+    },
+    {
+      "name": "不在原始铺货范围内的区域不生成",
+      "passed": true,
+      "detail": "1057"
+    },
+    {
+      "name": "47个集采SKU按新规则恢复到SKU汇总",
+      "passed": true,
+      "detail": "47"
+    },
+    {
+      "name": "SKU汇总数保持1388",
+      "passed": true,
+      "detail": "1388"
+    },
+    {
+      "name": "现货率分母不包含启用门店数为0区域",
+      "passed": true,
+      "detail": "760"
+    },
+    {
+      "name": "数据缺失不判定为现货率为0",
+      "passed": true,
+      "detail": "440"
+    },
+    {
+      "name": "正式看板未被覆盖",
+      "passed": true,
+      "detail": "[1388, 1074, 171, 57, 228, 328, 583]"
+    },
+    {
+      "name": "GMV和毛利口径保持不变",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "页面和导出不出现动销率字段",
+      "passed": true,
+      "detail": "sku_code_norm region_standard procurement_type raw_scope_x scope_level scope_parse_status enable_date inventory_status 近90天销量 O2O_启用门店数（不含药机和仓前店） O2O_缺货门店数（不含药机和仓前店） current_stock_store_count stock_rate 门店现货库存 门店可用库存 inventory_match_status 2026-01_总销量_剔除一盘货 2026-01_sales_match_status 2026-02_总销量_剔除一盘货 2026-02_sales_match_status 2026-03_总销量_剔除一盘货 2026-03_sales_match_status 2026-04_总销量_剔除一盘货 2026-04_sales_match_status 2026-05_总销量_剔除一盘货 2026-05_sales_match_status 2026-06_总销量_剔除一盘货 2026-06_sales_match_status 累计_总销量_含一盘货 累计_总销量_剔除一盘货 累计_总销售额 累计_总毛利额 累计_O2O销量 累计_O2O销售额 累计_O2O毛利额 累计_线下销量 累计_线下销售额 累计_线下毛利额 duplicate_fix_note inventory_data_status sales_data_status inventory_issue_tag problem_tags problem_category problem_level procurement_type_transform_rule enabled_store_count out_of_stock_store_count in_stock_store_count physical_stock_qty available_stock_qty audit_store_in_stock_rate stock_rate_calculation_status stock_rate_valid_for_formal_metric store_in_stock_rate stock_rate_numerator stock_rate_denominator 2026-01_sales_status 2026-02_sales_status 2026-03_sales_status 2026-04_sales_status 2026-05_sales_status 2026-06_sales_status jan_qty feb_qty mar_qty apr_qty may_qty jun_until_17_qty jan_to_may_qty jan_to_jun17_qty recent_full_month recent_full_month_qty previous_full_month_qty may_daily_qty jun_until_17_daily_qty business_issue_tags coverage_issue_tags data_quality_tags business_issue_level coverage_issue_level data_quality_level overall_issue_level stock_rate_bucket gmv_scope_note sku_code product_name specification manufacturer brand purchaser procurement_type_raw procurement_type_standard approval_date approval_month formal_analysis_eligible raw_scope_y scope_type normalized_scope target_region_count scope_parse_status_new need_manual_confirmation in_declared_scope sales_qty_excluding_yipan sales_qty_including_yipan gmv gross_profit_amount gross_margin_numerator gross_margin_denominator gross_margin_rate region_business_status"
+    }
+  ]
+}

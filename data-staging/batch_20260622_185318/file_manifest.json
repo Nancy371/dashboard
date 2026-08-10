@@ -1,0 +1,82 @@
+[
+  {
+    "slot": "inventory",
+    "slot_label": "实时库存数据",
+    "original_filename": "全品库存分析数据.xlsx",
+    "stored_filename": "inventory__全品库存分析数据.xlsx",
+    "size": 8430981,
+    "modified_time": "2026-06-22T18:53:18",
+    "sha256": "27b6421cb0b3b3601a106cac6725d79dd55f7b138511030273678c478c00bb9c",
+    "extension": ".xlsx"
+  },
+  {
+    "slot": "new_product",
+    "slot_label": "新品基础数据",
+    "original_filename": "新品基础数据.xlsx",
+    "stored_filename": "new_product__新品基础数据.xlsx",
+    "size": 77562596,
+    "modified_time": "2026-06-22T18:53:18",
+    "sha256": "a8c2aa5842c3fd015e3c279d993822648b88eb5b8f017b2f34311589f3f4211e",
+    "extension": ".xlsx"
+  },
+  {
+    "slot": "sales_01",
+    "slot_label": "1月销售数据",
+    "original_filename": "1月全品销售数据.xlsx",
+    "stored_filename": "sales_01__1月全品销售数据.xlsx",
+    "size": 10119758,
+    "modified_time": "2026-06-22T18:53:18",
+    "sha256": "2087782a784f4e7a41a84e8e19e0e3102b6743f2db774d940bb6823bf140aa0f",
+    "extension": ".xlsx"
+  },
+  {
+    "slot": "sales_02",
+    "slot_label": "2月销售数据",
+    "original_filename": "2月全品销售数据.xlsx",
+    "stored_filename": "sales_02__2月全品销售数据.xlsx",
+    "size": 9756894,
+    "modified_time": "2026-06-22T18:53:18",
+    "sha256": "d273b22ca9e9ff954cc93db4a8319a6913752f835515a5bdf8bd50d6eb6e36e3",
+    "extension": ".xlsx"
+  },
+  {
+    "slot": "sales_03",
+    "slot_label": "3月销售数据",
+    "original_filename": "3月全品销售数据.xlsx",
+    "stored_filename": "sales_03__3月全品销售数据.xlsx",
+    "size": 10104715,
+    "modified_time": "2026-06-22T18:53:18",
+    "sha256": "6a6017e4e53758037d497cad5663752fd1f677d1ed9fea4cdd4c40f889eee507",
+    "extension": ".xlsx"
+  },
+  {
+    "slot": "sales_04",
+    "slot_label": "4月销售数据",
+    "original_filename": "4月全品销售数据.xlsx",
+    "stored_filename": "sales_04__4月全品销售数据.xlsx",
+    "size": 10179804,
+    "modified_time": "2026-06-22T18:53:18",
+    "sha256": "259b27cdfd900711711a23b4b34c0ccd92d205b483d81b397af97c7cd9f8c57f",
+    "extension": ".xlsx"
+  },
+  {
+    "slot": "sales_05",
+    "slot_label": "5月销售数据",
+    "original_filename": "5月全品销售数据.xlsx",
+    "stored_filename": "sales_05__5月全品销售数据.xlsx",
+    "size": 10219390,
+    "modified_time": "2026-06-22T18:53:18",
+    "sha256": "d3ec28e760fdff96c185e6114ba710d906d46d0f149b480465babeb714011e53",
+    "extension": ".xlsx"
+  },
+  {
+    "slot": "sales_latest",
+    "slot_label": "最新非完整月销售数据",
+    "original_filename": "6月截至617销售数据.xlsx",
+    "stored_filename": "sales_latest__6月截至617销售数据.xlsx",
+    "size": 9902857,
+    "modified_time": "2026-06-22T18:53:18",
+    "sha256": "a092db631b86dddb2c99a83b1c7b2d2e1efbc522bb7cba30d13f4299a0033196",
+    "extension": ".xlsx"
+  }
+]

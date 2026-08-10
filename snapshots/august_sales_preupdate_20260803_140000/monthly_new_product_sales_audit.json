@@ -1,0 +1,612 @@
+{
+  "salesCutoffDate": "2026-07-23",
+  "source": {
+    "recognized_file_count": 7,
+    "files": [
+      {
+        "month": "2026-01",
+        "file_name": "1月全品销售数据.csv",
+        "row_count": 70645,
+        "field_mapping": {
+          "region_raw": "城市名称",
+          "channel_raw": "销售渠道类型名称",
+          "sku_code": "商品编码",
+          "sales_qty": "销售数量",
+          "gmv": "商品销售额",
+          "gross_profit": "毛利额"
+        },
+        "status": "recognized",
+        "unknown_city_count": 0,
+        "unknown_channel_count": 0,
+        "sales_end_date": "",
+        "warnings": []
+      },
+      {
+        "month": "2026-02",
+        "file_name": "2月全品销售数据.csv",
+        "row_count": 71612,
+        "field_mapping": {
+          "region_raw": "城市名称",
+          "channel_raw": "销售渠道类型名称",
+          "sku_code": "商品编码",
+          "sales_qty": "销售数量",
+          "gmv": "商品销售额",
+          "gross_profit": "毛利额"
+        },
+        "status": "recognized",
+        "unknown_city_count": 0,
+        "unknown_channel_count": 0,
+        "sales_end_date": "",
+        "warnings": []
+      },
+      {
+        "month": "2026-03",
+        "file_name": "3月全品销售数据.csv",
+        "row_count": 75489,
+        "field_mapping": {
+          "region_raw": "城市名称",
+          "channel_raw": "销售渠道类型名称",
+          "sku_code": "商品编码",
+          "sales_qty": "销售数量",
+          "gmv": "商品销售额",
+          "gross_profit": "毛利额"
+        },
+        "status": "recognized",
+        "unknown_city_count": 0,
+        "unknown_channel_count": 0,
+        "sales_end_date": "",
+        "warnings": []
+      },
+      {
+        "month": "2026-04",
+        "file_name": "4月全品销售数据.csv",
+        "row_count": 76859,
+        "field_mapping": {
+          "region_raw": "城市名称",
+          "channel_raw": "销售渠道类型名称",
+          "sku_code": "商品编码",
+          "sales_qty": "销售数量",
+          "gmv": "商品销售额",
+          "gross_profit": "毛利额"
+        },
+        "status": "recognized",
+        "unknown_city_count": 0,
+        "unknown_channel_count": 0,
+        "sales_end_date": "",
+        "warnings": []
+      },
+      {
+        "month": "2026-05",
+        "file_name": "5月全品销售数据.csv",
+        "row_count": 77712,
+        "field_mapping": {
+          "region_raw": "城市名称",
+          "channel_raw": "销售渠道类型名称",
+          "sku_code": "商品编码",
+          "sales_qty": "销售数量",
+          "gmv": "商品销售额",
+          "gross_profit": "毛利额"
+        },
+        "status": "recognized",
+        "unknown_city_count": 0,
+        "unknown_channel_count": 0,
+        "sales_end_date": "",
+        "warnings": []
+      },
+      {
+        "month": "2026-06",
+        "file_name": "6月全品销售数据.csv",
+        "row_count": 78079,
+        "field_mapping": {
+          "region_raw": "城市名称",
+          "channel_raw": "销售渠道类型名称",
+          "sku_code": "商品编码",
+          "sales_qty": "销售数量",
+          "gmv": "商品销售额",
+          "gross_profit": "毛利额"
+        },
+        "status": "recognized",
+        "unknown_city_count": 0,
+        "unknown_channel_count": 0,
+        "sales_end_date": "",
+        "warnings": []
+      },
+      {
+        "month": "2026-07",
+        "file_name": "7月至昨全品销售数据.csv",
+        "row_count": 75822,
+        "field_mapping": {
+          "region_raw": "城市名称",
+          "channel_raw": "销售渠道类型名称",
+          "sku_code": "商品编码",
+          "sales_qty": "销售数量",
+          "gmv": "商品销售额",
+          "gross_profit": "商品毛利额"
+        },
+        "status": "recognized",
+        "unknown_city_count": 0,
+        "unknown_channel_count": 0,
+        "sales_end_date": "7月至昨日",
+        "warnings": []
+      }
+    ],
+    "ignored": [
+      {
+        "file_name": "H1全品销售数据.xlsx",
+        "status": "ignored",
+        "reason": "不是1-7月指定的全品销售文件"
+      }
+    ]
+  },
+  "months": [
+    {
+      "month": "2026-01",
+      "matched_city_sku_count": 254,
+      "matched_row_count": 439,
+      "unmatched_sku_count": 8940,
+      "unmatched_sku_examples": [
+        "100000023500",
+        "100000023604",
+        "100000057280",
+        "100000058330",
+        "100000058818",
+        "100000060060",
+        "100000060921",
+        "100000061225",
+        "100000100491",
+        "100000100531",
+        "100000100537",
+        "100000100545",
+        "100000100751",
+        "100000112520",
+        "100000112538",
+        "100000117207",
+        "100000124446",
+        "100000124462",
+        "100000129190",
+        "100000164892"
+      ]
+    },
+    {
+      "month": "2026-02",
+      "matched_city_sku_count": 373,
+      "matched_row_count": 607,
+      "unmatched_sku_count": 8616,
+      "unmatched_sku_examples": [
+        "100000023500",
+        "100000023604",
+        "100000057280",
+        "100000058330",
+        "100000058818",
+        "100000060060",
+        "100000060921",
+        "100000061225",
+        "100000100491",
+        "100000100531",
+        "100000100545",
+        "100000100725",
+        "100000100751",
+        "100000124446",
+        "100000124462",
+        "100000129190",
+        "100000164892",
+        "100000165189",
+        "100000165428",
+        "100000165513"
+      ]
+    },
+    {
+      "month": "2026-03",
+      "matched_city_sku_count": 599,
+      "matched_row_count": 957,
+      "unmatched_sku_count": 8573,
+      "unmatched_sku_examples": [
+        "100000023500",
+        "100000023604",
+        "100000057280",
+        "100000058330",
+        "100000058818",
+        "100000060060",
+        "100000060921",
+        "100000061225",
+        "100000100491",
+        "100000100531",
+        "100000100545",
+        "100000112520",
+        "100000124446",
+        "100000124462",
+        "100000129190",
+        "100000164892",
+        "100000165189",
+        "100000165428",
+        "100000165513",
+        "100000165603"
+      ]
+    },
+    {
+      "month": "2026-04",
+      "matched_city_sku_count": 1037,
+      "matched_row_count": 1671,
+      "unmatched_sku_count": 8520,
+      "unmatched_sku_examples": [
+        "100000023500",
+        "100000023604",
+        "100000057280",
+        "100000058330",
+        "100000058818",
+        "100000060060",
+        "100000060921",
+        "100000061225",
+        "100000100491",
+        "100000100531",
+        "100000100545",
+        "100000117207",
+        "100000124446",
+        "100000124462",
+        "100000129190",
+        "100000164892",
+        "100000165189",
+        "100000165513",
+        "100000165603",
+        "100000166157"
+      ]
+    },
+    {
+      "month": "2026-05",
+      "matched_city_sku_count": 1783,
+      "matched_row_count": 2928,
+      "unmatched_sku_count": 8252,
+      "unmatched_sku_examples": [
+        "100000023500",
+        "100000023604",
+        "100000057280",
+        "100000058330",
+        "100000058818",
+        "100000060060",
+        "100000060921",
+        "100000061225",
+        "100000100491",
+        "100000100531",
+        "100000100545",
+        "100000112520",
+        "100000124446",
+        "100000124462",
+        "100000129190",
+        "100000164892",
+        "100000165189",
+        "100000165513",
+        "100000165603",
+        "100000166157"
+      ]
+    },
+    {
+      "month": "2026-06",
+      "matched_city_sku_count": 2416,
+      "matched_row_count": 4028,
+      "unmatched_sku_count": 8035,
+      "unmatched_sku_examples": [
+        "100000023500",
+        "100000023604",
+        "100000057280",
+        "100000058330",
+        "100000058818",
+        "100000060060",
+        "100000060921",
+        "100000061225",
+        "100000100491",
+        "100000100531",
+        "100000100545",
+        "100000112520",
+        "100000124446",
+        "100000124462",
+        "100000129190",
+        "100000164892",
+        "100000165189",
+        "100000165513",
+        "100000165603",
+        "100000166157"
+      ]
+    },
+    {
+      "month": "2026-07",
+      "matched_city_sku_count": 2849,
+      "matched_row_count": 4721,
+      "unmatched_sku_count": 7673,
+      "unmatched_sku_examples": [
+        "100000023500",
+        "100000023604",
+        "100000057280",
+        "100000058330",
+        "100000058808",
+        "100000058818",
+        "100000060060",
+        "100000060921",
+        "100000061225",
+        "100000100491",
+        "100000100531",
+        "100000100545",
+        "100000124446",
+        "100000124462",
+        "100000127082",
+        "100000129190",
+        "100000164892",
+        "100000165189",
+        "100000165513",
+        "100000165603"
+      ]
+    }
+  ],
+  "channels": {
+    "all": [
+      {
+        "month": "2026-01",
+        "salesAmount": 426821.95,
+        "grossProfitAmount": 131350.96999999997,
+        "grossProfitRate": 0.3077418347392864
+      },
+      {
+        "month": "2026-02",
+        "salesAmount": 375787.69,
+        "grossProfitAmount": 77455.09,
+        "grossProfitRate": 0.2061139629134738
+      },
+      {
+        "month": "2026-03",
+        "salesAmount": 1132678.5899999999,
+        "grossProfitAmount": -30982.52000000002,
+        "grossProfitRate": -0.02735332006231355
+      },
+      {
+        "month": "2026-04",
+        "salesAmount": 1934496.46,
+        "grossProfitAmount": 241077.45,
+        "grossProfitRate": 0.12462025906214376
+      },
+      {
+        "month": "2026-05",
+        "salesAmount": 3143053.7199999997,
+        "grossProfitAmount": 588922.29,
+        "grossProfitRate": 0.18737264535204956
+      },
+      {
+        "month": "2026-06",
+        "salesAmount": 4418304.96,
+        "grossProfitAmount": 628737.55,
+        "grossProfitRate": 0.14230288667081958
+      },
+      {
+        "month": "2026-07",
+        "salesAmount": 4066157.8899999997,
+        "grossProfitAmount": 840794.22,
+        "grossProfitRate": 0.2067785469097955
+      }
+    ],
+    "o2o": [
+      {
+        "month": "2026-01",
+        "salesAmount": 276265.75,
+        "grossProfitAmount": 74557.04999999999,
+        "grossProfitRate": 0.2698743872521295
+      },
+      {
+        "month": "2026-02",
+        "salesAmount": 252385.45,
+        "grossProfitAmount": 39096.7,
+        "grossProfitRate": 0.15490869224038073
+      },
+      {
+        "month": "2026-03",
+        "salesAmount": 851175.71,
+        "grossProfitAmount": -114852.06000000001,
+        "grossProfitRate": -0.13493343225219623
+      },
+      {
+        "month": "2026-04",
+        "salesAmount": 1391997.13,
+        "grossProfitAmount": 82447.04999999999,
+        "grossProfitRate": 0.059229324704139295
+      },
+      {
+        "month": "2026-05",
+        "salesAmount": 2151727.21,
+        "grossProfitAmount": 294080.06000000006,
+        "grossProfitRate": 0.13667162762699833
+      },
+      {
+        "month": "2026-06",
+        "salesAmount": 3212080.5300000003,
+        "grossProfitAmount": 220793.64,
+        "grossProfitRate": 0.06873851322774899
+      },
+      {
+        "month": "2026-07",
+        "salesAmount": 2790451.0599999996,
+        "grossProfitAmount": 425096.33999999997,
+        "grossProfitRate": 0.1523396507803294
+      }
+    ],
+    "offline": [
+      {
+        "month": "2026-01",
+        "salesAmount": 150556.2,
+        "grossProfitAmount": 56793.92,
+        "grossProfitRate": 0.3772273742296896
+      },
+      {
+        "month": "2026-02",
+        "salesAmount": 123402.24,
+        "grossProfitAmount": 38358.39,
+        "grossProfitRate": 0.3108403056540951
+      },
+      {
+        "month": "2026-03",
+        "salesAmount": 281502.88,
+        "grossProfitAmount": 83869.54,
+        "grossProfitRate": 0.297934926989024
+      },
+      {
+        "month": "2026-04",
+        "salesAmount": 542499.3300000001,
+        "grossProfitAmount": 158630.40000000002,
+        "grossProfitRate": 0.29240662841002957
+      },
+      {
+        "month": "2026-05",
+        "salesAmount": 991326.51,
+        "grossProfitAmount": 294842.23,
+        "grossProfitRate": 0.2974219160143311
+      },
+      {
+        "month": "2026-06",
+        "salesAmount": 1206224.43,
+        "grossProfitAmount": 407943.91000000003,
+        "grossProfitRate": 0.33819901160516214
+      },
+      {
+        "month": "2026-07",
+        "salesAmount": 1275706.83,
+        "grossProfitAmount": 415697.88,
+        "grossProfitRate": 0.3258569055399664
+      }
+    ]
+  },
+  "july_city_mapping_check": {
+    "wuhan_to_hubei_matched_rows": 257,
+    "hefei_to_changfeng_matched_rows": 134
+  },
+  "all_sales_by_region_channel": [
+    {
+      "region_standard": "上海",
+      "channel_standard": "o2o",
+      "gmv": 109941291.88,
+      "gross_profit": 15661710.05
+    },
+    {
+      "region_standard": "上海",
+      "channel_standard": "offline",
+      "gmv": 17002861.72,
+      "gross_profit": 4483977.47
+    },
+    {
+      "region_standard": "北京",
+      "channel_standard": "o2o",
+      "gmv": 144566654.12,
+      "gross_profit": 21611875.64
+    },
+    {
+      "region_standard": "北京",
+      "channel_standard": "offline",
+      "gmv": 23017886.51,
+      "gross_profit": 5842138.44
+    },
+    {
+      "region_standard": "南京",
+      "channel_standard": "o2o",
+      "gmv": 23200867.45,
+      "gross_profit": 3511314.92
+    },
+    {
+      "region_standard": "南京",
+      "channel_standard": "offline",
+      "gmv": 7064921.34,
+      "gross_profit": 1737441.61
+    },
+    {
+      "region_standard": "天津",
+      "channel_standard": "o2o",
+      "gmv": 65440079.7,
+      "gross_profit": 11265983.56
+    },
+    {
+      "region_standard": "天津",
+      "channel_standard": "offline",
+      "gmv": 17472070.71,
+      "gross_profit": 4332502.16
+    },
+    {
+      "region_standard": "广州",
+      "channel_standard": "o2o",
+      "gmv": 70684347.31,
+      "gross_profit": 9883272.91
+    },
+    {
+      "region_standard": "广州",
+      "channel_standard": "offline",
+      "gmv": 22373553.32,
+      "gross_profit": 3625678.23
+    },
+    {
+      "region_standard": "成都",
+      "channel_standard": "o2o",
+      "gmv": 32659248.74,
+      "gross_profit": 4193018.74
+    },
+    {
+      "region_standard": "成都",
+      "channel_standard": "offline",
+      "gmv": 7143764.97,
+      "gross_profit": 1138600.12
+    },
+    {
+      "region_standard": "杭州",
+      "channel_standard": "o2o",
+      "gmv": 45989582.72,
+      "gross_profit": 6883945.28
+    },
+    {
+      "region_standard": "杭州",
+      "channel_standard": "offline",
+      "gmv": 7501104.73,
+      "gross_profit": 1953195.42
+    },
+    {
+      "region_standard": "深圳",
+      "channel_standard": "o2o",
+      "gmv": 73797571.5,
+      "gross_profit": 12445167.59
+    },
+    {
+      "region_standard": "深圳",
+      "channel_standard": "offline",
+      "gmv": 21749696.87,
+      "gross_profit": 6055256.74
+    },
+    {
+      "region_standard": "湖北",
+      "channel_standard": "o2o",
+      "gmv": 9955806.76,
+      "gross_profit": 1476607.86
+    },
+    {
+      "region_standard": "湖北",
+      "channel_standard": "offline",
+      "gmv": 5488816.06,
+      "gross_profit": 1123600.72
+    },
+    {
+      "region_standard": "重庆",
+      "channel_standard": "o2o",
+      "gmv": 11109095.26,
+      "gross_profit": 1896963.77
+    },
+    {
+      "region_standard": "重庆",
+      "channel_standard": "offline",
+      "gmv": 2457631.64,
+      "gross_profit": 670138.05
+    },
+    {
+      "region_standard": "长丰",
+      "channel_standard": "o2o",
+      "gmv": 2132745.31,
+      "gross_profit": 439866.2
+    },
+    {
+      "region_standard": "长丰",
+      "channel_standard": "offline",
+      "gmv": 3553275.32,
+      "gross_profit": 964734.33
+    }
+  ],
+  "dedupe_grain": "month×region_standard×sku_code×channel_standard"
+}

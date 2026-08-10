@@ -1,0 +1,13 @@
+{
+  "sku_count": 1388,
+  "central_procurement_sku_count": 448,
+  "local_procurement_sku_count": 940,
+  "nonstandard_to_local_sku_count": 40,
+  "positive_low_stock_rate_sku_count": 57,
+  "zero_stock_rate_sku_count": 171,
+  "low_stock_rate_total_sku_count": 228,
+  "valid_stock_rate_sku_count": 1074,
+  "has_stock_no_recent_sales_sku_count": 328,
+  "gz_sz_inventory_pending_sku_count": 583,
+  "problem_rows": 4213
+}

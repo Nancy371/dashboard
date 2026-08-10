@@ -1,0 +1,41 @@
+{
+  "formal_analysis_regions": ["\u676d\u5dde", "\u6210\u90fd", "\u6e56\u5317", "\u91cd\u5e86", "\u5e7f\u5dde", "\u6df1\u5733", "\u5317\u4eac", "\u4e0a\u6d77", "\u5929\u6d25", "\u5357\u4eac", "\u957f\u4e30"],
+  "excluded_regions": ["\u6e56\u5357"],
+  "inventory_unavailable_regions": ["\u5e7f\u5dde", "\u6df1\u5733"],
+  "inventory_covered_regions": ["\u676d\u5dde", "\u6210\u90fd", "\u6e56\u5317", "\u91cd\u5e86", "\u5317\u4eac", "\u4e0a\u6d77", "\u5929\u6d25", "\u5357\u4eac", "\u957f\u4e30"],
+  "procurement_type_rules": {
+    "\u96c6\u91c7": "\u96c6\u91c7",
+    "\u5730\u91c7": "\u5730\u91c7",
+    "*": "\u5730\u91c7"
+  },
+  "low_stock_rate_rule": {
+    "threshold": 0.5,
+    "operator": "<"
+  },
+  "default_sales_metric": "\u603b\u9500\u91cf_\u5254\u9664\u4e00\u76d8\u8d27",
+  "recent_full_month": "2026-05",
+  "recent_full_month_previous": "2026-04",
+  "partial_month": {
+    "sales_month": "2026-06",
+    "period_start_date": "2026-06-01",
+    "period_end_date": "2026-06-17",
+    "days": 17,
+    "is_full_month": false
+  },
+  "disabled_rules": {
+    "store_sell_through_rate_analysis": false,
+    "sku_sell_through_rate_analysis": false,
+    "region_sell_through_rate_analysis": false,
+    "low_sales_analysis": false,
+    "low_inventory_quantity_analysis": false,
+    "high_inventory_low_sales_analysis": false,
+    "inventory_turnover_analysis": false,
+    "safety_stock_warning": false
+  },
+  "business_issue_level_rank": {
+    "\u6b63\u5e38": 0,
+    "\u5173\u6ce8": 1,
+    "\u4e2d\u7b49": 2,
+    "\u4e25\u91cd": 3
+  }
+}

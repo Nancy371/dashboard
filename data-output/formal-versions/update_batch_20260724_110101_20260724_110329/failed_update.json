@@ -1,0 +1,6 @@
+{
+  "failed_at": "2026-07-24T11:03:33",
+  "batch_id": "batch_20260724_110101",
+  "error": "API验证失败: API验证异常(非致命): blocking: 7月至昨全品销售数据.csv 缺少关键字段 gross_profit",
+  "pointer_unchanged": true
+}

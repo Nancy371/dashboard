@@ -1,0 +1,50 @@
+=== Part 1: 后端数据服务直接验证 ===
+--- 基线指标 ---
+  [PASS] SKU数: 实际=1735, 期望=1735
+  [PASS] 有效计算现货率SKU: 实际=1330, 期望=1330
+  [PASS] 现货率为0: 实际=0, 期望=0
+  [PASS] 现货率低于50%总数: 实际=71, 期望=71
+--- 新增指标 ---
+  [PASS] 有效计算动销率SKU: 实际=1401, 期望=1401
+  [PASS] 动销率低于50%总数: 实际=747, 期望=747
+  [PASS] 提报成功数: 实际=1479, 期望=1479
+  [PASS] 提报总数: 实际=1735, 期望=1735
+  [PASS] 提报成功率: 实际=85.24, 期望=85.24
+  [PASS] 集采成功数: 实际=494, 期望=494
+  [PASS] 集采总数: 实际=560, 期望=560
+  [PASS] 集采成功率: 实际=88.21, 期望=88.21
+  [PASS] 地采成功数: 实际=985, 期望=985
+  [PASS] 地采总数: 实际=1175, 期望=1175
+  [PASS] 地采成功率: 实际=83.83, 期望=83.83
+--- 区域指标 ---
+  深圳: 现货率=0.8049, 动销率=0.4702
+  杭州: 现货率=0.7450, 动销率=0.5896
+  成都: 现货率=0.7581, 动销率=0.4664
+--- 过会月份 ---
+  [PASS] 过会月份数: 实际=9, 期望=9
+  [PASS] 最早月份: 实际=2025-10, 期望=2025-10
+  [PASS] 最晚月份: 实际=2026-06, 期望=2026-06
+--- SKU明细字段 ---
+  [PASS] approval_month字段存在: 实际=True, 期望=True
+  [PASS] submission_success_status字段存在: 实际=True, 期望=True
+  [PASS] submission_success_status值域: 实际=True, 期望=True
+
+=== Part 2: HTTP API端点验证 ===
+--- /api/summary ---
+  [PASS] API-SKU数: 实际=1735, 期望=1735
+  [PASS] API-动销率SKU: 实际=1401, 期望=1401
+  [PASS] API-成功率: 实际=85.24, 期望=85.24
+--- /api/regions ---
+  [PASS] 区域动销率字段存在: 实际=True, 期望=True
+--- /api/approval-months ---
+  [PASS] API-过会月份数: 实际=9, 期望=9
+--- /api/products ---
+  [PASS] API-approval_month存在: 实际=True, 期望=True
+  [PASS] API-submission_success_status存在: 实际=True, 期望=True
+--- 静态文件 ---
+  [PASS] HTTP /: 实际=200, 期望=200
+  [PASS] HTTP /src/static-dashboard.js: 实际=200, 期望=200
+  [PASS] HTTP /src/styles.css: 实际=200, 期望=200
+
+=== 总结果: 31 PASS, 0 FAIL ===
+ALL PASS

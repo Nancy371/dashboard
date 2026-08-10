@@ -1,0 +1,31 @@
+{
+  "candidate_id": "candidate_20260623_113812",
+  "candidate_dir": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\versions\\candidate_20260623_113812",
+  "metrics": {
+    "candidate_sku_count": 1341,
+    "candidate_region_detail_rows": 4031,
+    "valid_stock_rate_sku_count": 1074,
+    "zero_stock_rate_sku_count": 171,
+    "positive_low_stock_rate_sku_count": 57,
+    "low_stock_rate_total_sku_count": 228,
+    "has_stock_no_recent_sales_sku_count": 307,
+    "gz_sz_inventory_pending_sku_count": 350,
+    "gmv": 13931952.29,
+    "gross_profit_amount": 2490487.6599999997,
+    "gross_margin_rate": 0.17876085190067786
+  },
+  "old_central_rows": 5263,
+  "new_central_rows": 2867,
+  "removed_invalid_central_region_rows": 2396,
+  "formal_metrics_unchanged": true,
+  "formal_metrics_after": {
+    "sku_count": 1388,
+    "valid_stock_rate_sku_count": 1074,
+    "zero_stock_rate_sku_count": 171,
+    "positive_low_stock_rate_sku_count": 57,
+    "low_stock_rate_total_sku_count": 228,
+    "has_stock_no_recent_sales_sku_count": 328,
+    "gz_sz_inventory_pending_sku_count": 583
+  },
+  "report_path": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-output\\新增需求候选版本差异对比.xlsx"
+}

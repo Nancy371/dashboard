@@ -1,0 +1,14 @@
+{
+  "candidate_id": "candidate_20260623_154357",
+  "previous_candidate_id": "candidate_20260623_150948",
+  "procurement_type_counts": {
+    "地采": 940,
+    "集采": 448
+  },
+  "procurement_conflict_count": 39,
+  "raw_purchaser_unique_count": 53,
+  "split_purchaser_unique_count": 24,
+  "sales_fields_present": true,
+  "formal_metrics_unchanged": true,
+  "candidate_status": "unpublished"
+}

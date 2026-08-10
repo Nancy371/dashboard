@@ -1,0 +1,11 @@
+{
+  "batch_id": "rollback_update_20260707_181133",
+  "created_at": "2026-07-07T18:34:07",
+  "status": "rollback_pending",
+  "task_type": "rollback",
+  "snapshot_id": "update_20260707_181133",
+  "task_status": "success",
+  "task_step": "rollback_completed",
+  "task_updated_at": "2026-07-07T18:34:08",
+  "task_result_summary": "success=True snapshot=update_20260707_181133"
+}

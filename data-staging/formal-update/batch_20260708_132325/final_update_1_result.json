@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "errors": [
+    "[WinError 5] 拒绝访问。: 'D:\\\\sunwanxin.3\\\\Desktop\\\\新品复盘看板（joycode接管）2\\\\data-output\\\\formal-current' -> 'D:\\\\sunwanxin.3\\\\Desktop\\\\新品复盘看板（joycode接管）2\\\\data-output\\\\.old_formal_current_batch_20260708_132325'"
+  ],
+  "message": "正式数据更新失败: [WinError 5] 拒绝访问。: 'D:\\\\sunwanxin.3\\\\Desktop\\\\新品复盘看板（joycode接管）2\\\\data-output\\\\formal-current' -> 'D:\\\\sunwanxin.3\\\\Desktop\\\\新品复盘看板（joycode接管）2\\\\data-output\\\\.old_formal_current_batch_20260708_132325'，已恢复旧数据"
+}

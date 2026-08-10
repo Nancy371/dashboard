@@ -1,0 +1,39 @@
+{
+  "stage": "merge-products",
+  "finished_at": "2026-06-24T09:34:12",
+  "elapsed_seconds": 4.231926202774048,
+  "counts": {
+    "新品会": 1318,
+    "运动式补品": 339,
+    "新品会与运动式补品": 78
+  },
+  "final_unique_sku_count": 1735,
+  "duplicate_sku_count": 78,
+  "unmatched_campaign_count": 1,
+  "has_attribute_conflict_count": 75,
+  "procurement_type_counts": {
+    "地采": 1175,
+    "集采": 560
+  },
+  "validations": {
+    "merged_products_1735_unique_sku": true,
+    "sku_no_blank": true,
+    "sku_no_duplicate": true,
+    "new_meeting_type_count_1318": true,
+    "campaign_meeting_type_count_339": true,
+    "both_meeting_type_count_78": true,
+    "one_blank_campaign_only_unmatched": true,
+    "duplicate_78_use_new_attributes": true,
+    "standard_procurement_only_two": true,
+    "original_excel_hash_unchanged": true,
+    "formal_dashboard_unchanged": true,
+    "no_effective_candidate_created": true,
+    "candidate_index_unchanged": true
+  },
+  "failed_validations": [],
+  "outputs": {
+    "merged_products": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\merged_products.csv",
+    "unmatched_campaign_products": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\unmatched_campaign_products.csv",
+    "duplicate_78_audit": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\phase3b2a8_work\\duplicate_78_audit.csv"
+  }
+}

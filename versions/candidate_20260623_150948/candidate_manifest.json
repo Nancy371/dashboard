@@ -1,0 +1,9 @@
+{
+  "candidate_id": "candidate_20260623_150948",
+  "status": "superseded_for_candidate_page_data_correction",
+  "source_batch_id": "batch_20260622_194831",
+  "supersedes": "candidate_20260623_133452",
+  "business_scope_override_file": "D:\\sunwanxin.3\\Desktop\\新品复盘看板（codex)\\data-staging\\batch_20260622_194831\\business_scope_overrides.json",
+  "created_at": "2026-06-23T15:10:20",
+  "superseded_for": "B2A.6候选页面筛选项、采购字段与销量字段修正"
+}

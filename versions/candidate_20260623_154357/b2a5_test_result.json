@@ -1,0 +1,128 @@
+{
+  "candidate_id": "candidate_20260623_150948",
+  "total": 24,
+  "passed": 24,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "5个指定记录业务确认状态正确",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "原始铺货范围仍为空",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "业务确认铺货范围为全国",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "每个SKU展开11城",
+      "passed": true,
+      "detail": "{'100149247461': 11, '100189677911': 11, '100189815513': 11, '100248845946': 11, '100248847274': 11}"
+    },
+    {
+      "name": "5个SKU新增55条区域明细",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不生成湖南",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不重复生成SKU×区域",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "启用门店数为0区域仍保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "启用门店数为0时现货率为空",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "库存未匹配区域仍保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "广州深圳区域保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "广深不计算现货率",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "原始Excel哈希不变",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "暂存Excel哈希不变",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "正式看板未被覆盖",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "原铺货范围规则不受影响",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMV和毛利口径不变",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "页面和导出不出现动销率字段",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "新候选状态为unpublished",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "旧候选保留且正确标记",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "候选页面和API可访问",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "候选导出正常",
+      "passed": true,
+      "detail": "14069"
+    },
+    {
+      "name": "候选SKU总数保持1388",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "release_readiness为ready_for_b2b",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

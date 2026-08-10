@@ -1,0 +1,13 @@
+{
+  "candidate_sku_count": 1388,
+  "candidate_region_detail_rows": 5064,
+  "valid_stock_rate_sku_count": 1027,
+  "zero_stock_rate_sku_count": 168,
+  "positive_low_stock_rate_sku_count": 54,
+  "low_stock_rate_total_sku_count": 222,
+  "has_stock_no_recent_sales_sku_count": 299,
+  "gz_sz_inventory_pending_sku_count": 465,
+  "gmv": 12971162.31,
+  "gross_profit_amount": 2273202.2299999995,
+  "gross_margin_rate": 0.17525046527615298
+}

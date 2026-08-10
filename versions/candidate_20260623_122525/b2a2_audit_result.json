@@ -1,0 +1,97 @@
+{
+  "old_candidate_id": "candidate_20260623_113947",
+  "new_candidate_id": "candidate_20260623_122525",
+  "missing_sku_count": 47,
+  "no_effective_region_sku_count": 47,
+  "removed_region_count": 2396,
+  "removed_region_classification": {
+    "启用门店数等于0": 970,
+    "库存数据未匹配": 939,
+    "广州、深圳销量和GMV均为0": 487
+  },
+  "has_stock_no_sales_drop_count": 21,
+  "gzsz_pending_drop_count": 233,
+  "gz_effective_sku_count": 331,
+  "sz_effective_sku_count": 336,
+  "gzsz_effective_distinct_sku_count": 350,
+  "metrics": {
+    "candidate_sku_count": 1388,
+    "candidate_region_detail_rows": 4031,
+    "valid_stock_rate_sku_count": 1074,
+    "zero_stock_rate_sku_count": 171,
+    "positive_low_stock_rate_sku_count": 57,
+    "low_stock_rate_total_sku_count": 228,
+    "has_stock_no_recent_sales_sku_count": 307,
+    "gz_sz_inventory_pending_sku_count": 350,
+    "no_effective_region_sku_count": 47,
+    "gmv": 13931952.29,
+    "gross_profit_amount": 2490487.66,
+    "gross_margin_rate": 0.1787608519006779
+  },
+  "formal_metrics_unchanged": true,
+  "monthly_gmv": [
+    {
+      "sales_month": "2026-01",
+      "GMV": 749833.47,
+      "毛利额": 192521.78,
+      "销售数据行数": 1221,
+      "有效SKU数": 454,
+      "有效经营区域数": 11,
+      "加权毛利率": 0.25675271603973615
+    },
+    {
+      "sales_month": "2026-02",
+      "GMV": 985771.13,
+      "毛利额": 208392.26,
+      "销售数据行数": 1385,
+      "有效SKU数": 524,
+      "有效经营区域数": 11,
+      "加权毛利率": 0.21140024662722676
+    },
+    {
+      "sales_month": "2026-03",
+      "GMV": 2072127.93,
+      "毛利额": 193153.62,
+      "销售数据行数": 2086,
+      "有效SKU数": 764,
+      "有效经营区域数": 11,
+      "加权毛利率": 0.09321510376050961
+    },
+    {
+      "sales_month": "2026-04",
+      "GMV": 2941948.59,
+      "毛利额": 514026.45,
+      "销售数据行数": 2874,
+      "有效SKU数": 931,
+      "有效经营区域数": 11,
+      "加权毛利率": 0.17472312458050127
+    },
+    {
+      "sales_month": "2026-05",
+      "GMV": 4314633.1,
+      "毛利额": 839743.71,
+      "销售数据行数": 3229,
+      "有效SKU数": 1087,
+      "有效经营区域数": 11,
+      "加权毛利率": 0.19462691045502803
+    },
+    {
+      "sales_month": "2026-06",
+      "GMV": 2872240.94,
+      "毛利额": 544001.61,
+      "销售数据行数": 3862,
+      "有效SKU数": 1213,
+      "有效经营区域数": 11,
+      "加权毛利率": 0.18939971310345574
+    },
+    {
+      "sales_month": "累计",
+      "GMV": 13936555.159999998,
+      "毛利额": 2491839.43,
+      "销售数据行数": 14657,
+      "有效SKU数": 1241,
+      "有效经营区域数": 11,
+      "加权毛利率": 0.17879880654811692
+    }
+  ]
+}

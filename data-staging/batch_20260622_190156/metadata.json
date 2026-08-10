@@ -1,0 +1,9 @@
+{
+  "batch_id": "batch_20260622_190156",
+  "created_at": "2026-06-22T19:01:56",
+  "status": "deleted",
+  "mode": "validation_only",
+  "notes": "Staged files are not applied to formal dashboard data.",
+  "deleted_at": "2026-06-22T19:01:56",
+  "delete_note": "Physical deletion was blocked by the local OS/session; batch is hidden from active lists."
+}

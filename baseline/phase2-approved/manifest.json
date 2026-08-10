@@ -1,0 +1,74 @@
+﻿[
+    {
+        "source":  "docs-output\\phase2-validation-report.md",
+        "file":  "phase2-validation-report.md",
+        "sha256":  "AC0C6855D0C8F55870C4CD754DC21476554FF14CC3B03BBAD45594B64B722E93",
+        "bytes":  2369
+    },
+    {
+        "source":  "data-output\\新品现货及销售指标_第二阶段验收版.xlsx",
+        "file":  "新品现货及销售指标_第二阶段验收版.xlsx",
+        "sha256":  "CEF94DC983DC123450F648E6448B3F8544FC7104D043FE533300B6526F60FC0A",
+        "bytes":  2519619
+    },
+    {
+        "source":  "data-output\\低现货率问题商品_第二阶段验收版.xlsx",
+        "file":  "低现货率问题商品_第二阶段验收版.xlsx",
+        "sha256":  "A95789FA00E85F464F37F181878BCFF62708B3F71D99882CAC9D68AD043D027A",
+        "bytes":  306587
+    },
+    {
+        "source":  "data-output\\问题商品识别_第二阶段验收版.xlsx",
+        "file":  "问题商品识别_第二阶段验收版.xlsx",
+        "sha256":  "5EF96DF69756C1EB400984BF177F7D34CBD956D76762F9B6C6C248A8A63D20A4",
+        "bytes":  1595270
+    },
+    {
+        "source":  "data-output\\经营区域现货指标汇总_第二阶段验收版.xlsx",
+        "file":  "经营区域现货指标汇总_第二阶段验收版.xlsx",
+        "sha256":  "4CCA455C7A014339194A13D2DA6979FFA34F31C0B489BC3DBC47A1444E0CA3DA",
+        "bytes":  6435
+    },
+    {
+        "source":  "data-output\\采购负责人现货指标汇总_第二阶段验收版.xlsx",
+        "file":  "采购负责人现货指标汇总_第二阶段验收版.xlsx",
+        "sha256":  "C4C288E6B90ECB03E38C9BEE94BEC4CF653663B94BE21C858C7C7E39E37D35D0",
+        "bytes":  9448
+    },
+    {
+        "source":  "data-output\\采购类型转换明细_第二阶段验收版.xlsx",
+        "file":  "采购类型转换明细_第二阶段验收版.xlsx",
+        "sha256":  "9F8A2B3C19302346B08B6790E2E8929DF51CAA57450015878EA1C1CD7B4FBC0E",
+        "bytes":  316036
+    },
+    {
+        "source":  "data-output\\第二阶段指标核验抽样.xlsx",
+        "file":  "第二阶段指标核验抽样.xlsx",
+        "sha256":  "6C7391C4B6AE267645FE5FED3C8D2DB9B4F55EC85D547942EDFEA411F423A5C0",
+        "bytes":  8284
+    },
+    {
+        "source":  "config\\analysis_rules.json",
+        "file":  "analysis_rules.json",
+        "sha256":  "1D0D95744EC072B6264C779A31BDFE4C3113CDE37EF0C79A1C994476E8F662FB",
+        "bytes":  1531
+    },
+    {
+        "source":  "scripts\\phase2_stock_sales.py",
+        "file":  "phase2_stock_sales.py",
+        "sha256":  "4BD8B2DF266C2700B204D88122E4FFC5D644481298A2F0FCEA1E16A70F812714",
+        "bytes":  27540
+    },
+    {
+        "source":  "scripts\\phase2_validation.py",
+        "file":  "phase2_validation.py",
+        "sha256":  "33520B7737F4F5A1D3A421264AF9C36A97E2F9F174B796A0879957418F82CAF2",
+        "bytes":  17185
+    },
+    {
+        "source":  "scripts\\test_phase2_rules.py",
+        "file":  "test_phase2_rules.py",
+        "sha256":  "ECBBCAC5DF50F1950EAC1FDC97DE7BEB94FEF7AB2781FC9246F2D0F1FF883D96",
+        "bytes":  14938
+    }
+]

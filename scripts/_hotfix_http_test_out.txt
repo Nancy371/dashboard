@@ -1,0 +1,33 @@
+=== /api/summary ===
+sku_count: 1735
+valid_stock_rate_sku_count: 1330
+valid_sell_through_rate_sku_count: 1401
+low_stock_rate_total_sku_count: 71
+low_sell_through_rate_total_sku_count: None
+submission_success_rate: 0.8524495677233429
+submission_success_count: 1479
+submission_total_count: 1735
+jc_submission_success_rate: 0.8821428571428571
+jc_submission_success_count: 494
+dc_submission_success_rate: 0.8382978723404255
+dc_submission_success_count: 985
+
+=== /api/regions (first 3) ===
+  深圳: stock_rate=0.804906900328587, str_90d=0.47022643152623556
+  杭州: stock_rate=0.7449783062831432, str_90d=0.5896246764452114
+  成都: stock_rate=0.7581355132840748, str_90d=0.46635562467599795
+
+=== /api/approval-months ===
+['2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06']
+
+=== /api/products (first item keys) ===
+  approval_month: 不适用
+  submission_success_status: 成功
+
+/: HTTP 200, size=458B
+
+/src/static-dashboard.js: HTTP 200, size=19180B
+
+/src/styles.css: HTTP 200, size=5011B
+
+DONE

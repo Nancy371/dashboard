@@ -1,0 +1,4 @@
+candidate_id=candidate_20260623_122615
+status=unpublished
+supersedes=candidate_20260623_113947
+formal_overwritten=no
